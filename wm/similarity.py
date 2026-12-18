@@ -73,7 +73,16 @@ def signature(model, probes, token, amp=True):
         p = logits.float().softmax(-1)                               # [B,K]
         ev = (p[:, :, None, None, None] * pred.float()).sum(1)       # [B,A,F,2]
         own.append(ev[bi, torch.as_tensor(slots)].numpy())          # [B,F,2]
-        scene.append(ev.numpy())
+        # summary of the rest of the scene: mean of teammates, opponents, ball
+        team = bt["team"]
+        st = team[bi, torch.as_tensor(slots)][:, None]                # slot's team
+        mask_t = (team == st).float()
+        mask_t[bi, torch.as_tensor(slots)] = 0
+        mask_o = ((team != st) & (team < 2)).float()
+        e = ev.numpy()
+        mt = (e * mask_t.numpy()[..., None, None]).sum(1) / mask_t.sum(1).numpy()[:, None, None]
+        mo = (e * mask_o.numpy()[..., None, None]).sum(1) / mask_o.sum(1).numpy()[:, None, None]
+        scene.append(np.stack([mt, mo, e[:, 22]], 1))                # [B,3,F,2]
     return np.concatenate(own), np.concatenate(scene)
 
 
@@ -208,6 +217,7 @@ def main():
     ap.add_argument("--out", default="")
     ap.add_argument("--probe_matches", default="valtest")
     ap.add_argument("--threads", type=int, default=4)
+    ap.add_argument("--skip_observed", type=int, default=0)
     args = ap.parse_args()
     torch.set_num_threads(args.threads)
     model, meta, tvocab = load_model(args.ckpt)
@@ -240,14 +250,19 @@ def main():
             continue
         o, s = signature(model, probes, idx)
         sig_own.append((o - base_own).reshape(-1))
-        d = s - base_scene
-        sig_scene.append(d.reshape(len(d), -1))
+        sig_scene.append((s - base_scene).reshape(-1))
         meta_rows.append({"key": key, "pid": pid, **ptab[pid]})
     S = np.stack(sig_own)                                            # [N, P*F*2]
     # distance: RMS difference of expected trajectories (metres)
     sq = (S ** 2).sum(1)
     D = np.sqrt(np.maximum(sq[:, None] + sq[None] - 2 * S @ S.T, 0) / (S.shape[1] / 2))
     np.save(out / "signatures.npy", S.astype(np.float32))
+    Sc = np.stack(sig_scene)
+    np.save(out / "scene_signatures.npy", Sc.astype(np.float32))
+    # combined: own response + (down-weighted) effect on the rest of the scene
+    S2 = np.concatenate([S, Sc], 1)
+    sq2 = (S2 ** 2).sum(1)
+    D2 = np.sqrt(np.maximum(sq2[:, None] + sq2[None] - 2 * S2 @ S2.T, 0) / (S2.shape[1] / 2))
     np.save(out / "dist.npy", D.astype(np.float32))
     (out / "tokens.json").write_text(json.dumps(meta_rows))
     # how much identity moves predictions (signature norm, metres RMS)
@@ -262,6 +277,11 @@ def main():
         a_idx = [k2i[f"{p}_0"] for p in pids]
         b_idx = [k2i[f"{p}_1"] for p in pids]
         res["split_half_signature"] = retrieval(D, a_idx, b_idx)
+        res["split_half_signature_with_scene"] = retrieval(D2, a_idx, b_idx)
+        Dsc = D2 * 0
+        sqc = (Sc ** 2).sum(1)
+        Dsc = np.sqrt(np.maximum(sqc[:, None] + sqc[None] - 2 * Sc @ Sc.T, 0))
+        res["split_half_scene_only"] = retrieval(Dsc, a_idx, b_idx)
         # raw embedding cosine distance
         E = model.pid_emb.weight.detach().numpy()
         tok_idx = [vocab[k] for k in keys]
@@ -297,9 +317,13 @@ def main():
             "mean_rank": float(np.mean(ranks)),
             "chance_mean_rank": float(np.mean([(same[i].sum() + 1) / 2 for i in range(n)]))}
     # observed residual signatures (what players actually did vs anonymous prediction)
-    obs = observed_signatures(model, allm, cfg)
+    obs = {} if args.skip_observed else observed_signatures(model, allm, cfg)
     keys = [r["key"] for r in meta_rows]
     have = [i for i, k in enumerate(keys) if vocab[k] in obs]
+    if not have:
+        (out / "results.json").write_text(json.dumps(res, indent=1))
+        print(json.dumps(res, indent=1))
+        return
     O = np.stack([obs[vocab[keys[i]]] for i in have])
     Do = np.linalg.norm(O[:, None] - O[None], axis=-1)
     res["mantel_swap_vs_observed"] = mantel(D[np.ix_(have, have)], Do, n_perm=199)
