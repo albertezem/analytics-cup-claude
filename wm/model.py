@@ -1,0 +1,157 @@
+"""Multi-agent transformer world model.
+
+Agents: 22 players + ball.  Each agent's history is encoded into a token; tokens
+attend to each other (scene encoder).  A joint multimodal decoder produces K
+scene-level futures (every agent shares the mode), each with per-step Laplace
+scales and a scene-level mode probability.
+
+Player identity enters through a learned embedding (with identity dropout so
+the model also works for unknown players).  Swapping these embeddings is how
+we probe player similarity.
+"""
+from __future__ import annotations
+
+import math
+
+import torch
+import torch.nn as nn
+import torch.nn.functional as Fn
+
+from .data import ROLES
+
+NORM = torch.tensor([52.5, 34.0])
+
+
+class MLP(nn.Sequential):
+    def __init__(self, i, h, o, n=2, drop=0.0):
+        layers = []
+        d = i
+        for _ in range(n - 1):
+            layers += [nn.Linear(d, h), nn.GELU(), nn.Dropout(drop)]
+            d = h
+        layers += [nn.Linear(d, o)]
+        super().__init__(*layers)
+
+
+class Block(nn.Module):
+    def __init__(self, d, heads, drop=0.0):
+        super().__init__()
+        self.n1 = nn.LayerNorm(d)
+        self.att = nn.MultiheadAttention(d, heads, dropout=drop, batch_first=True)
+        self.n2 = nn.LayerNorm(d)
+        self.ff = MLP(d, 4 * d, d, 2, drop)
+
+    def forward(self, x, kv=None):
+        h = self.n1(x)
+        kv = h if kv is None else kv
+        x = x + self.att(h, kv, kv, need_weights=False)[0]
+        return x + self.ff(self.n2(x))
+
+
+class WorldModel(nn.Module):
+    def __init__(self, H=10, F=20, d=192, heads=6, enc_layers=4, dec_layers=2, K=6,
+                 n_players=1, pdim=32, id_drop=0.3, drop=0.05, time_layers=0):
+        super().__init__()
+        self.H, self.F, self.K, self.d = H, F, K, d
+        self.id_drop = id_drop
+        in_step = 6  # x, y, vx, vy, det, z
+        self.time_layers = time_layers
+        if time_layers:
+            self.step_in = nn.Linear(in_step, d)
+            self.tpos = nn.Parameter(torch.randn(H, d) * 0.02)
+            self.tenc = nn.ModuleList([Block(d, heads, drop) for _ in range(time_layers)])
+            self.hist_proj = nn.Linear(d, d)
+        else:
+            self.hist_mlp = MLP(H * in_step, 2 * d, d, 3, drop)
+        self.team_emb = nn.Embedding(3, d)
+        self.role_emb = nn.Embedding(len(ROLES), d)
+        self.poss_emb = nn.Embedding(2, d)
+        self.pid_emb = nn.Embedding(n_players + 1, pdim)
+        nn.init.normal_(self.pid_emb.weight, std=0.1)
+        self.pid_proj = nn.Linear(pdim, d)
+        self.scene_in = nn.Linear(2, d)
+        self.enc = nn.ModuleList([Block(d, heads, drop) for _ in range(enc_layers)])
+        self.mode_emb = nn.Parameter(torch.randn(K, d) * 0.02)
+        self.dec = nn.ModuleList([Block(d, heads, drop) for _ in range(dec_layers)])
+        self.out = MLP(d, 2 * d, F * 4, 2)
+        self.mode_head = MLP(d, d, 1, 2)
+        self.norm_out = nn.LayerNorm(d)
+
+    # ------------------------------------------------------------------
+    def features(self, b):
+        hist = b["hist"] / NORM                                   # [B,A,H,2]
+        vel = torch.diff(b["hist"], dim=2, prepend=b["hist"][:, :, :1]) / 2.0
+        z = torch.zeros_like(b["hdet"])
+        z[:, -1] = b["ball_z"] / 5.0
+        return torch.cat([hist, vel, b["hdet"][..., None], z[..., None]], -1)  # [B,A,H,6]
+
+    def encode(self, b, pid_override=None):
+        x = self.features(b)
+        B, A, H, _ = x.shape
+        if self.time_layers:
+            t = self.step_in(x).reshape(B * A, H, -1) + self.tpos
+            for blk in self.tenc:
+                t = blk(t)
+            tok = self.hist_proj(t[:, -1]).reshape(B, A, -1)
+        else:
+            tok = self.hist_mlp(x.reshape(B, A, -1))
+        pid = b["pvoc"] if pid_override is None else pid_override
+        if self.training and self.id_drop > 0:
+            keep = torch.rand(pid.shape, device=pid.device) > self.id_drop
+            pid = pid * keep
+        pe = self.pid_proj(self.pid_emb(pid)) * (pid > 0)[..., None]
+        scene = self.scene_in(torch.stack([b["ref_has_poss"], b["poss_known"]], -1))[:, None]
+        tok = tok + self.team_emb(b["team"]) + self.role_emb(b["role"]) + \
+            self.poss_emb(b["poss"]) + pe + scene
+        for blk in self.enc:
+            tok = blk(tok)
+        return tok                                                # [B,A,d]
+
+    def decode(self, tok):
+        B, A, d = tok.shape
+        K = self.K
+        q = tok[:, None] + self.mode_emb[None, :, None]           # [B,K,A,d]
+        q = q.reshape(B * K, A, d)
+        for blk in self.dec:
+            q = blk(q)
+        q = self.norm_out(q)
+        o = self.out(q).float().reshape(B, K, A, self.F, 4)
+        mu = o[..., :2] * 2.0                                      # metres, offsets per step
+        mu = torch.cumsum(mu, dim=3)                               # integrate velocities
+        log_s = o[..., 2:].clamp(-4, 4) + 0.5
+        logits = self.mode_head(q.reshape(B, K, A, d).mean(2)).float().reshape(B, K)
+        return mu, log_s, logits
+
+    def forward(self, b, pid_override=None):
+        tok = self.encode(b, pid_override)
+        mu, log_s, logits = self.decode(tok)
+        last = b["hist"][:, :, -1:, :][:, None]                    # [B,1,A,1,2]
+        return mu + last, log_s, logits
+
+
+def loss_fn(pred, log_s, logits, b, w_ext=0.5, w_ball=1.0):
+    """Joint winner-takes-all Laplace NLL + mode classification."""
+    fut = b["fut"][:, None]                                        # [B,1,A,F,2]
+    w = b["fdet"] + w_ext * (1 - b["fdet"])                        # [B,A,F]
+    w = w.clone()
+    w[:, -1] *= w_ball
+    err = (pred - fut).abs()                                       # [B,K,A,F,2]
+    nll = (err / log_s.exp() + log_s).sum(-1)                      # [B,K,A,F]
+    l2 = torch.linalg.norm(pred - fut, dim=-1)                     # [B,K,A,F]
+    scene_err = (l2 * w[:, None]).sum((2, 3))                      # [B,K]
+    k = scene_err.argmin(1)
+    bi = torch.arange(len(k))
+    nll_k = (nll[bi, k] * w).sum((1, 2)) / w.sum((1, 2))
+    ce = Fn.cross_entropy(logits, k)
+    return nll_k.mean() + 0.5 * ce, {"nll": nll_k.mean().item(), "ce": ce.item(),
+                                     "minade": (scene_err.min(1).values / w.sum((1, 2))).mean().item()}
+
+
+def to_torch(b, device="cpu"):
+    out = {}
+    for k, v in b.items():
+        t = torch.as_tensor(v)
+        if t.dtype == torch.float64:
+            t = t.float()
+        out[k] = t.to(device)
+    return out
