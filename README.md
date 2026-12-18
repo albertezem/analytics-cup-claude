@@ -166,6 +166,44 @@ scripts/download_data.sh data/raw          # SkillCorner open data (~1.8 GB of t
 .venv/bin/python -m wm.sim_figures --map_run runs/sim --runs runs/sim --labels "world model (no role)"
 ```
 
+## Pretrained checkpoint and comparing another model
+
+`checkpoints/world_model_main_step28k.pt` (28 MB) is the main model from the results table:
+trained on the 14 training matches only, so the 4 test matches (`1886347, 1996435, 2010085,
+2015213`) are unseen. Config, player vocabulary and club vocabulary are stored inside the file.
+
+```bash
+# full test evaluation (writes checkpoints/eval_test.json)
+.venv/bin/python -m wm.evaluate --ckpt checkpoints/world_model_main_step28k.pt
+```
+
+```python
+import numpy as np, torch
+from wm.similarity import load_model
+from wm.data import Cfg, Sampler, load_matches, set_team_vocab, split_ids
+from wm.model import to_torch
+
+model, meta, tvocab = load_model("checkpoints/world_model_main_step28k.pt")
+cfg = Cfg(**meta["cfg"])                       # H=10 past, F=20 future steps at 5 Hz
+ms = load_matches(ids=split_ids()[2])          # the 4 test matches
+for m in ms:
+    m.pvocab = np.array([meta["vocab"].get(str(int(p)), 0) for p in m.pid])
+set_team_vocab(ms, tvocab)
+for b in Sampler(ms, cfg).fixed_eval():        # the exact scenes used for the test numbers
+    with torch.no_grad():
+        pred, log_scale, logits = model(to_torch(b))
+    # pred [B, 6 modes, 23 agents, 20 steps, 2] metres; agents 0-10 team in possession,
+    # 11-21 defending team, 22 ball; logits.softmax(-1) = mode probabilities
+    # ground truth: b["fut"] [B, 23, 20, 2]; camera-detected mask: b["fdet"]
+    break
+```
+
+To compare a model of your own on equal terms, score it on the same scenes
+(`Sampler(...).fixed_eval()`: every anchor frame divisible by 10 in the test matches, windows
+inside continuous play with an unchanged lineup, 16,654 scenes) with `wm.metrics.Meter`. That
+gives player/ball ADE and FDE, the detected-only variant, and best-of-K when you pass K
+futures. Coordinates are in metres, rotated so that the team in (last) possession attacks +x.
+
 | file | purpose |
 |---|---|
 | `wm/preprocess.py` | SkillCorner JSONL -> compact numpy arrays |
