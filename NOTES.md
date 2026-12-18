@@ -116,3 +116,29 @@ Results after 10k steps (bs 128), **test** matches (full, 16.6k scenes):
 - `main_d256_e8`: d=256, 8 heads, 8 layers, rel bias, team id, w_ball_sel=3, 40k steps (2 threads, ~9 h).
 - `sim_split_role`: split-half identities (odd/even appearances), all 20 matches, B config, id_drop 0.1, 12k steps.
 - `sim_split_norole`: same without role labels (only GK flag), so identity must carry position too.
+
+### Player comparison: first results (split-half models, 12k steps, all 20 matches)
+
+Signatures = expected 4 s future of the probe slot over 1,200 real contexts (val+test matches),
+relative to an anonymous player.  168 players have identities from both halves.
+Retrieval = rank of a player's even-match token among all 168 even-match tokens, queried with his odd-match token.
+
+| method | top-1 | top-5 | mean rank |
+|---|---|---|---|
+| chance | 0.6% | 3.0% | 84.5 |
+| descriptor baseline (mean/std position, speed, sprint share, dist. to ball; in/out of possession) | 10.1% | 28.0% | 35.7 |
+| role-conditioned model: swap signature | 6.0% | 14.3% | 48.1 |
+| role-conditioned model: signature + descriptor | 13.7% | 36.3% | 32.9 |
+| role-conditioned model: raw embedding cosine | 3.0% | 13.1% | 50.4 |
+| **no-role model: swap signature** | **18.5%** | **47.0%** | **14.1** |
+| no-role model: raw embedding cosine | 7.7% | 25.6% | 25.9 |
+| no-role model: observed residuals (actual - anonymous prediction) | 7.7% | 24.4% | 29.7 |
+
+- Within position group (no-role model): top-1 25.0% vs 3.6% chance; mean rank 7.8 vs 18.1.
+- Mantel test, swap-signature distances vs observed-residual distances: Spearman r = 0.53 (role) / 0.60 (no-role), p = 0.005.
+  -> players that the model says behave alike *do* deviate alike in what they actually did.
+- Swapping the identity moves the expected 4 s trajectory by 0.18 m RMS (role model) vs 0.64 m (no-role).
+- The functional (swap) distance beats the raw embedding distance: the embedding space is
+  not isotropic, the world model "reads" it non-linearly.
+- Neighbours are footballing-sensible (GKs with GKs, CFs with CFs, full-backs with full-backs;
+  left/right merge because of mirror augmentation).
