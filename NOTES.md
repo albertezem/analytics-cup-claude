@@ -142,3 +142,14 @@ Retrieval = rank of a player's even-match token among all 168 even-match tokens,
   not isotropic, the world model "reads" it non-linearly.
 - Neighbours are footballing-sensible (GKs with GKs, CFs with CFs, full-backs with full-backs;
   left/right merge because of mirror augmentation).
+
+### Round 3
+
+- `s10_E_H20` (B with 4 s history, 10k steps), test: pl top ADE 1.568 (B 1.578), joint 1.200 (1.194),
+  marg 0.908 (0.900), ball top 6.90 (6.98), ball joint 4.81 (4.77), NLL 0.510 (0.492). A wash -> keep 2 s history.
+- `main_d256_e8` val @20k: pl top ADE 1.41, joint 1.13, ball top 6.28, ball joint 3.74, best-mode NLL 0.36
+  (best of everything so far, still improving).
+- Scene-effect signatures (how a player's identity changes teammates' / opponents' / ball predictions,
+  no-role model, 40 probes): split-half top-1 11%, top-5 36% (chance 0.6% / 3%). A player can be
+  re-identified from his *influence on others* alone.
+- Started `final_trainval`: main config on train+val (16 matches), 60k steps; test matches untouched.

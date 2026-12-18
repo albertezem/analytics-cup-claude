@@ -72,6 +72,7 @@ def main():
     ap.add_argument("--pdim", type=int, default=32)
     ap.add_argument("--split_half", type=int, default=0, help="identity tokens per (player, odd/even match); trains on ALL matches")
     ap.add_argument("--all_matches", type=int, default=0)
+    ap.add_argument("--trainval", type=int, default=0, help="train on train+val (val then in-sample)")
     args = ap.parse_args()
     torch.set_num_threads(args.threads)
     AMP[0] = bool(args.amp)
@@ -83,6 +84,8 @@ def main():
     tr, va, te = split_ids()
     if args.split_half or args.all_matches:
         tr = tr + va + te
+    elif args.trainval:
+        tr = tr + va
     train_m = load_matches(ids=tr)
     if args.split_half:
         keys = build_split_vocab(train_m)
