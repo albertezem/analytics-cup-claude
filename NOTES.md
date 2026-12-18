@@ -70,3 +70,28 @@ generation).
 | const. velocity | 2.40 | 5.81 | 2.88 | 10.81 |
 | damped CV (0.95) | **2.25** | **5.12** | **2.67** | 8.68 |
 | damped CV (0.90) | 2.52 | 5.56 | 2.93 | **7.92** |
+
+### v1 (d=192, 6 enc layers, K=6, MLP mode head, bf16 on CPU, 0.27 s/step)
+
+Validation (2 matches, subsampled), stopped at 5k of 25k steps to free compute for ablations:
+
+| step | pl top ADE | pl top FDE@4s | pl_det top ADE | pl joint minADE6 | pl marg minADE6 | ball top ADE | ball joint minADE6 |
+|---|---|---|---|---|---|---|---|
+| 2.5k | 1.86 | 4.40 | 2.20 | 1.38 | 1.04 | 7.21 | 5.96 |
+| 5k | 1.68 | 4.08 | 2.01 | 1.26 | 0.93 | 6.92 | 5.14 |
+
+Already ~25% below the best physics baseline (damped CV 2.25) on player ADE.
+Issue: scene-mode probabilities stay ~uniform (mode CE ~ ln 6): with 23 agents,
+which joint mode wins is close to unpredictable.  Fix to try: choose the winning
+mode with the ball weighted 10x (`--w_ball_sel 10`) so that modes specialise on
+what happens to the ball and players condition on it.
+
+Added proper probabilistic metric: joint mixture NLL per agent-step
+(`wm/evaluate.py`), plus identity ablation (all players anonymous).
+
+### Ablation round 1 (10k steps each, 4 runs in parallel at 1 thread)
+
+- A: v1 config
+- B: + pairwise-geometry attention bias (rel. position, distance, rel. velocity, same team; per layer/head) + team-identity embedding
+- C: B + ball-weighted mode selection
+- D: B + 2 temporal self-attention layers over each agent's history
