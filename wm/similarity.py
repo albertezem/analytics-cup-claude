@@ -37,7 +37,8 @@ def load_model(ckpt_path):
                        n_players=len(meta["vocab"]), id_drop=a["id_drop"],
                        time_layers=a.get("time_layers", 0),
                        n_teams=len(tvocab) if a.get("team_id") else 0,
-                       rel_bias=a.get("rel_bias", 0), no_role=a.get("no_role", 0))
+                       rel_bias=a.get("rel_bias", 0), no_role=a.get("no_role", 0),
+                       pdim=a.get("pdim", 32))
     model.load_state_dict(ck["model"])
     model.eval()
     return model, meta, tvocab
