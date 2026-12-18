@@ -1,0 +1,10148 @@
+[
+ {
+  "player": "A. Paulsen",
+  "team": "Auckland FC",
+  "role": "GK",
+  "minutes": 509,
+  "most_similar": [
+   {
+    "player": "E. Cox",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.107
+   },
+   {
+    "player": "M. Sutton",
+    "team": "Western United",
+    "role": "GK",
+    "distance_m": 0.124
+   },
+   {
+    "player": "M. Freke",
+    "team": "Brisbane FC",
+    "role": "GK",
+    "distance_m": 0.139
+   },
+   {
+    "player": "D. Peraic-Cullen",
+    "team": "CC Mariners",
+    "role": "GK",
+    "distance_m": 0.146
+   },
+   {
+    "player": "O. Sail",
+    "team": "Perth Glory",
+    "role": "GK",
+    "distance_m": 0.147
+   }
+  ]
+ },
+ {
+  "player": "G. May",
+  "team": "Auckland FC",
+  "role": "CF",
+  "minutes": 491,
+  "most_similar": [
+   {
+    "player": "H. Ibusuki",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.123
+   },
+   {
+    "player": "B. Borrello",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.207
+   },
+   {
+    "player": "D. Williams",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.211
+   },
+   {
+    "player": "B. Fornaroli",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.216
+   },
+   {
+    "player": "K. Barbarouses",
+    "team": "Wellington P FC",
+    "role": "CF",
+    "distance_m": 0.226
+   }
+  ]
+ },
+ {
+  "player": "F. De Vries",
+  "team": "Auckland FC",
+  "role": "LB",
+  "minutes": 457,
+  "most_similar": [
+   {
+    "player": "T. Russell",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.131
+   },
+   {
+    "player": "B. Garuccio",
+    "team": "Western United",
+    "role": "LB",
+    "distance_m": 0.138
+   },
+   {
+    "player": "C. Elliott",
+    "team": "Auckland FC",
+    "role": "RB",
+    "distance_m": 0.169
+   },
+   {
+    "player": "F. Talladira",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.178
+   },
+   {
+    "player": "L. Zabala",
+    "team": "Brisbane FC",
+    "role": "LB",
+    "distance_m": 0.185
+   }
+  ]
+ },
+ {
+  "player": "H. Sakai",
+  "team": "Auckland FC",
+  "role": "RB",
+  "minutes": 437,
+  "most_similar": [
+   {
+    "player": "J. Risdon",
+    "team": "Perth Glory",
+    "role": "RB",
+    "distance_m": 0.1
+   },
+   {
+    "player": "A. Behich",
+    "team": "Melbourne City",
+    "role": "LB",
+    "distance_m": 0.147
+   },
+   {
+    "player": "J. Clisby",
+    "team": "Western Sydney",
+    "role": "LB",
+    "distance_m": 0.149
+   },
+   {
+    "player": "Javi López",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.188
+   },
+   {
+    "player": "D. Ingham",
+    "team": "Newcastle",
+    "role": "RB",
+    "distance_m": 0.205
+   }
+  ]
+ },
+ {
+  "player": "L. Rogerson",
+  "team": "Auckland FC",
+  "role": "RW",
+  "minutes": 421,
+  "most_similar": [
+   {
+    "player": "J. Anasmo",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.228
+   },
+   {
+    "player": "T. Aquilina",
+    "team": "Newcastle",
+    "role": "LW",
+    "distance_m": 0.258
+   },
+   {
+    "player": "N. Walker",
+    "team": "Wellington P FC",
+    "role": "LW",
+    "distance_m": 0.269
+   },
+   {
+    "player": "N. Moreno",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.27
+   },
+   {
+    "player": "H. Hore",
+    "team": "Brisbane FC",
+    "role": "LW",
+    "distance_m": 0.271
+   }
+  ]
+ },
+ {
+  "player": "L. Verstraete",
+  "team": "Auckland FC",
+  "role": "RM",
+  "minutes": 381,
+  "most_similar": [
+   {
+    "player": "S. Klein",
+    "team": "Brisbane FC",
+    "role": "RM",
+    "distance_m": 0.145
+   },
+   {
+    "player": "C. Timmins",
+    "team": "Newcastle",
+    "role": "LDM",
+    "distance_m": 0.147
+   },
+   {
+    "player": "O. Priestman",
+    "team": "Western Sydney",
+    "role": "RM",
+    "distance_m": 0.161
+   },
+   {
+    "player": "M. Al-Taay",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.165
+   },
+   {
+    "player": "J. Valadon",
+    "team": "Melbourne V FC",
+    "role": "LDM",
+    "distance_m": 0.183
+   }
+  ]
+ },
+ {
+  "player": "D. Hall",
+  "team": "Auckland FC",
+  "role": "RCB",
+  "minutes": 366,
+  "most_similar": [
+   {
+    "player": "L. Jackson",
+    "team": "Melbourne V FC",
+    "role": "LCB",
+    "distance_m": 0.132
+   },
+   {
+    "player": "N. Pijnaker",
+    "team": "Auckland FC",
+    "role": "LCB",
+    "distance_m": 0.135
+   },
+   {
+    "player": "P. Cancar",
+    "team": "Newcastle",
+    "role": "RCB",
+    "distance_m": 0.146
+   },
+   {
+    "player": "B. Hamill",
+    "team": "Melbourne V FC",
+    "role": "RCB",
+    "distance_m": 0.151
+   },
+   {
+    "player": "P. Kikianis",
+    "team": "Adelaide United",
+    "role": "LCB",
+    "distance_m": 0.158
+   }
+  ]
+ },
+ {
+  "player": "N. Pijnaker",
+  "team": "Auckland FC",
+  "role": "LCB",
+  "minutes": 364,
+  "most_similar": [
+   {
+    "player": "T. Smith",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.087
+   },
+   {
+    "player": "B. Hamill",
+    "team": "Melbourne V FC",
+    "role": "RCB",
+    "distance_m": 0.113
+   },
+   {
+    "player": "L. Jackson",
+    "team": "Melbourne V FC",
+    "role": "LCB",
+    "distance_m": 0.129
+   },
+   {
+    "player": "T. Mrčela",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.134
+   },
+   {
+    "player": "D. Hall",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.135
+   }
+  ]
+ },
+ {
+  "player": "F. Gallegos",
+  "team": "Auckland FC",
+  "role": "LM",
+  "minutes": 349,
+  "most_similar": [
+   {
+    "player": "J. Caletti",
+    "team": "Brisbane FC",
+    "role": "RDM",
+    "distance_m": 0.194
+   },
+   {
+    "player": "H. Eames",
+    "team": "CC Mariners",
+    "role": "RM",
+    "distance_m": 0.207
+   },
+   {
+    "player": "H. Steele",
+    "team": "CC Mariners",
+    "role": "LM",
+    "distance_m": 0.222
+   },
+   {
+    "player": "M. Al-Taay",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.232
+   },
+   {
+    "player": "L. Verstraete",
+    "team": "Auckland FC",
+    "role": "RM",
+    "distance_m": 0.232
+   }
+  ]
+ },
+ {
+  "player": "J. Brimmer",
+  "team": "Auckland FC",
+  "role": "LM",
+  "minutes": 344,
+  "most_similar": [
+   {
+    "player": "L. Brattan",
+    "team": "Macarthur FC",
+    "role": "DM",
+    "distance_m": 0.227
+   },
+   {
+    "player": "J. Hollman",
+    "team": "Macarthur FC",
+    "role": "AM",
+    "distance_m": 0.246
+   },
+   {
+    "player": "J. O'Shea",
+    "team": "Brisbane FC",
+    "role": "LDM",
+    "distance_m": 0.264
+   },
+   {
+    "player": "K. Nagasawa",
+    "team": "Wellington P FC",
+    "role": "RM",
+    "distance_m": 0.292
+   },
+   {
+    "player": "L. Rose",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.301
+   }
+  ]
+ },
+ {
+  "player": "M. Sutton",
+  "team": "Western United",
+  "role": "GK",
+  "minutes": 300,
+  "most_similar": [
+   {
+    "player": "O. Sail",
+    "team": "Perth Glory",
+    "role": "GK",
+    "distance_m": 0.122
+   },
+   {
+    "player": "A. Paulsen",
+    "team": "Auckland FC",
+    "role": "GK",
+    "distance_m": 0.124
+   },
+   {
+    "player": "H. Devenish-Meares",
+    "team": "Sydney FC",
+    "role": "GK",
+    "distance_m": 0.136
+   },
+   {
+    "player": "M. Freke",
+    "team": "Brisbane FC",
+    "role": "GK",
+    "distance_m": 0.149
+   },
+   {
+    "player": "F. Kurto",
+    "team": "Macarthur FC",
+    "role": "GK",
+    "distance_m": 0.152
+   }
+  ]
+ },
+ {
+  "player": "B. Garuccio",
+  "team": "Western United",
+  "role": "LB",
+  "minutes": 300,
+  "most_similar": [
+   {
+    "player": "T. Russell",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.111
+   },
+   {
+    "player": "F. Talladira",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.126
+   },
+   {
+    "player": "F. De Vries",
+    "team": "Auckland FC",
+    "role": "LB",
+    "distance_m": 0.138
+   },
+   {
+    "player": "L. Zabala",
+    "team": "Brisbane FC",
+    "role": "LB",
+    "distance_m": 0.145
+   },
+   {
+    "player": "C. Elliott",
+    "team": "Auckland FC",
+    "role": "RB",
+    "distance_m": 0.154
+   }
+  ]
+ },
+ {
+  "player": "D. Leonard",
+  "team": "Western United",
+  "role": "LCB",
+  "minutes": 300,
+  "most_similar": [
+   {
+    "player": "G. Ferreyra",
+    "team": "Melbourne City",
+    "role": "RCB",
+    "distance_m": 0.126
+   },
+   {
+    "player": "T. Mourdoukoutas",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.131
+   },
+   {
+    "player": "J. King",
+    "team": "Sydney FC",
+    "role": "CB",
+    "distance_m": 0.185
+   },
+   {
+    "player": "J. Donachie",
+    "team": "Western United",
+    "role": "RCB",
+    "distance_m": 0.21
+   },
+   {
+    "player": "T. Mrčela",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.214
+   }
+  ]
+ },
+ {
+  "player": "B. Kaltak",
+  "team": "CC Mariners",
+  "role": "RCB",
+  "minutes": 300,
+  "most_similar": [
+   {
+    "player": "N. Pijnaker",
+    "team": "Auckland FC",
+    "role": "LCB",
+    "distance_m": 0.174
+   },
+   {
+    "player": "D. Hall",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.183
+   },
+   {
+    "player": "T. Mrčela",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.188
+   },
+   {
+    "player": "L. Jackson",
+    "team": "Melbourne V FC",
+    "role": "LCB",
+    "distance_m": 0.191
+   },
+   {
+    "player": "S. Souprayen",
+    "team": "Melbourne City",
+    "role": "LCB",
+    "distance_m": 0.192
+   }
+  ]
+ },
+ {
+  "player": "D. Peraic-Cullen",
+  "team": "CC Mariners",
+  "role": "GK",
+  "minutes": 300,
+  "most_similar": [
+   {
+    "player": "A. Paulsen",
+    "team": "Auckland FC",
+    "role": "GK",
+    "distance_m": 0.146
+   },
+   {
+    "player": "E. Cox",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.157
+   },
+   {
+    "player": "J. Delianov",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.167
+   },
+   {
+    "player": "M. Sutton",
+    "team": "Western United",
+    "role": "GK",
+    "distance_m": 0.169
+   },
+   {
+    "player": "H. Devenish-Meares",
+    "team": "Sydney FC",
+    "role": "GK",
+    "distance_m": 0.176
+   }
+  ]
+ },
+ {
+  "player": "N. Paull",
+  "team": "CC Mariners",
+  "role": "LCB",
+  "minutes": 300,
+  "most_similar": [
+   {
+    "player": "M. Natta",
+    "team": "Newcastle",
+    "role": "LB",
+    "distance_m": 0.135
+   },
+   {
+    "player": "J. Geria",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.203
+   },
+   {
+    "player": "M. Jurman",
+    "team": "Macarthur FC",
+    "role": "LCB",
+    "distance_m": 0.215
+   },
+   {
+    "player": "T. Imai",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.242
+   },
+   {
+    "player": "A. Pantazopoulos",
+    "team": "Western Sydney",
+    "role": "RB",
+    "distance_m": 0.262
+   }
+  ]
+ },
+ {
+  "player": "Mikael Doka",
+  "team": "CC Mariners",
+  "role": "RWB",
+  "minutes": 291,
+  "most_similar": [
+   {
+    "player": "T. Payne",
+    "team": "Wellington P FC",
+    "role": "RWB",
+    "distance_m": 0.279
+   },
+   {
+    "player": "L. Thomas",
+    "team": "Western Sydney",
+    "role": "GK",
+    "distance_m": 0.31
+   },
+   {
+    "player": "P. Beach",
+    "team": "Melbourne City",
+    "role": "GK",
+    "distance_m": 0.331
+   },
+   {
+    "player": "M. Vartuli",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.338
+   },
+   {
+    "player": "R. Kitto",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.34
+   }
+  ]
+ },
+ {
+  "player": "A. Thurgate",
+  "team": "Western United",
+  "role": "LM",
+  "minutes": 291,
+  "most_similar": [
+   {
+    "player": "Walid Shour",
+    "team": "Brisbane FC",
+    "role": "RDM",
+    "distance_m": 0.147
+   },
+   {
+    "player": "R. Bozinovski",
+    "team": "Western United",
+    "role": "RM",
+    "distance_m": 0.171
+   },
+   {
+    "player": "C. Timmins",
+    "team": "Newcastle",
+    "role": "LDM",
+    "distance_m": 0.188
+   },
+   {
+    "player": "A. Rufer",
+    "team": "Wellington P FC",
+    "role": "DM",
+    "distance_m": 0.21
+   },
+   {
+    "player": "W. Kamijo",
+    "team": "Sydney FC",
+    "role": "RM",
+    "distance_m": 0.21
+   }
+  ]
+ },
+ {
+  "player": "N. Botić",
+  "team": "Western United",
+  "role": "CF",
+  "minutes": 287,
+  "most_similar": [
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.186
+   },
+   {
+    "player": "M. Ruhs",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.186
+   },
+   {
+    "player": "N. Vergos",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.207
+   },
+   {
+    "player": "M. Antonsson",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.219
+   },
+   {
+    "player": "B. Gibson",
+    "team": "Newcastle",
+    "role": "CF",
+    "distance_m": 0.224
+   }
+  ]
+ },
+ {
+  "player": "T. Imai",
+  "team": "Western United",
+  "role": "RB",
+  "minutes": 285,
+  "most_similar": [
+   {
+    "player": "J. Geria",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.167
+   },
+   {
+    "player": "J. Rawlins",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.178
+   },
+   {
+    "player": "Javi López",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.196
+   },
+   {
+    "player": "A. Behich",
+    "team": "Melbourne City",
+    "role": "LB",
+    "distance_m": 0.197
+   },
+   {
+    "player": "M. Natta",
+    "team": "Newcastle",
+    "role": "LB",
+    "distance_m": 0.205
+   }
+  ]
+ },
+ {
+  "player": "J. Valadon",
+  "team": "Melbourne V FC",
+  "role": "LDM",
+  "minutes": 278,
+  "most_similar": [
+   {
+    "player": "Isaias",
+    "team": "Adelaide United",
+    "role": "RDM",
+    "distance_m": 0.143
+   },
+   {
+    "player": "M. Al-Taay",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.144
+   },
+   {
+    "player": "Juan Mata",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.156
+   },
+   {
+    "player": "C. Howieson",
+    "team": "Auckland FC",
+    "role": "RM",
+    "distance_m": 0.158
+   },
+   {
+    "player": "E. Alagich",
+    "team": "Adelaide United",
+    "role": "LDM",
+    "distance_m": 0.16
+   }
+  ]
+ },
+ {
+  "player": "T. Smith",
+  "team": "Auckland FC",
+  "role": "RCB",
+  "minutes": 271,
+  "most_similar": [
+   {
+    "player": "N. Pijnaker",
+    "team": "Auckland FC",
+    "role": "LCB",
+    "distance_m": 0.087
+   },
+   {
+    "player": "B. Hamill",
+    "team": "Melbourne V FC",
+    "role": "RCB",
+    "distance_m": 0.121
+   },
+   {
+    "player": "A. Šušnjar",
+    "team": "Newcastle",
+    "role": "LCB",
+    "distance_m": 0.133
+   },
+   {
+    "player": "T. Mrčela",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.135
+   },
+   {
+    "player": "Roderick Miranda",
+    "team": "Melbourne V FC",
+    "role": "LCB",
+    "distance_m": 0.157
+   }
+  ]
+ },
+ {
+  "player": "T. Sainsbury",
+  "team": "CC Mariners",
+  "role": "CB",
+  "minutes": 260,
+  "most_similar": [
+   {
+    "player": "T. Uskok",
+    "team": "Macarthur FC",
+    "role": "RCB",
+    "distance_m": 0.158
+   },
+   {
+    "player": "Roderick Miranda",
+    "team": "Melbourne V FC",
+    "role": "LCB",
+    "distance_m": 0.186
+   },
+   {
+    "player": "A. Popovic",
+    "team": "Sydney FC",
+    "role": "RCB",
+    "distance_m": 0.211
+   },
+   {
+    "player": "T. Mrčela",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.214
+   },
+   {
+    "player": "S. Souprayen",
+    "team": "Melbourne City",
+    "role": "LCB",
+    "distance_m": 0.216
+   }
+  ]
+ },
+ {
+  "player": "R. Teague",
+  "team": "Melbourne V FC",
+  "role": "RDM",
+  "minutes": 252,
+  "most_similar": [
+   {
+    "player": "W. Kamijo",
+    "team": "Sydney FC",
+    "role": "RM",
+    "distance_m": 0.126
+   },
+   {
+    "player": "K. Grozos",
+    "team": "Newcastle",
+    "role": "RDM",
+    "distance_m": 0.163
+   },
+   {
+    "player": "A. McCalmont",
+    "team": "CC Mariners",
+    "role": "LM",
+    "distance_m": 0.178
+   },
+   {
+    "player": "T. Gomulka",
+    "team": "Perth Glory",
+    "role": "RM",
+    "distance_m": 0.179
+   },
+   {
+    "player": "L. Amos",
+    "team": "Perth Glory",
+    "role": "LM",
+    "distance_m": 0.207
+   }
+  ]
+ },
+ {
+  "player": "N. Moreno",
+  "team": "Auckland FC",
+  "role": "LW",
+  "minutes": 244,
+  "most_similar": [
+   {
+    "player": "A. Ayoubi",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.116
+   },
+   {
+    "player": "Clarismario Rodrigues",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.14
+   },
+   {
+    "player": "N. Mileusnić",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.143
+   },
+   {
+    "player": "H. Politidis",
+    "team": "Melbourne City",
+    "role": "LF",
+    "distance_m": 0.179
+   },
+   {
+    "player": "Nicolas Milanovic",
+    "team": "Western Sydney",
+    "role": "LW",
+    "distance_m": 0.182
+   }
+  ]
+ },
+ {
+  "player": "R. Bozinovski",
+  "team": "Western United",
+  "role": "RM",
+  "minutes": 230,
+  "most_similar": [
+   {
+    "player": "A. Thurgate",
+    "team": "Western United",
+    "role": "LM",
+    "distance_m": 0.171
+   },
+   {
+    "player": "Walid Shour",
+    "team": "Brisbane FC",
+    "role": "RDM",
+    "distance_m": 0.203
+   },
+   {
+    "player": "W. Kamijo",
+    "team": "Sydney FC",
+    "role": "RM",
+    "distance_m": 0.208
+   },
+   {
+    "player": "O. Priestman",
+    "team": "Western Sydney",
+    "role": "RM",
+    "distance_m": 0.21
+   },
+   {
+    "player": "F. Deli",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.228
+   }
+  ]
+ },
+ {
+  "player": "J. O'Shea",
+  "team": "Brisbane FC",
+  "role": "LDM",
+  "minutes": 227,
+  "most_similar": [
+   {
+    "player": "J. Oluwayemi",
+    "team": "Wellington P FC",
+    "role": "GK",
+    "distance_m": 0.228
+   },
+   {
+    "player": "M. Leckie",
+    "team": "Melbourne City",
+    "role": "RM",
+    "distance_m": 0.233
+   },
+   {
+    "player": "L. Rose",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.237
+   },
+   {
+    "player": "O. Sail",
+    "team": "Perth Glory",
+    "role": "GK",
+    "distance_m": 0.252
+   },
+   {
+    "player": "P. Retre",
+    "team": "Wellington P FC",
+    "role": "RM",
+    "distance_m": 0.257
+   }
+  ]
+ },
+ {
+  "player": "A. McCalmont",
+  "team": "CC Mariners",
+  "role": "LM",
+  "minutes": 226,
+  "most_similar": [
+   {
+    "player": "H. Eames",
+    "team": "CC Mariners",
+    "role": "RM",
+    "distance_m": 0.137
+   },
+   {
+    "player": "R. Teague",
+    "team": "Melbourne V FC",
+    "role": "RDM",
+    "distance_m": 0.178
+   },
+   {
+    "player": "K. Grozos",
+    "team": "Newcastle",
+    "role": "RDM",
+    "distance_m": 0.182
+   },
+   {
+    "player": "J. Caletti",
+    "team": "Brisbane FC",
+    "role": "RDM",
+    "distance_m": 0.186
+   },
+   {
+    "player": "W. Kamijo",
+    "team": "Sydney FC",
+    "role": "RM",
+    "distance_m": 0.198
+   }
+  ]
+ },
+ {
+  "player": "K. Trewin",
+  "team": "Melbourne City",
+  "role": "DM",
+  "minutes": 223,
+  "most_similar": [
+   {
+    "player": "Isaias",
+    "team": "Adelaide United",
+    "role": "RDM",
+    "distance_m": 0.232
+   },
+   {
+    "player": "F. Deli",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.241
+   },
+   {
+    "player": "C. Howieson",
+    "team": "Auckland FC",
+    "role": "RM",
+    "distance_m": 0.242
+   },
+   {
+    "player": "M. Al-Taay",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.252
+   },
+   {
+    "player": "O. Priestman",
+    "team": "Western Sydney",
+    "role": "RM",
+    "distance_m": 0.26
+   }
+  ]
+ },
+ {
+  "player": "P. Beach",
+  "team": "Melbourne City",
+  "role": "GK",
+  "minutes": 223,
+  "most_similar": [
+   {
+    "player": "T. Ostler",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.207
+   },
+   {
+    "player": "M. Vartuli",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.234
+   },
+   {
+    "player": "N. Walker",
+    "team": "Wellington P FC",
+    "role": "LW",
+    "distance_m": 0.245
+   },
+   {
+    "player": "J. Lolley",
+    "team": "Sydney FC",
+    "role": "RW",
+    "distance_m": 0.248
+   },
+   {
+    "player": "C. Cook",
+    "team": "Perth Glory",
+    "role": "GK",
+    "distance_m": 0.259
+   }
+  ]
+ },
+ {
+  "player": "A. Behich",
+  "team": "Melbourne City",
+  "role": "LB",
+  "minutes": 223,
+  "most_similar": [
+   {
+    "player": "H. Sakai",
+    "team": "Auckland FC",
+    "role": "RB",
+    "distance_m": 0.147
+   },
+   {
+    "player": "Javi López",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.148
+   },
+   {
+    "player": "B. Garuccio",
+    "team": "Western United",
+    "role": "LB",
+    "distance_m": 0.172
+   },
+   {
+    "player": "J. Clisby",
+    "team": "Western Sydney",
+    "role": "LB",
+    "distance_m": 0.175
+   },
+   {
+    "player": "J. Rawlins",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.178
+   }
+  ]
+ },
+ {
+  "player": "N. Atkinson",
+  "team": "Melbourne City",
+  "role": "RB",
+  "minutes": 223,
+  "most_similar": [
+   {
+    "player": "E. Cox",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.196
+   },
+   {
+    "player": "R. Kitto",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.204
+   },
+   {
+    "player": "J. Delianov",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.222
+   },
+   {
+    "player": "H. Devenish-Meares",
+    "team": "Sydney FC",
+    "role": "GK",
+    "distance_m": 0.238
+   },
+   {
+    "player": "A. Burke-Gilroy",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.241
+   }
+  ]
+ },
+ {
+  "player": "K. Bos",
+  "team": "Melbourne V FC",
+  "role": "LB",
+  "minutes": 221,
+  "most_similar": [
+   {
+    "player": "J. Hingert",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.07
+   },
+   {
+    "player": "K. Adamson",
+    "team": "Macarthur FC",
+    "role": "RB",
+    "distance_m": 0.091
+   },
+   {
+    "player": "Z. de Jesus",
+    "team": "Sydney FC",
+    "role": "RB",
+    "distance_m": 0.096
+   },
+   {
+    "player": "C. Elliott",
+    "team": "Auckland FC",
+    "role": "RB",
+    "distance_m": 0.11
+   },
+   {
+    "player": "A. Burke-Gilroy",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.127
+   }
+  ]
+ },
+ {
+  "player": "D. Pierias",
+  "team": "Adelaide United",
+  "role": "RB",
+  "minutes": 219,
+  "most_similar": [
+   {
+    "player": "S. Roux",
+    "team": "CC Mariners",
+    "role": "RWB",
+    "distance_m": 0.129
+   },
+   {
+    "player": "T. Payne",
+    "team": "Wellington P FC",
+    "role": "RWB",
+    "distance_m": 0.164
+   },
+   {
+    "player": "L. Mauragis",
+    "team": "CC Mariners",
+    "role": "LWB",
+    "distance_m": 0.204
+   },
+   {
+    "player": "S. Sutton",
+    "team": "Wellington P FC",
+    "role": "LWB",
+    "distance_m": 0.234
+   },
+   {
+    "player": "D. Ingham",
+    "team": "Newcastle",
+    "role": "RB",
+    "distance_m": 0.242
+   }
+  ]
+ },
+ {
+  "player": "P. Kikianis",
+  "team": "Adelaide United",
+  "role": "LCB",
+  "minutes": 219,
+  "most_similar": [
+   {
+    "player": "S. Wootton",
+    "team": "Wellington P FC",
+    "role": "LCB",
+    "distance_m": 0.142
+   },
+   {
+    "player": "T. Mrčela",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.156
+   },
+   {
+    "player": "D. Hall",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.158
+   },
+   {
+    "player": "S. Souprayen",
+    "team": "Melbourne City",
+    "role": "LCB",
+    "distance_m": 0.168
+   },
+   {
+    "player": "N. Pijnaker",
+    "team": "Auckland FC",
+    "role": "LCB",
+    "distance_m": 0.185
+   }
+  ]
+ },
+ {
+  "player": "K. Jelacic",
+  "team": "Brisbane FC",
+  "role": "CF",
+  "minutes": 217,
+  "most_similar": [
+   {
+    "player": "Z. Clough",
+    "team": "Adelaide United",
+    "role": "RW",
+    "distance_m": 0.132
+   },
+   {
+    "player": "N. Velupillay",
+    "team": "Melbourne V FC",
+    "role": "LW",
+    "distance_m": 0.152
+   },
+   {
+    "player": "Nicolas Milanovic",
+    "team": "Western Sydney",
+    "role": "LW",
+    "distance_m": 0.167
+   },
+   {
+    "player": "A. Zimarino",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.187
+   },
+   {
+    "player": "J. Yull",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.201
+   }
+  ]
+ },
+ {
+  "player": "H. Steele",
+  "team": "CC Mariners",
+  "role": "LM",
+  "minutes": 214,
+  "most_similar": [
+   {
+    "player": "Walid Shour",
+    "team": "Brisbane FC",
+    "role": "RDM",
+    "distance_m": 0.192
+   },
+   {
+    "player": "A. Thurgate",
+    "team": "Western United",
+    "role": "LM",
+    "distance_m": 0.216
+   },
+   {
+    "player": "C. Timmins",
+    "team": "Newcastle",
+    "role": "LDM",
+    "distance_m": 0.222
+   },
+   {
+    "player": "F. Gallegos",
+    "team": "Auckland FC",
+    "role": "LM",
+    "distance_m": 0.222
+   },
+   {
+    "player": "L. Verstraete",
+    "team": "Auckland FC",
+    "role": "RM",
+    "distance_m": 0.242
+   }
+  ]
+ },
+ {
+  "player": "L. Mauragis",
+  "team": "CC Mariners",
+  "role": "LWB",
+  "minutes": 210,
+  "most_similar": [
+   {
+    "player": "S. Sutton",
+    "team": "Wellington P FC",
+    "role": "LWB",
+    "distance_m": 0.186
+   },
+   {
+    "player": "D. Pierias",
+    "team": "Adelaide United",
+    "role": "RB",
+    "distance_m": 0.204
+   },
+   {
+    "player": "T. Payne",
+    "team": "Wellington P FC",
+    "role": "RWB",
+    "distance_m": 0.216
+   },
+   {
+    "player": "S. Roux",
+    "team": "CC Mariners",
+    "role": "RWB",
+    "distance_m": 0.22
+   },
+   {
+    "player": "J. Lolley",
+    "team": "Sydney FC",
+    "role": "RW",
+    "distance_m": 0.282
+   }
+  ]
+ },
+ {
+  "player": "E. Alagich",
+  "team": "Adelaide United",
+  "role": "LDM",
+  "minutes": 209,
+  "most_similar": [
+   {
+    "player": "J. Valadon",
+    "team": "Melbourne V FC",
+    "role": "LDM",
+    "distance_m": 0.16
+   },
+   {
+    "player": "Juan Mata",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.162
+   },
+   {
+    "player": "Isaias",
+    "team": "Adelaide United",
+    "role": "RDM",
+    "distance_m": 0.165
+   },
+   {
+    "player": "P. Retre",
+    "team": "Wellington P FC",
+    "role": "RM",
+    "distance_m": 0.18
+   },
+   {
+    "player": "M. Al-Taay",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.213
+   }
+  ]
+ },
+ {
+  "player": "B. Hamill",
+  "team": "Melbourne V FC",
+  "role": "RCB",
+  "minutes": 209,
+  "most_similar": [
+   {
+    "player": "H. Bility",
+    "team": "Brisbane FC",
+    "role": "LCB",
+    "distance_m": 0.095
+   },
+   {
+    "player": "N. Pijnaker",
+    "team": "Auckland FC",
+    "role": "LCB",
+    "distance_m": 0.113
+   },
+   {
+    "player": "T. Smith",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.121
+   },
+   {
+    "player": "G. Ferreyra",
+    "team": "Melbourne City",
+    "role": "RCB",
+    "distance_m": 0.134
+   },
+   {
+    "player": "L. Jackson",
+    "team": "Melbourne V FC",
+    "role": "LCB",
+    "distance_m": 0.148
+   }
+  ]
+ },
+ {
+  "player": "J. Oluwayemi",
+  "team": "Wellington P FC",
+  "role": "GK",
+  "minutes": 207,
+  "most_similar": [
+   {
+    "player": "M. Acton",
+    "team": "Brisbane FC",
+    "role": "GK",
+    "distance_m": 0.173
+   },
+   {
+    "player": "M. Langerak",
+    "team": "Melbourne V FC",
+    "role": "GK",
+    "distance_m": 0.185
+   },
+   {
+    "player": "A. Paulsen",
+    "team": "Auckland FC",
+    "role": "GK",
+    "distance_m": 0.193
+   },
+   {
+    "player": "L. Thomas",
+    "team": "Western Sydney",
+    "role": "GK",
+    "distance_m": 0.197
+   },
+   {
+    "player": "M. Sutton",
+    "team": "Western United",
+    "role": "GK",
+    "distance_m": 0.197
+   }
+  ]
+ },
+ {
+  "player": "A. Rufer",
+  "team": "Wellington P FC",
+  "role": "DM",
+  "minutes": 207,
+  "most_similar": [
+   {
+    "player": "W. Kamijo",
+    "team": "Sydney FC",
+    "role": "RM",
+    "distance_m": 0.172
+   },
+   {
+    "player": "K. Grozos",
+    "team": "Newcastle",
+    "role": "RDM",
+    "distance_m": 0.184
+   },
+   {
+    "player": "A. Thurgate",
+    "team": "Western United",
+    "role": "LM",
+    "distance_m": 0.21
+   },
+   {
+    "player": "R. Teague",
+    "team": "Melbourne V FC",
+    "role": "RDM",
+    "distance_m": 0.224
+   },
+   {
+    "player": "H. Eames",
+    "team": "CC Mariners",
+    "role": "RM",
+    "distance_m": 0.226
+   }
+  ]
+ },
+ {
+  "player": "K. Barbarouses",
+  "team": "Wellington P FC",
+  "role": "CF",
+  "minutes": 207,
+  "most_similar": [
+   {
+    "player": "D. Williams",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.159
+   },
+   {
+    "player": "B. Borrello",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.2
+   },
+   {
+    "player": "V. Germain",
+    "team": "Macarthur FC",
+    "role": "CF",
+    "distance_m": 0.204
+   },
+   {
+    "player": "G. May",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.226
+   },
+   {
+    "player": "P. Klimala",
+    "team": "Sydney FC",
+    "role": "CF",
+    "distance_m": 0.245
+   }
+  ]
+ },
+ {
+  "player": "S. Wootton",
+  "team": "Wellington P FC",
+  "role": "LCB",
+  "minutes": 207,
+  "most_similar": [
+   {
+    "player": "A. Bonetig",
+    "team": "Western Sydney",
+    "role": "LCB",
+    "distance_m": 0.131
+   },
+   {
+    "player": "P. Kikianis",
+    "team": "Adelaide United",
+    "role": "LCB",
+    "distance_m": 0.142
+   },
+   {
+    "player": "S. Souprayen",
+    "team": "Melbourne City",
+    "role": "LCB",
+    "distance_m": 0.156
+   },
+   {
+    "player": "P. Cancar",
+    "team": "Newcastle",
+    "role": "RCB",
+    "distance_m": 0.173
+   },
+   {
+    "player": "Roderick Miranda",
+    "team": "Melbourne V FC",
+    "role": "LCB",
+    "distance_m": 0.178
+   }
+  ]
+ },
+ {
+  "player": "S. Souprayen",
+  "team": "Melbourne City",
+  "role": "LCB",
+  "minutes": 206,
+  "most_similar": [
+   {
+    "player": "S. Wootton",
+    "team": "Wellington P FC",
+    "role": "LCB",
+    "distance_m": 0.156
+   },
+   {
+    "player": "Roderick Miranda",
+    "team": "Melbourne V FC",
+    "role": "LCB",
+    "distance_m": 0.156
+   },
+   {
+    "player": "P. Kikianis",
+    "team": "Adelaide United",
+    "role": "LCB",
+    "distance_m": 0.168
+   },
+   {
+    "player": "B. Kaltak",
+    "team": "CC Mariners",
+    "role": "RCB",
+    "distance_m": 0.192
+   },
+   {
+    "player": "T. Mrčela",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.194
+   }
+  ]
+ },
+ {
+  "player": "R. Danzaki",
+  "team": "Western United",
+  "role": "LW",
+  "minutes": 204,
+  "most_similar": [
+   {
+    "player": "N. Mileusnić",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.13
+   },
+   {
+    "player": "L. Vickery",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.14
+   },
+   {
+    "player": "A. Walatee",
+    "team": "Western United",
+    "role": "LW",
+    "distance_m": 0.153
+   },
+   {
+    "player": "A. Faisal",
+    "team": "CC Mariners",
+    "role": "LW",
+    "distance_m": 0.171
+   },
+   {
+    "player": "S. Khaoui",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.173
+   }
+  ]
+ },
+ {
+  "player": "N. Velupillay",
+  "team": "Melbourne V FC",
+  "role": "LW",
+  "minutes": 203,
+  "most_similar": [
+   {
+    "player": "Z. Clough",
+    "team": "Adelaide United",
+    "role": "RW",
+    "distance_m": 0.122
+   },
+   {
+    "player": "J. Yull",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.126
+   },
+   {
+    "player": "E. Adams",
+    "team": "Newcastle",
+    "role": "RW",
+    "distance_m": 0.131
+   },
+   {
+    "player": "Nicolas Milanovic",
+    "team": "Western Sydney",
+    "role": "LW",
+    "distance_m": 0.138
+   },
+   {
+    "player": "H. Ishige",
+    "team": "Wellington P FC",
+    "role": "LF",
+    "distance_m": 0.146
+   }
+  ]
+ },
+ {
+  "player": "Z. Machach",
+  "team": "Melbourne V FC",
+  "role": "AM",
+  "minutes": 203,
+  "most_similar": [
+   {
+    "player": "F. Bérenguer",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.166
+   },
+   {
+    "player": "A. Kuen",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.202
+   },
+   {
+    "player": "M. Rojas",
+    "team": "Wellington P FC",
+    "role": "CF",
+    "distance_m": 0.202
+   },
+   {
+    "player": "A. Ouahim",
+    "team": "Sydney FC",
+    "role": "LW",
+    "distance_m": 0.203
+   },
+   {
+    "player": "J. Pearman",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.214
+   }
+  ]
+ },
+ {
+  "player": "H. Bility",
+  "team": "Brisbane FC",
+  "role": "LCB",
+  "minutes": 202,
+  "most_similar": [
+   {
+    "player": "B. Hamill",
+    "team": "Melbourne V FC",
+    "role": "RCB",
+    "distance_m": 0.095
+   },
+   {
+    "player": "L. Herrington",
+    "team": "Brisbane FC",
+    "role": "RCB",
+    "distance_m": 0.138
+   },
+   {
+    "player": "N. Pijnaker",
+    "team": "Auckland FC",
+    "role": "LCB",
+    "distance_m": 0.149
+   },
+   {
+    "player": "G. Ferreyra",
+    "team": "Melbourne City",
+    "role": "RCB",
+    "distance_m": 0.153
+   },
+   {
+    "player": "A. Lebib",
+    "team": "Perth Glory",
+    "role": "RCB",
+    "distance_m": 0.163
+   }
+  ]
+ },
+ {
+  "player": "B. Vriends",
+  "team": "Adelaide United",
+  "role": "RCB",
+  "minutes": 201,
+  "most_similar": [
+   {
+    "player": "B. Warland",
+    "team": "Brisbane FC",
+    "role": "LCB",
+    "distance_m": 0.106
+   },
+   {
+    "player": "A. Lebib",
+    "team": "Perth Glory",
+    "role": "RCB",
+    "distance_m": 0.128
+   },
+   {
+    "player": "K. Shaw",
+    "team": "Sydney FC",
+    "role": "LCB",
+    "distance_m": 0.169
+   },
+   {
+    "player": "J. Donachie",
+    "team": "Western United",
+    "role": "RCB",
+    "distance_m": 0.182
+   },
+   {
+    "player": "J. Damevski",
+    "team": "Macarthur FC",
+    "role": "LCB",
+    "distance_m": 0.184
+   }
+  ]
+ },
+ {
+  "player": "D. Arzani",
+  "team": "Melbourne V FC",
+  "role": "RW",
+  "minutes": 199,
+  "most_similar": [
+   {
+    "player": "M. Tilio",
+    "team": "Melbourne City",
+    "role": "RM",
+    "distance_m": 0.155
+   },
+   {
+    "player": "M. Jakoliš",
+    "team": "Macarthur FC",
+    "role": "CF",
+    "distance_m": 0.167
+   },
+   {
+    "player": "H. Ishige",
+    "team": "Wellington P FC",
+    "role": "LF",
+    "distance_m": 0.184
+   },
+   {
+    "player": "L. Vickery",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.193
+   },
+   {
+    "player": "Y. Cohen",
+    "team": "Melbourne City",
+    "role": "RF",
+    "distance_m": 0.2
+   }
+  ]
+ },
+ {
+  "player": "C. Elliott",
+  "team": "Auckland FC",
+  "role": "RB",
+  "minutes": 197,
+  "most_similar": [
+   {
+    "player": "K. Bos",
+    "team": "Melbourne V FC",
+    "role": "LB",
+    "distance_m": 0.11
+   },
+   {
+    "player": "J. Hingert",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.111
+   },
+   {
+    "player": "Z. de Jesus",
+    "team": "Sydney FC",
+    "role": "RB",
+    "distance_m": 0.124
+   },
+   {
+    "player": "A. Burke-Gilroy",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.126
+   },
+   {
+    "player": "K. Adamson",
+    "team": "Macarthur FC",
+    "role": "RB",
+    "distance_m": 0.131
+   }
+  ]
+ },
+ {
+  "player": "M. Grimaldi",
+  "team": "Western United",
+  "role": "RW",
+  "minutes": 196,
+  "most_similar": [
+   {
+    "player": "A. Badolato",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.167
+   },
+   {
+    "player": "J. Anasmo",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.217
+   },
+   {
+    "player": "B. Brandtman",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.245
+   },
+   {
+    "player": "T. Aquilina",
+    "team": "Newcastle",
+    "role": "LW",
+    "distance_m": 0.247
+   },
+   {
+    "player": "R. Piscopo",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.254
+   }
+  ]
+ },
+ {
+  "player": "A. Kuol",
+  "team": "CC Mariners",
+  "role": "CF",
+  "minutes": 191,
+  "most_similar": [
+   {
+    "player": "N. Vergos",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.168
+   },
+   {
+    "player": "M. Mata",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.179
+   },
+   {
+    "player": "B. Fornaroli",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.187
+   },
+   {
+    "player": "A. Taggart",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.193
+   },
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.222
+   }
+  ]
+ },
+ {
+  "player": "I. Hughes",
+  "team": "Wellington P FC",
+  "role": "CB",
+  "minutes": 187,
+  "most_similar": [
+   {
+    "player": "T. Uskok",
+    "team": "Macarthur FC",
+    "role": "RCB",
+    "distance_m": 0.188
+   },
+   {
+    "player": "D. Herrington",
+    "team": "CC Mariners",
+    "role": "RCB",
+    "distance_m": 0.208
+   },
+   {
+    "player": "J. Damevski",
+    "team": "Macarthur FC",
+    "role": "LCB",
+    "distance_m": 0.212
+   },
+   {
+    "player": "A. Popovic",
+    "team": "Sydney FC",
+    "role": "RCB",
+    "distance_m": 0.213
+   },
+   {
+    "player": "T. Mourdoukoutas",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.229
+   }
+  ]
+ },
+ {
+  "player": "C. Theoharous",
+  "team": "CC Mariners",
+  "role": "LW",
+  "minutes": 187,
+  "most_similar": [
+   {
+    "player": "E. Adams",
+    "team": "Newcastle",
+    "role": "RW",
+    "distance_m": 0.134
+   },
+   {
+    "player": "B. Halloran",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.137
+   },
+   {
+    "player": "J. Yull",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.168
+   },
+   {
+    "player": "Vitor Feijão",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.176
+   },
+   {
+    "player": "N. Velupillay",
+    "team": "Melbourne V FC",
+    "role": "LW",
+    "distance_m": 0.177
+   }
+  ]
+ },
+ {
+  "player": "Z. Clough",
+  "team": "Adelaide United",
+  "role": "RW",
+  "minutes": 186,
+  "most_similar": [
+   {
+    "player": "N. Velupillay",
+    "team": "Melbourne V FC",
+    "role": "LW",
+    "distance_m": 0.122
+   },
+   {
+    "player": "K. Jelacic",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.132
+   },
+   {
+    "player": "J. Yull",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.14
+   },
+   {
+    "player": "Nicolas Milanovic",
+    "team": "Western Sydney",
+    "role": "LW",
+    "distance_m": 0.162
+   },
+   {
+    "player": "L. Wales",
+    "team": "Perth Glory",
+    "role": "LW",
+    "distance_m": 0.18
+   }
+  ]
+ },
+ {
+  "player": "T. Payne",
+  "team": "Wellington P FC",
+  "role": "RWB",
+  "minutes": 184,
+  "most_similar": [
+   {
+    "player": "D. Pierias",
+    "team": "Adelaide United",
+    "role": "RB",
+    "distance_m": 0.164
+   },
+   {
+    "player": "S. Roux",
+    "team": "CC Mariners",
+    "role": "RWB",
+    "distance_m": 0.18
+   },
+   {
+    "player": "L. Mauragis",
+    "team": "CC Mariners",
+    "role": "LWB",
+    "distance_m": 0.216
+   },
+   {
+    "player": "R. Kitto",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.239
+   },
+   {
+    "player": "Mikael Doka",
+    "team": "CC Mariners",
+    "role": "RWB",
+    "distance_m": 0.279
+   }
+  ]
+ },
+ {
+  "player": "M. Mata",
+  "team": "Auckland FC",
+  "role": "CF",
+  "minutes": 182,
+  "most_similar": [
+   {
+    "player": "N. Vergos",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.095
+   },
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.121
+   },
+   {
+    "player": "N. Duarte",
+    "team": "CC Mariners",
+    "role": "CF",
+    "distance_m": 0.133
+   },
+   {
+    "player": "H. Sawyer",
+    "team": "Macarthur FC",
+    "role": "CF",
+    "distance_m": 0.153
+   },
+   {
+    "player": "B. Fornaroli",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.157
+   }
+  ]
+ },
+ {
+  "player": "S. Mauk",
+  "team": "Adelaide United",
+  "role": "AM",
+  "minutes": 181,
+  "most_similar": [
+   {
+    "player": "A. Kuen",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.171
+   },
+   {
+    "player": "F. Bérenguer",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.194
+   },
+   {
+    "player": "R. Piscopo",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.212
+   },
+   {
+    "player": "Z. Machach",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.227
+   },
+   {
+    "player": "A. Ouahim",
+    "team": "Sydney FC",
+    "role": "LW",
+    "distance_m": 0.261
+   }
+  ]
+ },
+ {
+  "player": "A. Burke-Gilroy",
+  "team": "Brisbane FC",
+  "role": "RB",
+  "minutes": 179,
+  "most_similar": [
+   {
+    "player": "J. Hingert",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.121
+   },
+   {
+    "player": "C. Elliott",
+    "team": "Auckland FC",
+    "role": "RB",
+    "distance_m": 0.126
+   },
+   {
+    "player": "K. Bos",
+    "team": "Melbourne V FC",
+    "role": "LB",
+    "distance_m": 0.127
+   },
+   {
+    "player": "J. Courtney-Perkins",
+    "team": "Sydney FC",
+    "role": "LCB",
+    "distance_m": 0.139
+   },
+   {
+    "player": "K. Adamson",
+    "team": "Macarthur FC",
+    "role": "RB",
+    "distance_m": 0.15
+   }
+  ]
+ },
+ {
+  "player": "J. Randall",
+  "team": "Auckland FC",
+  "role": "CF",
+  "minutes": 174,
+  "most_similar": [
+   {
+    "player": "J. Kucharski",
+    "team": "Sydney FC",
+    "role": "RW",
+    "distance_m": 0.206
+   },
+   {
+    "player": "M. Memeti",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.23
+   },
+   {
+    "player": "J. Temelkovski",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.237
+   },
+   {
+    "player": "C. Ikonomidis",
+    "team": "Macarthur FC",
+    "role": "RW",
+    "distance_m": 0.241
+   },
+   {
+    "player": "M. Ruhs",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.284
+   }
+  ]
+ },
+ {
+  "player": "S. Sutton",
+  "team": "Wellington P FC",
+  "role": "LWB",
+  "minutes": 170,
+  "most_similar": [
+   {
+    "player": "L. Mauragis",
+    "team": "CC Mariners",
+    "role": "LWB",
+    "distance_m": 0.186
+   },
+   {
+    "player": "S. Roux",
+    "team": "CC Mariners",
+    "role": "RWB",
+    "distance_m": 0.205
+   },
+   {
+    "player": "D. Pierias",
+    "team": "Adelaide United",
+    "role": "RB",
+    "distance_m": 0.234
+   },
+   {
+    "player": "R. Kitto",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.272
+   },
+   {
+    "player": "D. Ingham",
+    "team": "Newcastle",
+    "role": "RB",
+    "distance_m": 0.291
+   }
+  ]
+ },
+ {
+  "player": "J. Rawlins",
+  "team": "Melbourne V FC",
+  "role": "RB",
+  "minutes": 170,
+  "most_similar": [
+   {
+    "player": "I. Vujica",
+    "team": "Macarthur FC",
+    "role": "LWB",
+    "distance_m": 0.135
+   },
+   {
+    "player": "T. Okamoto",
+    "team": "Perth Glory",
+    "role": "RB",
+    "distance_m": 0.148
+   },
+   {
+    "player": "F. Talladira",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.178
+   },
+   {
+    "player": "A. Behich",
+    "team": "Melbourne City",
+    "role": "LB",
+    "distance_m": 0.178
+   },
+   {
+    "player": "T. Imai",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.178
+   }
+  ]
+ },
+ {
+  "player": "M. Ruhs",
+  "team": "Western United",
+  "role": "CF",
+  "minutes": 170,
+  "most_similar": [
+   {
+    "player": "M. Memeti",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.148
+   },
+   {
+    "player": "M. Antonsson",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.164
+   },
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.166
+   },
+   {
+    "player": "Z. Sapsford",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.173
+   },
+   {
+    "player": "N. Botić",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.186
+   }
+  ]
+ },
+ {
+  "player": "H. Ishige",
+  "team": "Wellington P FC",
+  "role": "LF",
+  "minutes": 167,
+  "most_similar": [
+   {
+    "player": "B. Halloran",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.138
+   },
+   {
+    "player": "E. Adams",
+    "team": "Newcastle",
+    "role": "RW",
+    "distance_m": 0.144
+   },
+   {
+    "player": "N. Velupillay",
+    "team": "Melbourne V FC",
+    "role": "LW",
+    "distance_m": 0.146
+   },
+   {
+    "player": "J. Yull",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.152
+   },
+   {
+    "player": "M. Tilio",
+    "team": "Melbourne City",
+    "role": "RM",
+    "distance_m": 0.16
+   }
+  ]
+ },
+ {
+  "player": "Roderick Miranda",
+  "team": "Melbourne V FC",
+  "role": "LCB",
+  "minutes": 165,
+  "most_similar": [
+   {
+    "player": "S. Souprayen",
+    "team": "Melbourne City",
+    "role": "LCB",
+    "distance_m": 0.156
+   },
+   {
+    "player": "T. Smith",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.157
+   },
+   {
+    "player": "N. Pijnaker",
+    "team": "Auckland FC",
+    "role": "LCB",
+    "distance_m": 0.167
+   },
+   {
+    "player": "T. Mrčela",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.177
+   },
+   {
+    "player": "S. Wootton",
+    "team": "Wellington P FC",
+    "role": "LCB",
+    "distance_m": 0.178
+   }
+  ]
+ },
+ {
+  "player": "J. Donachie",
+  "team": "Western United",
+  "role": "RCB",
+  "minutes": 164,
+  "most_similar": [
+   {
+    "player": "A. Lebib",
+    "team": "Perth Glory",
+    "role": "RCB",
+    "distance_m": 0.112
+   },
+   {
+    "player": "B. Warland",
+    "team": "Brisbane FC",
+    "role": "LCB",
+    "distance_m": 0.145
+   },
+   {
+    "player": "J. Damevski",
+    "team": "Macarthur FC",
+    "role": "LCB",
+    "distance_m": 0.155
+   },
+   {
+    "player": "T. Mourdoukoutas",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.175
+   },
+   {
+    "player": "G. Ferreyra",
+    "team": "Melbourne City",
+    "role": "RCB",
+    "distance_m": 0.181
+   }
+  ]
+ },
+ {
+  "player": "G. Ferreyra",
+  "team": "Melbourne City",
+  "role": "RCB",
+  "minutes": 164,
+  "most_similar": [
+   {
+    "player": "D. Leonard",
+    "team": "Western United",
+    "role": "LCB",
+    "distance_m": 0.126
+   },
+   {
+    "player": "B. Hamill",
+    "team": "Melbourne V FC",
+    "role": "RCB",
+    "distance_m": 0.134
+   },
+   {
+    "player": "J. King",
+    "team": "Sydney FC",
+    "role": "CB",
+    "distance_m": 0.143
+   },
+   {
+    "player": "H. Bility",
+    "team": "Brisbane FC",
+    "role": "LCB",
+    "distance_m": 0.153
+   },
+   {
+    "player": "T. Mourdoukoutas",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.171
+   }
+  ]
+ },
+ {
+  "player": "L. Jackson",
+  "team": "Melbourne V FC",
+  "role": "LCB",
+  "minutes": 156,
+  "most_similar": [
+   {
+    "player": "P. Cancar",
+    "team": "Newcastle",
+    "role": "RCB",
+    "distance_m": 0.076
+   },
+   {
+    "player": "N. Pijnaker",
+    "team": "Auckland FC",
+    "role": "LCB",
+    "distance_m": 0.129
+   },
+   {
+    "player": "D. Hall",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.132
+   },
+   {
+    "player": "B. Hamill",
+    "team": "Melbourne V FC",
+    "role": "RCB",
+    "distance_m": 0.148
+   },
+   {
+    "player": "T. Smith",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.162
+   }
+  ]
+ },
+ {
+  "player": "K. Nagasawa",
+  "team": "Wellington P FC",
+  "role": "RM",
+  "minutes": 156,
+  "most_similar": [
+   {
+    "player": "J. Hollman",
+    "team": "Macarthur FC",
+    "role": "AM",
+    "distance_m": 0.22
+   },
+   {
+    "player": "A. Segecic",
+    "team": "Sydney FC",
+    "role": "LW",
+    "distance_m": 0.243
+   },
+   {
+    "player": "M. Leckie",
+    "team": "Melbourne City",
+    "role": "RM",
+    "distance_m": 0.249
+   },
+   {
+    "player": "J. O'Shea",
+    "team": "Brisbane FC",
+    "role": "LDM",
+    "distance_m": 0.259
+   },
+   {
+    "player": "J. Oluwayemi",
+    "team": "Wellington P FC",
+    "role": "GK",
+    "distance_m": 0.269
+   }
+  ]
+ },
+ {
+  "player": "Vitor Feijão",
+  "team": "CC Mariners",
+  "role": "RW",
+  "minutes": 154,
+  "most_similar": [
+   {
+    "player": "A. Faisal",
+    "team": "CC Mariners",
+    "role": "LW",
+    "distance_m": 0.172
+   },
+   {
+    "player": "C. Theoharous",
+    "team": "CC Mariners",
+    "role": "LW",
+    "distance_m": 0.176
+   },
+   {
+    "player": "L. Wales",
+    "team": "Perth Glory",
+    "role": "LW",
+    "distance_m": 0.185
+   },
+   {
+    "player": "N. Velupillay",
+    "team": "Melbourne V FC",
+    "role": "LW",
+    "distance_m": 0.204
+   },
+   {
+    "player": "N. Mileusnić",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.221
+   }
+  ]
+ },
+ {
+  "player": "T. Mrčela",
+  "team": "Perth Glory",
+  "role": "LCB",
+  "minutes": 154,
+  "most_similar": [
+   {
+    "player": "N. Pijnaker",
+    "team": "Auckland FC",
+    "role": "LCB",
+    "distance_m": 0.134
+   },
+   {
+    "player": "T. Smith",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.135
+   },
+   {
+    "player": "J. Damevski",
+    "team": "Macarthur FC",
+    "role": "LCB",
+    "distance_m": 0.139
+   },
+   {
+    "player": "P. Kikianis",
+    "team": "Adelaide United",
+    "role": "LCB",
+    "distance_m": 0.156
+   },
+   {
+    "player": "D. Hall",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.165
+   }
+  ]
+ },
+ {
+  "player": "N. Pennington",
+  "team": "Perth Glory",
+  "role": "LM",
+  "minutes": 154,
+  "most_similar": [
+   {
+    "player": "T. Gomulka",
+    "team": "Perth Glory",
+    "role": "RM",
+    "distance_m": 0.202
+   },
+   {
+    "player": "K. Grozos",
+    "team": "Newcastle",
+    "role": "RDM",
+    "distance_m": 0.207
+   },
+   {
+    "player": "F. Deli",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.218
+   },
+   {
+    "player": "M. Al-Taay",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.218
+   },
+   {
+    "player": "Isaias",
+    "team": "Adelaide United",
+    "role": "RDM",
+    "distance_m": 0.224
+   }
+  ]
+ },
+ {
+  "player": "L. Herrington",
+  "team": "Brisbane FC",
+  "role": "RCB",
+  "minutes": 154,
+  "most_similar": [
+   {
+    "player": "H. Bility",
+    "team": "Brisbane FC",
+    "role": "LCB",
+    "distance_m": 0.138
+   },
+   {
+    "player": "A. Lebib",
+    "team": "Perth Glory",
+    "role": "RCB",
+    "distance_m": 0.162
+   },
+   {
+    "player": "G. Ferreyra",
+    "team": "Melbourne City",
+    "role": "RCB",
+    "distance_m": 0.178
+   },
+   {
+    "player": "B. Hamill",
+    "team": "Melbourne V FC",
+    "role": "RCB",
+    "distance_m": 0.179
+   },
+   {
+    "player": "J. Donachie",
+    "team": "Western United",
+    "role": "RCB",
+    "distance_m": 0.202
+   }
+  ]
+ },
+ {
+  "player": "M. Freke",
+  "team": "Brisbane FC",
+  "role": "GK",
+  "minutes": 154,
+  "most_similar": [
+   {
+    "player": "A. Paulsen",
+    "team": "Auckland FC",
+    "role": "GK",
+    "distance_m": 0.139
+   },
+   {
+    "player": "E. Cox",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.147
+   },
+   {
+    "player": "M. Sutton",
+    "team": "Western United",
+    "role": "GK",
+    "distance_m": 0.149
+   },
+   {
+    "player": "H. Devenish-Meares",
+    "team": "Sydney FC",
+    "role": "GK",
+    "distance_m": 0.168
+   },
+   {
+    "player": "L. Thomas",
+    "team": "Western Sydney",
+    "role": "GK",
+    "distance_m": 0.185
+   }
+  ]
+ },
+ {
+  "player": "B. Fornaroli",
+  "team": "Melbourne V FC",
+  "role": "CF",
+  "minutes": 153,
+  "most_similar": [
+   {
+    "player": "M. Mata",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.157
+   },
+   {
+    "player": "N. Vergos",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.164
+   },
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.184
+   },
+   {
+    "player": "A. Kuol",
+    "team": "CC Mariners",
+    "role": "CF",
+    "distance_m": 0.187
+   },
+   {
+    "player": "P. Klimala",
+    "team": "Sydney FC",
+    "role": "CF",
+    "distance_m": 0.203
+   }
+  ]
+ },
+ {
+  "player": "H. Eames",
+  "team": "CC Mariners",
+  "role": "RM",
+  "minutes": 151,
+  "most_similar": [
+   {
+    "player": "A. McCalmont",
+    "team": "CC Mariners",
+    "role": "LM",
+    "distance_m": 0.137
+   },
+   {
+    "player": "K. Grozos",
+    "team": "Newcastle",
+    "role": "RDM",
+    "distance_m": 0.181
+   },
+   {
+    "player": "J. Caletti",
+    "team": "Brisbane FC",
+    "role": "RDM",
+    "distance_m": 0.192
+   },
+   {
+    "player": "F. Gallegos",
+    "team": "Auckland FC",
+    "role": "LM",
+    "distance_m": 0.207
+   },
+   {
+    "player": "R. Teague",
+    "team": "Melbourne V FC",
+    "role": "RDM",
+    "distance_m": 0.218
+   }
+  ]
+ },
+ {
+  "player": "A. Cáceres",
+  "team": "Sydney FC",
+  "role": "LM",
+  "minutes": 148,
+  "most_similar": [
+   {
+    "player": "P. Retre",
+    "team": "Wellington P FC",
+    "role": "RM",
+    "distance_m": 0.196
+   },
+   {
+    "player": "L. Rose",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.225
+   },
+   {
+    "player": "E. Alagich",
+    "team": "Adelaide United",
+    "role": "LDM",
+    "distance_m": 0.243
+   },
+   {
+    "player": "S. Ugarković",
+    "team": "Melbourne City",
+    "role": "LM",
+    "distance_m": 0.245
+   },
+   {
+    "player": "F. Gallegos",
+    "team": "Auckland FC",
+    "role": "LM",
+    "distance_m": 0.245
+   }
+  ]
+ },
+ {
+  "player": "H. Devenish-Meares",
+  "team": "Sydney FC",
+  "role": "GK",
+  "minutes": 148,
+  "most_similar": [
+   {
+    "player": "E. Cox",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.129
+   },
+   {
+    "player": "M. Sutton",
+    "team": "Western United",
+    "role": "GK",
+    "distance_m": 0.136
+   },
+   {
+    "player": "A. Paulsen",
+    "team": "Auckland FC",
+    "role": "GK",
+    "distance_m": 0.162
+   },
+   {
+    "player": "M. Freke",
+    "team": "Brisbane FC",
+    "role": "GK",
+    "distance_m": 0.168
+   },
+   {
+    "player": "D. Peraic-Cullen",
+    "team": "CC Mariners",
+    "role": "GK",
+    "distance_m": 0.176
+   }
+  ]
+ },
+ {
+  "player": "R. Grant",
+  "team": "Sydney FC",
+  "role": "RWB",
+  "minutes": 148,
+  "most_similar": [
+   {
+    "player": "C. Piper",
+    "team": "Wellington P FC",
+    "role": "RCB",
+    "distance_m": 0.172
+   },
+   {
+    "player": "A. Behich",
+    "team": "Melbourne City",
+    "role": "LB",
+    "distance_m": 0.252
+   },
+   {
+    "player": "J. Risdon",
+    "team": "Perth Glory",
+    "role": "RB",
+    "distance_m": 0.257
+   },
+   {
+    "player": "M. Jurman",
+    "team": "Macarthur FC",
+    "role": "LCB",
+    "distance_m": 0.257
+   },
+   {
+    "player": "H. Sakai",
+    "team": "Auckland FC",
+    "role": "RB",
+    "distance_m": 0.261
+   }
+  ]
+ },
+ {
+  "player": "J. Courtney-Perkins",
+  "team": "Sydney FC",
+  "role": "LCB",
+  "minutes": 148,
+  "most_similar": [
+   {
+    "player": "J. Inserra",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.124
+   },
+   {
+    "player": "A. Burke-Gilroy",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.139
+   },
+   {
+    "player": "K. Bos",
+    "team": "Melbourne V FC",
+    "role": "LB",
+    "distance_m": 0.151
+   },
+   {
+    "player": "J. Hingert",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.159
+   },
+   {
+    "player": "K. Adamson",
+    "team": "Macarthur FC",
+    "role": "RB",
+    "distance_m": 0.172
+   }
+  ]
+ },
+ {
+  "player": "R. Kitto",
+  "team": "Adelaide United",
+  "role": "LB",
+  "minutes": 147,
+  "most_similar": [
+   {
+    "player": "J. Delianov",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.181
+   },
+   {
+    "player": "S. Roux",
+    "team": "CC Mariners",
+    "role": "RWB",
+    "distance_m": 0.183
+   },
+   {
+    "player": "E. Cox",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.188
+   },
+   {
+    "player": "N. Atkinson",
+    "team": "Melbourne City",
+    "role": "RB",
+    "distance_m": 0.204
+   },
+   {
+    "player": "M. Freke",
+    "team": "Brisbane FC",
+    "role": "GK",
+    "distance_m": 0.237
+   }
+  ]
+ },
+ {
+  "player": "Nicolas Milanovic",
+  "team": "Western Sydney",
+  "role": "LW",
+  "minutes": 146,
+  "most_similar": [
+   {
+    "player": "N. Velupillay",
+    "team": "Melbourne V FC",
+    "role": "LW",
+    "distance_m": 0.138
+   },
+   {
+    "player": "T. Ostler",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.155
+   },
+   {
+    "player": "Z. Clough",
+    "team": "Adelaide United",
+    "role": "RW",
+    "distance_m": 0.162
+   },
+   {
+    "player": "K. Jelacic",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.167
+   },
+   {
+    "player": "H. Ishige",
+    "team": "Wellington P FC",
+    "role": "LF",
+    "distance_m": 0.172
+   }
+  ]
+ },
+ {
+  "player": "A. Bonetig",
+  "team": "Western Sydney",
+  "role": "LCB",
+  "minutes": 146,
+  "most_similar": [
+   {
+    "player": "S. Wootton",
+    "team": "Wellington P FC",
+    "role": "LCB",
+    "distance_m": 0.131
+   },
+   {
+    "player": "P. Cancar",
+    "team": "Newcastle",
+    "role": "RCB",
+    "distance_m": 0.163
+   },
+   {
+    "player": "L. Jackson",
+    "team": "Melbourne V FC",
+    "role": "LCB",
+    "distance_m": 0.188
+   },
+   {
+    "player": "P. Kikianis",
+    "team": "Adelaide United",
+    "role": "LCB",
+    "distance_m": 0.204
+   },
+   {
+    "player": "D. Hall",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.229
+   }
+  ]
+ },
+ {
+  "player": "L. Thomas",
+  "team": "Western Sydney",
+  "role": "GK",
+  "minutes": 146,
+  "most_similar": [
+   {
+    "player": "A. Paulsen",
+    "team": "Auckland FC",
+    "role": "GK",
+    "distance_m": 0.161
+   },
+   {
+    "player": "M. Sutton",
+    "team": "Western United",
+    "role": "GK",
+    "distance_m": 0.176
+   },
+   {
+    "player": "J. Delianov",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.179
+   },
+   {
+    "player": "M. Freke",
+    "team": "Brisbane FC",
+    "role": "GK",
+    "distance_m": 0.185
+   },
+   {
+    "player": "M. Acton",
+    "team": "Brisbane FC",
+    "role": "GK",
+    "distance_m": 0.191
+   }
+  ]
+ },
+ {
+  "player": "I. Vujica",
+  "team": "Macarthur FC",
+  "role": "LWB",
+  "minutes": 145,
+  "most_similar": [
+   {
+    "player": "D. Ingham",
+    "team": "Newcastle",
+    "role": "RB",
+    "distance_m": 0.118
+   },
+   {
+    "player": "T. Okamoto",
+    "team": "Perth Glory",
+    "role": "RB",
+    "distance_m": 0.128
+   },
+   {
+    "player": "J. Rawlins",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.135
+   },
+   {
+    "player": "H. Van Der Saag",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.16
+   },
+   {
+    "player": "C. Brown",
+    "team": "Brisbane FC",
+    "role": "LB",
+    "distance_m": 0.163
+   }
+  ]
+ },
+ {
+  "player": "F. Kurto",
+  "team": "Macarthur FC",
+  "role": "GK",
+  "minutes": 145,
+  "most_similar": [
+   {
+    "player": "O. Sail",
+    "team": "Perth Glory",
+    "role": "GK",
+    "distance_m": 0.115
+   },
+   {
+    "player": "M. Sutton",
+    "team": "Western United",
+    "role": "GK",
+    "distance_m": 0.152
+   },
+   {
+    "player": "D. Peraic-Cullen",
+    "team": "CC Mariners",
+    "role": "GK",
+    "distance_m": 0.182
+   },
+   {
+    "player": "A. Paulsen",
+    "team": "Auckland FC",
+    "role": "GK",
+    "distance_m": 0.184
+   },
+   {
+    "player": "H. Devenish-Meares",
+    "team": "Sydney FC",
+    "role": "GK",
+    "distance_m": 0.187
+   }
+  ]
+ },
+ {
+  "player": "L. Brattan",
+  "team": "Macarthur FC",
+  "role": "DM",
+  "minutes": 145,
+  "most_similar": [
+   {
+    "player": "D. Scicluna",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.176
+   },
+   {
+    "player": "L. Amos",
+    "team": "Perth Glory",
+    "role": "LM",
+    "distance_m": 0.208
+   },
+   {
+    "player": "J. Brimmer",
+    "team": "Auckland FC",
+    "role": "LM",
+    "distance_m": 0.227
+   },
+   {
+    "player": "L. Rose",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.234
+   },
+   {
+    "player": "Léo Sena",
+    "team": "Sydney FC",
+    "role": "LDM",
+    "distance_m": 0.262
+   }
+  ]
+ },
+ {
+  "player": "M. Jakoliš",
+  "team": "Macarthur FC",
+  "role": "CF",
+  "minutes": 145,
+  "most_similar": [
+   {
+    "player": "D. Arzani",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.167
+   },
+   {
+    "player": "B. Folami",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.204
+   },
+   {
+    "player": "H. Ishige",
+    "team": "Wellington P FC",
+    "role": "LF",
+    "distance_m": 0.235
+   },
+   {
+    "player": "Clarismario Rodrigues",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.239
+   },
+   {
+    "player": "Y. Cohen",
+    "team": "Melbourne City",
+    "role": "RF",
+    "distance_m": 0.246
+   }
+  ]
+ },
+ {
+  "player": "T. Uskok",
+  "team": "Macarthur FC",
+  "role": "RCB",
+  "minutes": 145,
+  "most_similar": [
+   {
+    "player": "T. Sainsbury",
+    "team": "CC Mariners",
+    "role": "CB",
+    "distance_m": 0.158
+   },
+   {
+    "player": "A. Popovic",
+    "team": "Sydney FC",
+    "role": "RCB",
+    "distance_m": 0.178
+   },
+   {
+    "player": "I. Hughes",
+    "team": "Wellington P FC",
+    "role": "CB",
+    "distance_m": 0.188
+   },
+   {
+    "player": "T. Mrčela",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.249
+   },
+   {
+    "player": "Roderick Miranda",
+    "team": "Melbourne V FC",
+    "role": "LCB",
+    "distance_m": 0.25
+   }
+  ]
+ },
+ {
+  "player": "M. Francois",
+  "team": "Auckland FC",
+  "role": "LW",
+  "minutes": 145,
+  "most_similar": [
+   {
+    "player": "D. Bosnjak",
+    "team": "Macarthur FC",
+    "role": "RW",
+    "distance_m": 0.126
+   },
+   {
+    "player": "K. Rahmani",
+    "team": "Melbourne City",
+    "role": "LW",
+    "distance_m": 0.178
+   },
+   {
+    "player": "H. Crawford",
+    "team": "Adelaide United",
+    "role": "RW",
+    "distance_m": 0.204
+   },
+   {
+    "player": "N. Moreno",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.218
+   },
+   {
+    "player": "H. Politidis",
+    "team": "Melbourne City",
+    "role": "LF",
+    "distance_m": 0.22
+   }
+  ]
+ },
+ {
+  "player": "Walid Shour",
+  "team": "Brisbane FC",
+  "role": "RDM",
+  "minutes": 143,
+  "most_similar": [
+   {
+    "player": "A. Thurgate",
+    "team": "Western United",
+    "role": "LM",
+    "distance_m": 0.147
+   },
+   {
+    "player": "C. Timmins",
+    "team": "Newcastle",
+    "role": "LDM",
+    "distance_m": 0.186
+   },
+   {
+    "player": "H. Steele",
+    "team": "CC Mariners",
+    "role": "LM",
+    "distance_m": 0.192
+   },
+   {
+    "player": "R. Bozinovski",
+    "team": "Western United",
+    "role": "RM",
+    "distance_m": 0.203
+   },
+   {
+    "player": "O. Priestman",
+    "team": "Western Sydney",
+    "role": "RM",
+    "distance_m": 0.204
+   }
+  ]
+ },
+ {
+  "player": "M. Sheridan",
+  "team": "Wellington P FC",
+  "role": "RCB",
+  "minutes": 143,
+  "most_similar": [
+   {
+    "player": "D. Peraic-Cullen",
+    "team": "CC Mariners",
+    "role": "GK",
+    "distance_m": 0.254
+   },
+   {
+    "player": "J. Delianov",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.281
+   },
+   {
+    "player": "C. Cook",
+    "team": "Perth Glory",
+    "role": "GK",
+    "distance_m": 0.292
+   },
+   {
+    "player": "J. Carluccio",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.309
+   },
+   {
+    "player": "E. Cox",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.315
+   }
+  ]
+ },
+ {
+  "player": "S. Roux",
+  "team": "CC Mariners",
+  "role": "RWB",
+  "minutes": 141,
+  "most_similar": [
+   {
+    "player": "D. Pierias",
+    "team": "Adelaide United",
+    "role": "RB",
+    "distance_m": 0.129
+   },
+   {
+    "player": "T. Payne",
+    "team": "Wellington P FC",
+    "role": "RWB",
+    "distance_m": 0.18
+   },
+   {
+    "player": "R. Kitto",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.183
+   },
+   {
+    "player": "D. Ingham",
+    "team": "Newcastle",
+    "role": "RB",
+    "distance_m": 0.198
+   },
+   {
+    "player": "S. Sutton",
+    "team": "Wellington P FC",
+    "role": "LWB",
+    "distance_m": 0.205
+   }
+  ]
+ },
+ {
+  "player": "C. Piper",
+  "team": "Wellington P FC",
+  "role": "RCB",
+  "minutes": 140,
+  "most_similar": [
+   {
+    "player": "R. Grant",
+    "team": "Sydney FC",
+    "role": "RWB",
+    "distance_m": 0.172
+   },
+   {
+    "player": "R. Scott",
+    "team": "Newcastle",
+    "role": "GK",
+    "distance_m": 0.236
+   },
+   {
+    "player": "T. Imai",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.259
+   },
+   {
+    "player": "J. Duncan",
+    "team": "Melbourne V FC",
+    "role": "GK",
+    "distance_m": 0.283
+   },
+   {
+    "player": "N. Atkinson",
+    "team": "Melbourne City",
+    "role": "RB",
+    "distance_m": 0.287
+   }
+  ]
+ },
+ {
+  "player": "M. Caputo",
+  "team": "Melbourne City",
+  "role": "RF",
+  "minutes": 140,
+  "most_similar": [
+   {
+    "player": "T. Waddingham",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.245
+   },
+   {
+    "player": "M. Antonsson",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.263
+   },
+   {
+    "player": "N. Vergos",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.263
+   },
+   {
+    "player": "A. Taggart",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.264
+   },
+   {
+    "player": "A. Goodwin",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.278
+   }
+  ]
+ },
+ {
+  "player": "J. Clisby",
+  "team": "Western Sydney",
+  "role": "LB",
+  "minutes": 140,
+  "most_similar": [
+   {
+    "player": "Javi López",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.144
+   },
+   {
+    "player": "H. Sakai",
+    "team": "Auckland FC",
+    "role": "RB",
+    "distance_m": 0.149
+   },
+   {
+    "player": "H. Van Der Saag",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.15
+   },
+   {
+    "player": "B. Garuccio",
+    "team": "Western United",
+    "role": "LB",
+    "distance_m": 0.162
+   },
+   {
+    "player": "F. Talladira",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.173
+   }
+  ]
+ },
+ {
+  "player": "M. Langerak",
+  "team": "Melbourne V FC",
+  "role": "GK",
+  "minutes": 139,
+  "most_similar": [
+   {
+    "player": "A. Paulsen",
+    "team": "Auckland FC",
+    "role": "GK",
+    "distance_m": 0.153
+   },
+   {
+    "player": "E. Cox",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.165
+   },
+   {
+    "player": "J. Delianov",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.171
+   },
+   {
+    "player": "J. Oluwayemi",
+    "team": "Wellington P FC",
+    "role": "GK",
+    "distance_m": 0.185
+   },
+   {
+    "player": "R. Scott",
+    "team": "Newcastle",
+    "role": "GK",
+    "distance_m": 0.19
+   }
+  ]
+ },
+ {
+  "player": "J. Duncan",
+  "team": "Melbourne V FC",
+  "role": "GK",
+  "minutes": 139,
+  "most_similar": [
+   {
+    "player": "R. Scott",
+    "team": "Newcastle",
+    "role": "GK",
+    "distance_m": 0.106
+   },
+   {
+    "player": "E. Cox",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.183
+   },
+   {
+    "player": "M. Freke",
+    "team": "Brisbane FC",
+    "role": "GK",
+    "distance_m": 0.189
+   },
+   {
+    "player": "H. Devenish-Meares",
+    "team": "Sydney FC",
+    "role": "GK",
+    "distance_m": 0.194
+   },
+   {
+    "player": "M. Langerak",
+    "team": "Melbourne V FC",
+    "role": "GK",
+    "distance_m": 0.198
+   }
+  ]
+ },
+ {
+  "player": "L. Gillion",
+  "team": "Auckland FC",
+  "role": "LW",
+  "minutes": 138,
+  "most_similar": [
+   {
+    "player": "R. Najjarine",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.178
+   },
+   {
+    "player": "J. Anasmo",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.232
+   },
+   {
+    "player": "A. Hammond",
+    "team": "Western Sydney",
+    "role": "RW",
+    "distance_m": 0.249
+   },
+   {
+    "player": "L. Rogerson",
+    "team": "Auckland FC",
+    "role": "RW",
+    "distance_m": 0.281
+   },
+   {
+    "player": "K. Ngo",
+    "team": "Perth Glory",
+    "role": "LW",
+    "distance_m": 0.282
+   }
+  ]
+ },
+ {
+  "player": "T. Russell",
+  "team": "Western United",
+  "role": "RB",
+  "minutes": 136,
+  "most_similar": [
+   {
+    "player": "B. Garuccio",
+    "team": "Western United",
+    "role": "LB",
+    "distance_m": 0.111
+   },
+   {
+    "player": "F. Talladira",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.117
+   },
+   {
+    "player": "L. Zabala",
+    "team": "Brisbane FC",
+    "role": "LB",
+    "distance_m": 0.117
+   },
+   {
+    "player": "F. De Vries",
+    "team": "Auckland FC",
+    "role": "LB",
+    "distance_m": 0.131
+   },
+   {
+    "player": "Javi López",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.149
+   }
+  ]
+ },
+ {
+  "player": "K. Adamson",
+  "team": "Macarthur FC",
+  "role": "RB",
+  "minutes": 135,
+  "most_similar": [
+   {
+    "player": "K. Bos",
+    "team": "Melbourne V FC",
+    "role": "LB",
+    "distance_m": 0.091
+   },
+   {
+    "player": "J. Hingert",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.109
+   },
+   {
+    "player": "Z. de Jesus",
+    "team": "Sydney FC",
+    "role": "RB",
+    "distance_m": 0.127
+   },
+   {
+    "player": "C. Elliott",
+    "team": "Auckland FC",
+    "role": "RB",
+    "distance_m": 0.131
+   },
+   {
+    "player": "A. Burke-Gilroy",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.15
+   }
+  ]
+ },
+ {
+  "player": "J. Brillante",
+  "team": "Western Sydney",
+  "role": "RCB",
+  "minutes": 134,
+  "most_similar": [
+   {
+    "player": "D. Pelekanos",
+    "team": "Western Sydney",
+    "role": "RCB",
+    "distance_m": 0.18
+   },
+   {
+    "player": "A. Popovic",
+    "team": "Sydney FC",
+    "role": "RCB",
+    "distance_m": 0.304
+   },
+   {
+    "player": "T. Sainsbury",
+    "team": "CC Mariners",
+    "role": "CB",
+    "distance_m": 0.313
+   },
+   {
+    "player": "T. Uskok",
+    "team": "Macarthur FC",
+    "role": "RCB",
+    "distance_m": 0.318
+   },
+   {
+    "player": "B. Kaltak",
+    "team": "CC Mariners",
+    "role": "RCB",
+    "distance_m": 0.365
+   }
+  ]
+ },
+ {
+  "player": "J. Barnett",
+  "team": "Adelaide United",
+  "role": "RDM",
+  "minutes": 133,
+  "most_similar": [
+   {
+    "player": "S. Klein",
+    "team": "Brisbane FC",
+    "role": "RM",
+    "distance_m": 0.179
+   },
+   {
+    "player": "J. Lauton",
+    "team": "Western United",
+    "role": "RM",
+    "distance_m": 0.194
+   },
+   {
+    "player": "M. Scarcella",
+    "team": "Newcastle",
+    "role": "AM",
+    "distance_m": 0.198
+   },
+   {
+    "player": "Z. Schreiber",
+    "team": "Melbourne City",
+    "role": "DM",
+    "distance_m": 0.202
+   },
+   {
+    "player": "C. Timmins",
+    "team": "Newcastle",
+    "role": "LDM",
+    "distance_m": 0.247
+   }
+  ]
+ },
+ {
+  "player": "T. Waddingham",
+  "team": "Brisbane FC",
+  "role": "CF",
+  "minutes": 133,
+  "most_similar": [
+   {
+    "player": "M. Antonsson",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.123
+   },
+   {
+    "player": "A. Goodwin",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.184
+   },
+   {
+    "player": "Rafael Struick",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.185
+   },
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.186
+   },
+   {
+    "player": "B. Gibson",
+    "team": "Newcastle",
+    "role": "CF",
+    "distance_m": 0.217
+   }
+  ]
+ },
+ {
+  "player": "R. Piscopo",
+  "team": "Melbourne V FC",
+  "role": "AM",
+  "minutes": 132,
+  "most_similar": [
+   {
+    "player": "A. Ouahim",
+    "team": "Sydney FC",
+    "role": "LW",
+    "distance_m": 0.165
+   },
+   {
+    "player": "Q. MacNicol",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.185
+   },
+   {
+    "player": "F. Bérenguer",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.201
+   },
+   {
+    "player": "S. Mauk",
+    "team": "Adelaide United",
+    "role": "AM",
+    "distance_m": 0.212
+   },
+   {
+    "player": "A. Kuen",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.217
+   }
+  ]
+ },
+ {
+  "player": "L. Jovanovic",
+  "team": "Adelaide United",
+  "role": "CF",
+  "minutes": 131,
+  "most_similar": [
+   {
+    "player": "N. Vergos",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.116
+   },
+   {
+    "player": "M. Mata",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.121
+   },
+   {
+    "player": "H. Sawyer",
+    "team": "Macarthur FC",
+    "role": "CF",
+    "distance_m": 0.124
+   },
+   {
+    "player": "N. Duarte",
+    "team": "CC Mariners",
+    "role": "CF",
+    "distance_m": 0.134
+   },
+   {
+    "player": "B. Gibson",
+    "team": "Newcastle",
+    "role": "CF",
+    "distance_m": 0.139
+   }
+  ]
+ },
+ {
+  "player": "M. Tilio",
+  "team": "Melbourne City",
+  "role": "RM",
+  "minutes": 130,
+  "most_similar": [
+   {
+    "player": "B. Halloran",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.154
+   },
+   {
+    "player": "D. Arzani",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.155
+   },
+   {
+    "player": "H. Ishige",
+    "team": "Wellington P FC",
+    "role": "LF",
+    "distance_m": 0.16
+   },
+   {
+    "player": "L. Vickery",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.168
+   },
+   {
+    "player": "E. Adams",
+    "team": "Newcastle",
+    "role": "RW",
+    "distance_m": 0.18
+   }
+  ]
+ },
+ {
+  "player": "B. Halloran",
+  "team": "Brisbane FC",
+  "role": "RW",
+  "minutes": 127,
+  "most_similar": [
+   {
+    "player": "E. Adams",
+    "team": "Newcastle",
+    "role": "RW",
+    "distance_m": 0.111
+   },
+   {
+    "player": "L. Vickery",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.132
+   },
+   {
+    "player": "C. Theoharous",
+    "team": "CC Mariners",
+    "role": "LW",
+    "distance_m": 0.137
+   },
+   {
+    "player": "H. Ishige",
+    "team": "Wellington P FC",
+    "role": "LF",
+    "distance_m": 0.138
+   },
+   {
+    "player": "J. Yull",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.151
+   }
+  ]
+ },
+ {
+  "player": "M. Memeti",
+  "team": "Melbourne City",
+  "role": "CF",
+  "minutes": 126,
+  "most_similar": [
+   {
+    "player": "M. Ruhs",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.148
+   },
+   {
+    "player": "Z. Sapsford",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.211
+   },
+   {
+    "player": "C. Ikonomidis",
+    "team": "Macarthur FC",
+    "role": "RW",
+    "distance_m": 0.227
+   },
+   {
+    "player": "J. Randall",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.23
+   },
+   {
+    "player": "M. Antonsson",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.232
+   }
+  ]
+ },
+ {
+  "player": "N. Vergos",
+  "team": "Melbourne V FC",
+  "role": "CF",
+  "minutes": 125,
+  "most_similar": [
+   {
+    "player": "M. Mata",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.095
+   },
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.116
+   },
+   {
+    "player": "A. Taggart",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.13
+   },
+   {
+    "player": "H. Sawyer",
+    "team": "Macarthur FC",
+    "role": "CF",
+    "distance_m": 0.147
+   },
+   {
+    "player": "B. Fornaroli",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.164
+   }
+  ]
+ },
+ {
+  "player": "J. Lolley",
+  "team": "Sydney FC",
+  "role": "RW",
+  "minutes": 121,
+  "most_similar": [
+   {
+    "player": "T. Ostler",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.244
+   },
+   {
+    "player": "P. Beach",
+    "team": "Melbourne City",
+    "role": "GK",
+    "distance_m": 0.248
+   },
+   {
+    "player": "M. Vartuli",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.254
+   },
+   {
+    "player": "C. Cook",
+    "team": "Perth Glory",
+    "role": "GK",
+    "distance_m": 0.274
+   },
+   {
+    "player": "L. Mauragis",
+    "team": "CC Mariners",
+    "role": "LWB",
+    "distance_m": 0.282
+   }
+  ]
+ },
+ {
+  "player": "B. Kraev",
+  "team": "Western Sydney",
+  "role": "LW",
+  "minutes": 120,
+  "most_similar": [
+   {
+    "player": "T. Ostler",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.152
+   },
+   {
+    "player": "Nicolas Milanovic",
+    "team": "Western Sydney",
+    "role": "LW",
+    "distance_m": 0.186
+   },
+   {
+    "player": "M. Vartuli",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.187
+   },
+   {
+    "player": "C. Cook",
+    "team": "Perth Glory",
+    "role": "GK",
+    "distance_m": 0.203
+   },
+   {
+    "player": "K. Ngo",
+    "team": "Perth Glory",
+    "role": "LW",
+    "distance_m": 0.219
+   }
+  ]
+ },
+ {
+  "player": "J. Hollman",
+  "team": "Macarthur FC",
+  "role": "AM",
+  "minutes": 117,
+  "most_similar": [
+   {
+    "player": "M. Vartuli",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.194
+   },
+   {
+    "player": "L. Thomas",
+    "team": "Western Sydney",
+    "role": "GK",
+    "distance_m": 0.213
+   },
+   {
+    "player": "K. Nagasawa",
+    "team": "Wellington P FC",
+    "role": "RM",
+    "distance_m": 0.22
+   },
+   {
+    "player": "C. Cook",
+    "team": "Perth Glory",
+    "role": "GK",
+    "distance_m": 0.234
+   },
+   {
+    "player": "Nicolas Milanovic",
+    "team": "Western Sydney",
+    "role": "LW",
+    "distance_m": 0.241
+   }
+  ]
+ },
+ {
+  "player": "A. Walatee",
+  "team": "Western United",
+  "role": "LW",
+  "minutes": 114,
+  "most_similar": [
+   {
+    "player": "R. Danzaki",
+    "team": "Western United",
+    "role": "LW",
+    "distance_m": 0.153
+   },
+   {
+    "player": "S. Khaoui",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.195
+   },
+   {
+    "player": "M. Di Pizio",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.222
+   },
+   {
+    "player": "N. Mileusnić",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.229
+   },
+   {
+    "player": "A. Faisal",
+    "team": "CC Mariners",
+    "role": "LW",
+    "distance_m": 0.24
+   }
+  ]
+ },
+ {
+  "player": "Isaias",
+  "team": "Adelaide United",
+  "role": "RDM",
+  "minutes": 114,
+  "most_similar": [
+   {
+    "player": "M. Al-Taay",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.092
+   },
+   {
+    "player": "J. Valadon",
+    "team": "Melbourne V FC",
+    "role": "LDM",
+    "distance_m": 0.143
+   },
+   {
+    "player": "Juan Mata",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.146
+   },
+   {
+    "player": "C. Howieson",
+    "team": "Auckland FC",
+    "role": "RM",
+    "distance_m": 0.155
+   },
+   {
+    "player": "F. Deli",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.161
+   }
+  ]
+ },
+ {
+  "player": "S. Ugarković",
+  "team": "Melbourne City",
+  "role": "LM",
+  "minutes": 112,
+  "most_similar": [
+   {
+    "player": "A. Cáceres",
+    "team": "Sydney FC",
+    "role": "LM",
+    "distance_m": 0.245
+   },
+   {
+    "player": "P. Retre",
+    "team": "Wellington P FC",
+    "role": "RM",
+    "distance_m": 0.271
+   },
+   {
+    "player": "B. Kraev",
+    "team": "Western Sydney",
+    "role": "LW",
+    "distance_m": 0.275
+   },
+   {
+    "player": "M. Leckie",
+    "team": "Melbourne City",
+    "role": "RM",
+    "distance_m": 0.29
+   },
+   {
+    "player": "K. Ngo",
+    "team": "Perth Glory",
+    "role": "LW",
+    "distance_m": 0.299
+   }
+  ]
+ },
+ {
+  "player": "A. Kuen",
+  "team": "Melbourne City",
+  "role": "CF",
+  "minutes": 111,
+  "most_similar": [
+   {
+    "player": "F. Bérenguer",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.118
+   },
+   {
+    "player": "S. Mauk",
+    "team": "Adelaide United",
+    "role": "AM",
+    "distance_m": 0.171
+   },
+   {
+    "player": "M. Rojas",
+    "team": "Wellington P FC",
+    "role": "CF",
+    "distance_m": 0.184
+   },
+   {
+    "player": "A. Ouahim",
+    "team": "Sydney FC",
+    "role": "LW",
+    "distance_m": 0.195
+   },
+   {
+    "player": "Z. Machach",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.202
+   }
+  ]
+ },
+ {
+  "player": "Z. Sapsford",
+  "team": "Western Sydney",
+  "role": "CF",
+  "minutes": 105,
+  "most_similar": [
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.165
+   },
+   {
+    "player": "N. Duarte",
+    "team": "CC Mariners",
+    "role": "CF",
+    "distance_m": 0.172
+   },
+   {
+    "player": "M. Ruhs",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.173
+   },
+   {
+    "player": "J. Temelkovski",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.182
+   },
+   {
+    "player": "M. Antonsson",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.185
+   }
+  ]
+ },
+ {
+  "player": "C. Ikonomidis",
+  "team": "Macarthur FC",
+  "role": "RW",
+  "minutes": 103,
+  "most_similar": [
+   {
+    "player": "M. Memeti",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.227
+   },
+   {
+    "player": "J. Randall",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.241
+   },
+   {
+    "player": "M. Ruhs",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.258
+   },
+   {
+    "player": "J. Kucharski",
+    "team": "Sydney FC",
+    "role": "RW",
+    "distance_m": 0.26
+   },
+   {
+    "player": "Z. Sapsford",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.281
+   }
+  ]
+ },
+ {
+  "player": "K. Shaw",
+  "team": "Sydney FC",
+  "role": "LCB",
+  "minutes": 99,
+  "most_similar": [
+   {
+    "player": "B. Vriends",
+    "team": "Adelaide United",
+    "role": "RCB",
+    "distance_m": 0.169
+   },
+   {
+    "player": "B. Warland",
+    "team": "Brisbane FC",
+    "role": "LCB",
+    "distance_m": 0.184
+   },
+   {
+    "player": "D. Hall",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.221
+   },
+   {
+    "player": "B. Kaltak",
+    "team": "CC Mariners",
+    "role": "RCB",
+    "distance_m": 0.251
+   },
+   {
+    "player": "A. Lebib",
+    "team": "Perth Glory",
+    "role": "RCB",
+    "distance_m": 0.258
+   }
+  ]
+ },
+ {
+  "player": "B. Warland",
+  "team": "Brisbane FC",
+  "role": "LCB",
+  "minutes": 99,
+  "most_similar": [
+   {
+    "player": "B. Vriends",
+    "team": "Adelaide United",
+    "role": "RCB",
+    "distance_m": 0.106
+   },
+   {
+    "player": "A. Lebib",
+    "team": "Perth Glory",
+    "role": "RCB",
+    "distance_m": 0.127
+   },
+   {
+    "player": "J. Donachie",
+    "team": "Western United",
+    "role": "RCB",
+    "distance_m": 0.145
+   },
+   {
+    "player": "D. Hall",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.167
+   },
+   {
+    "player": "H. Bility",
+    "team": "Brisbane FC",
+    "role": "LCB",
+    "distance_m": 0.175
+   }
+  ]
+ },
+ {
+  "player": "P. Retre",
+  "team": "Wellington P FC",
+  "role": "RM",
+  "minutes": 96,
+  "most_similar": [
+   {
+    "player": "E. Alagich",
+    "team": "Adelaide United",
+    "role": "LDM",
+    "distance_m": 0.18
+   },
+   {
+    "player": "A. Cáceres",
+    "team": "Sydney FC",
+    "role": "LM",
+    "distance_m": 0.196
+   },
+   {
+    "player": "F. Kurto",
+    "team": "Macarthur FC",
+    "role": "GK",
+    "distance_m": 0.224
+   },
+   {
+    "player": "J. Valadon",
+    "team": "Melbourne V FC",
+    "role": "LDM",
+    "distance_m": 0.236
+   },
+   {
+    "player": "O. Sail",
+    "team": "Perth Glory",
+    "role": "GK",
+    "distance_m": 0.236
+   }
+  ]
+ },
+ {
+  "player": "J. Yull",
+  "team": "Adelaide United",
+  "role": "LW",
+  "minutes": 96,
+  "most_similar": [
+   {
+    "player": "E. Adams",
+    "team": "Newcastle",
+    "role": "RW",
+    "distance_m": 0.091
+   },
+   {
+    "player": "N. Velupillay",
+    "team": "Melbourne V FC",
+    "role": "LW",
+    "distance_m": 0.126
+   },
+   {
+    "player": "L. Wales",
+    "team": "Perth Glory",
+    "role": "LW",
+    "distance_m": 0.131
+   },
+   {
+    "player": "Z. Clough",
+    "team": "Adelaide United",
+    "role": "RW",
+    "distance_m": 0.14
+   },
+   {
+    "player": "B. Halloran",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.151
+   }
+  ]
+ },
+ {
+  "player": "F. Bérenguer",
+  "team": "Brisbane FC",
+  "role": "AM",
+  "minutes": 95,
+  "most_similar": [
+   {
+    "player": "A. Kuen",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.118
+   },
+   {
+    "player": "M. Rojas",
+    "team": "Wellington P FC",
+    "role": "CF",
+    "distance_m": 0.153
+   },
+   {
+    "player": "Z. Machach",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.166
+   },
+   {
+    "player": "A. Ouahim",
+    "team": "Sydney FC",
+    "role": "LW",
+    "distance_m": 0.194
+   },
+   {
+    "player": "S. Mauk",
+    "team": "Adelaide United",
+    "role": "AM",
+    "distance_m": 0.194
+   }
+  ]
+ },
+ {
+  "player": "A. Segecic",
+  "team": "Sydney FC",
+  "role": "LW",
+  "minutes": 94,
+  "most_similar": [
+   {
+    "player": "A. Ouahim",
+    "team": "Sydney FC",
+    "role": "LW",
+    "distance_m": 0.226
+   },
+   {
+    "player": "K. Nagasawa",
+    "team": "Wellington P FC",
+    "role": "RM",
+    "distance_m": 0.243
+   },
+   {
+    "player": "F. Bérenguer",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.282
+   },
+   {
+    "player": "R. Piscopo",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.289
+   },
+   {
+    "player": "A. Kuen",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.293
+   }
+  ]
+ },
+ {
+  "player": "T. Ostler",
+  "team": "Perth Glory",
+  "role": "RW",
+  "minutes": 92,
+  "most_similar": [
+   {
+    "player": "M. Vartuli",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.126
+   },
+   {
+    "player": "B. Kraev",
+    "team": "Western Sydney",
+    "role": "LW",
+    "distance_m": 0.152
+   },
+   {
+    "player": "Nicolas Milanovic",
+    "team": "Western Sydney",
+    "role": "LW",
+    "distance_m": 0.155
+   },
+   {
+    "player": "C. Cook",
+    "team": "Perth Glory",
+    "role": "GK",
+    "distance_m": 0.183
+   },
+   {
+    "player": "N. Walker",
+    "team": "Wellington P FC",
+    "role": "LW",
+    "distance_m": 0.2
+   }
+  ]
+ },
+ {
+  "player": "C. Howieson",
+  "team": "Auckland FC",
+  "role": "RM",
+  "minutes": 91,
+  "most_similar": [
+   {
+    "player": "M. Al-Taay",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.131
+   },
+   {
+    "player": "Isaias",
+    "team": "Adelaide United",
+    "role": "RDM",
+    "distance_m": 0.155
+   },
+   {
+    "player": "J. Valadon",
+    "team": "Melbourne V FC",
+    "role": "LDM",
+    "distance_m": 0.158
+   },
+   {
+    "player": "F. Deli",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.178
+   },
+   {
+    "player": "O. Priestman",
+    "team": "Western Sydney",
+    "role": "RM",
+    "distance_m": 0.178
+   }
+  ]
+ },
+ {
+  "player": "C. Talbot",
+  "team": "Melbourne City",
+  "role": "RB",
+  "minutes": 90,
+  "most_similar": [
+   {
+    "player": "L. Zabala",
+    "team": "Brisbane FC",
+    "role": "LB",
+    "distance_m": 0.157
+   },
+   {
+    "player": "J. Inserra",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.166
+   },
+   {
+    "player": "T. Russell",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.189
+   },
+   {
+    "player": "J. Courtney-Perkins",
+    "team": "Sydney FC",
+    "role": "LCB",
+    "distance_m": 0.192
+   },
+   {
+    "player": "F. De Vries",
+    "team": "Auckland FC",
+    "role": "LB",
+    "distance_m": 0.224
+   }
+  ]
+ },
+ {
+  "player": "A. Faisal",
+  "team": "CC Mariners",
+  "role": "LW",
+  "minutes": 89,
+  "most_similar": [
+   {
+    "player": "N. Velupillay",
+    "team": "Melbourne V FC",
+    "role": "LW",
+    "distance_m": 0.146
+   },
+   {
+    "player": "N. Mileusnić",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.156
+   },
+   {
+    "player": "B. Halloran",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.164
+   },
+   {
+    "player": "A. Zimarino",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.169
+   },
+   {
+    "player": "L. Wales",
+    "team": "Perth Glory",
+    "role": "LW",
+    "distance_m": 0.169
+   }
+  ]
+ },
+ {
+  "player": "H. Van Der Saag",
+  "team": "Brisbane FC",
+  "role": "RB",
+  "minutes": 87,
+  "most_similar": [
+   {
+    "player": "J. Clisby",
+    "team": "Western Sydney",
+    "role": "LB",
+    "distance_m": 0.15
+   },
+   {
+    "player": "I. Vujica",
+    "team": "Macarthur FC",
+    "role": "LWB",
+    "distance_m": 0.16
+   },
+   {
+    "player": "D. Ingham",
+    "team": "Newcastle",
+    "role": "RB",
+    "distance_m": 0.172
+   },
+   {
+    "player": "T. Okamoto",
+    "team": "Perth Glory",
+    "role": "RB",
+    "distance_m": 0.208
+   },
+   {
+    "player": "C. Brown",
+    "team": "Brisbane FC",
+    "role": "LB",
+    "distance_m": 0.209
+   }
+  ]
+ },
+ {
+  "player": "D. Pelekanos",
+  "team": "Western Sydney",
+  "role": "RCB",
+  "minutes": 87,
+  "most_similar": [
+   {
+    "player": "J. Brillante",
+    "team": "Western Sydney",
+    "role": "RCB",
+    "distance_m": 0.18
+   },
+   {
+    "player": "A. Popovic",
+    "team": "Sydney FC",
+    "role": "RCB",
+    "distance_m": 0.25
+   },
+   {
+    "player": "T. Uskok",
+    "team": "Macarthur FC",
+    "role": "RCB",
+    "distance_m": 0.26
+   },
+   {
+    "player": "T. Sainsbury",
+    "team": "CC Mariners",
+    "role": "CB",
+    "distance_m": 0.286
+   },
+   {
+    "player": "T. Mourdoukoutas",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.321
+   }
+  ]
+ },
+ {
+  "player": "A. Ouahim",
+  "team": "Sydney FC",
+  "role": "LW",
+  "minutes": 86,
+  "most_similar": [
+   {
+    "player": "R. Piscopo",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.165
+   },
+   {
+    "player": "F. Bérenguer",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.194
+   },
+   {
+    "player": "A. Kuen",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.195
+   },
+   {
+    "player": "T. Quintal",
+    "team": "Sydney FC",
+    "role": "AM",
+    "distance_m": 0.2
+   },
+   {
+    "player": "Z. Machach",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.203
+   }
+  ]
+ },
+ {
+  "player": "H. Ibusuki",
+  "team": "Western United",
+  "role": "CF",
+  "minutes": 85,
+  "most_similar": [
+   {
+    "player": "G. May",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.123
+   },
+   {
+    "player": "F. Bérenguer",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.222
+   },
+   {
+    "player": "B. Borrello",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.226
+   },
+   {
+    "player": "B. Fornaroli",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.228
+   },
+   {
+    "player": "D. Williams",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.247
+   }
+  ]
+ },
+ {
+  "player": "S. Klein",
+  "team": "Brisbane FC",
+  "role": "RM",
+  "minutes": 84,
+  "most_similar": [
+   {
+    "player": "C. Timmins",
+    "team": "Newcastle",
+    "role": "LDM",
+    "distance_m": 0.139
+   },
+   {
+    "player": "L. Verstraete",
+    "team": "Auckland FC",
+    "role": "RM",
+    "distance_m": 0.145
+   },
+   {
+    "player": "J. Barnett",
+    "team": "Adelaide United",
+    "role": "RDM",
+    "distance_m": 0.179
+   },
+   {
+    "player": "O. Priestman",
+    "team": "Western Sydney",
+    "role": "RM",
+    "distance_m": 0.2
+   },
+   {
+    "player": "F. Conchie",
+    "team": "Wellington P FC",
+    "role": "LM",
+    "distance_m": 0.203
+   }
+  ]
+ },
+ {
+  "player": "Douglas Costa",
+  "team": "Sydney FC",
+  "role": "CF",
+  "minutes": 84,
+  "most_similar": [
+   {
+    "player": "B. Borrello",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.218
+   },
+   {
+    "player": "N. Acosta",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.22
+   },
+   {
+    "player": "D. Williams",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.24
+   },
+   {
+    "player": "A. Kuen",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.25
+   },
+   {
+    "player": "F. Bérenguer",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.274
+   }
+  ]
+ },
+ {
+  "player": "A. Goodwin",
+  "team": "Adelaide United",
+  "role": "CF",
+  "minutes": 83,
+  "most_similar": [
+   {
+    "player": "M. Antonsson",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.177
+   },
+   {
+    "player": "N. Duarte",
+    "team": "CC Mariners",
+    "role": "CF",
+    "distance_m": 0.183
+   },
+   {
+    "player": "T. Waddingham",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.184
+   },
+   {
+    "player": "H. Sawyer",
+    "team": "Macarthur FC",
+    "role": "CF",
+    "distance_m": 0.185
+   },
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.199
+   }
+  ]
+ },
+ {
+  "player": "H. Politidis",
+  "team": "Melbourne City",
+  "role": "LF",
+  "minutes": 82,
+  "most_similar": [
+   {
+    "player": "Clarismario Rodrigues",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.142
+   },
+   {
+    "player": "K. Rahmani",
+    "team": "Melbourne City",
+    "role": "LW",
+    "distance_m": 0.176
+   },
+   {
+    "player": "N. Moreno",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.179
+   },
+   {
+    "player": "B. Mazzeo",
+    "team": "Melbourne City",
+    "role": "RF",
+    "distance_m": 0.191
+   },
+   {
+    "player": "J. Brazete",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.193
+   }
+  ]
+ },
+ {
+  "player": "K. Rahmani",
+  "team": "Melbourne City",
+  "role": "LW",
+  "minutes": 81,
+  "most_similar": [
+   {
+    "player": "D. Bosnjak",
+    "team": "Macarthur FC",
+    "role": "RW",
+    "distance_m": 0.127
+   },
+   {
+    "player": "H. Politidis",
+    "team": "Melbourne City",
+    "role": "LF",
+    "distance_m": 0.176
+   },
+   {
+    "player": "M. Francois",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.178
+   },
+   {
+    "player": "Clarismario Rodrigues",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.179
+   },
+   {
+    "player": "N. Moreno",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.187
+   }
+  ]
+ },
+ {
+  "player": "M. Di Pizio",
+  "team": "CC Mariners",
+  "role": "RW",
+  "minutes": 80,
+  "most_similar": [
+   {
+    "player": "S. Khaoui",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.184
+   },
+   {
+    "player": "A. Walatee",
+    "team": "Western United",
+    "role": "LW",
+    "distance_m": 0.222
+   },
+   {
+    "player": "J. Kucharski",
+    "team": "Sydney FC",
+    "role": "RW",
+    "distance_m": 0.244
+   },
+   {
+    "player": "J. Anasmo",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.245
+   },
+   {
+    "player": "A. Faisal",
+    "team": "CC Mariners",
+    "role": "LW",
+    "distance_m": 0.253
+   }
+  ]
+ },
+ {
+  "player": "J. Risdon",
+  "team": "Perth Glory",
+  "role": "RB",
+  "minutes": 80,
+  "most_similar": [
+   {
+    "player": "H. Sakai",
+    "team": "Auckland FC",
+    "role": "RB",
+    "distance_m": 0.1
+   },
+   {
+    "player": "D. Ingham",
+    "team": "Newcastle",
+    "role": "RB",
+    "distance_m": 0.176
+   },
+   {
+    "player": "J. Clisby",
+    "team": "Western Sydney",
+    "role": "LB",
+    "distance_m": 0.192
+   },
+   {
+    "player": "A. Behich",
+    "team": "Melbourne City",
+    "role": "LB",
+    "distance_m": 0.195
+   },
+   {
+    "player": "I. Vujica",
+    "team": "Macarthur FC",
+    "role": "LWB",
+    "distance_m": 0.216
+   }
+  ]
+ },
+ {
+  "player": "C. Cook",
+  "team": "Perth Glory",
+  "role": "GK",
+  "minutes": 80,
+  "most_similar": [
+   {
+    "player": "M. Vartuli",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.13
+   },
+   {
+    "player": "T. Ostler",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.183
+   },
+   {
+    "player": "B. Kraev",
+    "team": "Western Sydney",
+    "role": "LW",
+    "distance_m": 0.203
+   },
+   {
+    "player": "L. Thomas",
+    "team": "Western Sydney",
+    "role": "GK",
+    "distance_m": 0.207
+   },
+   {
+    "player": "J. Hollman",
+    "team": "Macarthur FC",
+    "role": "AM",
+    "distance_m": 0.234
+   }
+  ]
+ },
+ {
+  "player": "A. Lebib",
+  "team": "Perth Glory",
+  "role": "RCB",
+  "minutes": 80,
+  "most_similar": [
+   {
+    "player": "J. Donachie",
+    "team": "Western United",
+    "role": "RCB",
+    "distance_m": 0.112
+   },
+   {
+    "player": "B. Warland",
+    "team": "Brisbane FC",
+    "role": "LCB",
+    "distance_m": 0.127
+   },
+   {
+    "player": "B. Vriends",
+    "team": "Adelaide United",
+    "role": "RCB",
+    "distance_m": 0.128
+   },
+   {
+    "player": "J. Damevski",
+    "team": "Macarthur FC",
+    "role": "LCB",
+    "distance_m": 0.149
+   },
+   {
+    "player": "L. Herrington",
+    "team": "Brisbane FC",
+    "role": "RCB",
+    "distance_m": 0.162
+   }
+  ]
+ },
+ {
+  "player": "T. Gomulka",
+  "team": "Perth Glory",
+  "role": "RM",
+  "minutes": 80,
+  "most_similar": [
+   {
+    "player": "F. Deli",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.126
+   },
+   {
+    "player": "J. Caletti",
+    "team": "Brisbane FC",
+    "role": "RDM",
+    "distance_m": 0.132
+   },
+   {
+    "player": "K. Grozos",
+    "team": "Newcastle",
+    "role": "RDM",
+    "distance_m": 0.136
+   },
+   {
+    "player": "W. Kamijo",
+    "team": "Sydney FC",
+    "role": "RM",
+    "distance_m": 0.148
+   },
+   {
+    "player": "M. Al-Taay",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.175
+   }
+  ]
+ },
+ {
+  "player": "D. Williams",
+  "team": "Perth Glory",
+  "role": "CF",
+  "minutes": 77,
+  "most_similar": [
+   {
+    "player": "B. Borrello",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.138
+   },
+   {
+    "player": "K. Barbarouses",
+    "team": "Wellington P FC",
+    "role": "CF",
+    "distance_m": 0.159
+   },
+   {
+    "player": "G. May",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.211
+   },
+   {
+    "player": "Vitor Feijão",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.238
+   },
+   {
+    "player": "Douglas Costa",
+    "team": "Sydney FC",
+    "role": "CF",
+    "distance_m": 0.24
+   }
+  ]
+ },
+ {
+  "player": "W. Kamijo",
+  "team": "Sydney FC",
+  "role": "RM",
+  "minutes": 75,
+  "most_similar": [
+   {
+    "player": "R. Teague",
+    "team": "Melbourne V FC",
+    "role": "RDM",
+    "distance_m": 0.126
+   },
+   {
+    "player": "K. Grozos",
+    "team": "Newcastle",
+    "role": "RDM",
+    "distance_m": 0.129
+   },
+   {
+    "player": "T. Gomulka",
+    "team": "Perth Glory",
+    "role": "RM",
+    "distance_m": 0.148
+   },
+   {
+    "player": "F. Deli",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.155
+   },
+   {
+    "player": "A. Rufer",
+    "team": "Wellington P FC",
+    "role": "DM",
+    "distance_m": 0.172
+   }
+  ]
+ },
+ {
+  "player": "A. Popovic",
+  "team": "Sydney FC",
+  "role": "RCB",
+  "minutes": 75,
+  "most_similar": [
+   {
+    "player": "T. Uskok",
+    "team": "Macarthur FC",
+    "role": "RCB",
+    "distance_m": 0.178
+   },
+   {
+    "player": "T. Sainsbury",
+    "team": "CC Mariners",
+    "role": "CB",
+    "distance_m": 0.211
+   },
+   {
+    "player": "I. Hughes",
+    "team": "Wellington P FC",
+    "role": "CB",
+    "distance_m": 0.213
+   },
+   {
+    "player": "D. Pelekanos",
+    "team": "Western Sydney",
+    "role": "RCB",
+    "distance_m": 0.25
+   },
+   {
+    "player": "T. Mourdoukoutas",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.266
+   }
+  ]
+ },
+ {
+  "player": "D. Scicluna",
+  "team": "Western Sydney",
+  "role": "LM",
+  "minutes": 75,
+  "most_similar": [
+   {
+    "player": "L. Amos",
+    "team": "Perth Glory",
+    "role": "LM",
+    "distance_m": 0.17
+   },
+   {
+    "player": "L. Brattan",
+    "team": "Macarthur FC",
+    "role": "DM",
+    "distance_m": 0.176
+   },
+   {
+    "player": "L. Rose",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.208
+   },
+   {
+    "player": "Léo Sena",
+    "team": "Sydney FC",
+    "role": "LDM",
+    "distance_m": 0.246
+   },
+   {
+    "player": "K. Grozos",
+    "team": "Newcastle",
+    "role": "RDM",
+    "distance_m": 0.272
+   }
+  ]
+ },
+ {
+  "player": "G. Cléùr",
+  "team": "Western Sydney",
+  "role": "RB",
+  "minutes": 75,
+  "most_similar": [
+   {
+    "player": "T. Russell",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.229
+   },
+   {
+    "player": "J. Clisby",
+    "team": "Western Sydney",
+    "role": "LB",
+    "distance_m": 0.241
+   },
+   {
+    "player": "L. Zabala",
+    "team": "Brisbane FC",
+    "role": "LB",
+    "distance_m": 0.242
+   },
+   {
+    "player": "B. Garuccio",
+    "team": "Western United",
+    "role": "LB",
+    "distance_m": 0.245
+   },
+   {
+    "player": "J. Geria",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.252
+   }
+  ]
+ },
+ {
+  "player": "M. Antonsson",
+  "team": "Western Sydney",
+  "role": "CF",
+  "minutes": 74,
+  "most_similar": [
+   {
+    "player": "T. Waddingham",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.123
+   },
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.144
+   },
+   {
+    "player": "M. Ruhs",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.164
+   },
+   {
+    "player": "M. Mata",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.168
+   },
+   {
+    "player": "A. Goodwin",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.177
+   }
+  ]
+ },
+ {
+  "player": "L. Wales",
+  "team": "Perth Glory",
+  "role": "LW",
+  "minutes": 74,
+  "most_similar": [
+   {
+    "player": "J. Yull",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.131
+   },
+   {
+    "player": "N. Velupillay",
+    "team": "Melbourne V FC",
+    "role": "LW",
+    "distance_m": 0.152
+   },
+   {
+    "player": "E. Adams",
+    "team": "Newcastle",
+    "role": "RW",
+    "distance_m": 0.154
+   },
+   {
+    "player": "A. Faisal",
+    "team": "CC Mariners",
+    "role": "LW",
+    "distance_m": 0.169
+   },
+   {
+    "player": "Z. Clough",
+    "team": "Adelaide United",
+    "role": "RW",
+    "distance_m": 0.18
+   }
+  ]
+ },
+ {
+  "player": "M. Acton",
+  "team": "Brisbane FC",
+  "role": "GK",
+  "minutes": 74,
+  "most_similar": [
+   {
+    "player": "J. Oluwayemi",
+    "team": "Wellington P FC",
+    "role": "GK",
+    "distance_m": 0.173
+   },
+   {
+    "player": "L. Thomas",
+    "team": "Western Sydney",
+    "role": "GK",
+    "distance_m": 0.191
+   },
+   {
+    "player": "D. Peraic-Cullen",
+    "team": "CC Mariners",
+    "role": "GK",
+    "distance_m": 0.192
+   },
+   {
+    "player": "M. Sutton",
+    "team": "Western United",
+    "role": "GK",
+    "distance_m": 0.196
+   },
+   {
+    "player": "A. Paulsen",
+    "team": "Auckland FC",
+    "role": "GK",
+    "distance_m": 0.198
+   }
+  ]
+ },
+ {
+  "player": "J. Pearman",
+  "team": "Perth Glory",
+  "role": "CF",
+  "minutes": 74,
+  "most_similar": [
+   {
+    "player": "L. Bayliss",
+    "team": "Newcastle",
+    "role": "AM",
+    "distance_m": 0.199
+   },
+   {
+    "player": "Z. Machach",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.214
+   },
+   {
+    "player": "F. Bérenguer",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.241
+   },
+   {
+    "player": "A. Kuen",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.272
+   },
+   {
+    "player": "M. Rojas",
+    "team": "Wellington P FC",
+    "role": "CF",
+    "distance_m": 0.274
+   }
+  ]
+ },
+ {
+  "player": "T. Mourdoukoutas",
+  "team": "Perth Glory",
+  "role": "LCB",
+  "minutes": 74,
+  "most_similar": [
+   {
+    "player": "D. Leonard",
+    "team": "Western United",
+    "role": "LCB",
+    "distance_m": 0.131
+   },
+   {
+    "player": "G. Ferreyra",
+    "team": "Melbourne City",
+    "role": "RCB",
+    "distance_m": 0.171
+   },
+   {
+    "player": "J. Damevski",
+    "team": "Macarthur FC",
+    "role": "LCB",
+    "distance_m": 0.174
+   },
+   {
+    "player": "J. Donachie",
+    "team": "Western United",
+    "role": "RCB",
+    "distance_m": 0.175
+   },
+   {
+    "player": "T. Mrčela",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.178
+   }
+  ]
+ },
+ {
+  "player": "A. Taggart",
+  "team": "Perth Glory",
+  "role": "CF",
+  "minutes": 74,
+  "most_similar": [
+   {
+    "player": "N. Vergos",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.13
+   },
+   {
+    "player": "M. Mata",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.166
+   },
+   {
+    "player": "M. Antonsson",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.187
+   },
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.191
+   },
+   {
+    "player": "A. Kuol",
+    "team": "CC Mariners",
+    "role": "CF",
+    "distance_m": 0.193
+   }
+  ]
+ },
+ {
+  "player": "Y. Misao",
+  "team": "Perth Glory",
+  "role": "LB",
+  "minutes": 74,
+  "most_similar": [
+   {
+    "player": "K. Adamson",
+    "team": "Macarthur FC",
+    "role": "RB",
+    "distance_m": 0.176
+   },
+   {
+    "player": "I. Vujica",
+    "team": "Macarthur FC",
+    "role": "LWB",
+    "distance_m": 0.177
+   },
+   {
+    "player": "K. Bos",
+    "team": "Melbourne V FC",
+    "role": "LB",
+    "distance_m": 0.18
+   },
+   {
+    "player": "C. Brown",
+    "team": "Brisbane FC",
+    "role": "LB",
+    "distance_m": 0.186
+   },
+   {
+    "player": "T. Okamoto",
+    "team": "Perth Glory",
+    "role": "RB",
+    "distance_m": 0.189
+   }
+  ]
+ },
+ {
+  "player": "O. Sail",
+  "team": "Perth Glory",
+  "role": "GK",
+  "minutes": 74,
+  "most_similar": [
+   {
+    "player": "F. Kurto",
+    "team": "Macarthur FC",
+    "role": "GK",
+    "distance_m": 0.115
+   },
+   {
+    "player": "M. Sutton",
+    "team": "Western United",
+    "role": "GK",
+    "distance_m": 0.122
+   },
+   {
+    "player": "A. Paulsen",
+    "team": "Auckland FC",
+    "role": "GK",
+    "distance_m": 0.147
+   },
+   {
+    "player": "H. Devenish-Meares",
+    "team": "Sydney FC",
+    "role": "GK",
+    "distance_m": 0.195
+   },
+   {
+    "player": "D. Peraic-Cullen",
+    "team": "CC Mariners",
+    "role": "GK",
+    "distance_m": 0.196
+   }
+  ]
+ },
+ {
+  "player": "L. Zabala",
+  "team": "Brisbane FC",
+  "role": "LB",
+  "minutes": 74,
+  "most_similar": [
+   {
+    "player": "T. Russell",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.117
+   },
+   {
+    "player": "B. Garuccio",
+    "team": "Western United",
+    "role": "LB",
+    "distance_m": 0.145
+   },
+   {
+    "player": "F. Talladira",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.15
+   },
+   {
+    "player": "J. Inserra",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.154
+   },
+   {
+    "player": "C. Talbot",
+    "team": "Melbourne City",
+    "role": "RB",
+    "distance_m": 0.157
+   }
+  ]
+ },
+ {
+  "player": "J. Delianov",
+  "team": "Adelaide United",
+  "role": "GK",
+  "minutes": 74,
+  "most_similar": [
+   {
+    "player": "E. Cox",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.127
+   },
+   {
+    "player": "A. Paulsen",
+    "team": "Auckland FC",
+    "role": "GK",
+    "distance_m": 0.165
+   },
+   {
+    "player": "D. Peraic-Cullen",
+    "team": "CC Mariners",
+    "role": "GK",
+    "distance_m": 0.167
+   },
+   {
+    "player": "M. Langerak",
+    "team": "Melbourne V FC",
+    "role": "GK",
+    "distance_m": 0.171
+   },
+   {
+    "player": "L. Thomas",
+    "team": "Western Sydney",
+    "role": "GK",
+    "distance_m": 0.179
+   }
+  ]
+ },
+ {
+  "player": "K. Boli",
+  "team": "Macarthur FC",
+  "role": "CB",
+  "minutes": 74,
+  "most_similar": [
+   {
+    "player": "T. Mrčela",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.193
+   },
+   {
+    "player": "A. Šušnjar",
+    "team": "Newcastle",
+    "role": "LCB",
+    "distance_m": 0.196
+   },
+   {
+    "player": "T. Smith",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.207
+   },
+   {
+    "player": "N. Pijnaker",
+    "team": "Auckland FC",
+    "role": "LCB",
+    "distance_m": 0.23
+   },
+   {
+    "player": "B. Hamill",
+    "team": "Melbourne V FC",
+    "role": "RCB",
+    "distance_m": 0.257
+   }
+  ]
+ },
+ {
+  "player": "M. Vartuli",
+  "team": "Adelaide United",
+  "role": "GK",
+  "minutes": 73,
+  "most_similar": [
+   {
+    "player": "T. Ostler",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.126
+   },
+   {
+    "player": "C. Cook",
+    "team": "Perth Glory",
+    "role": "GK",
+    "distance_m": 0.13
+   },
+   {
+    "player": "B. Kraev",
+    "team": "Western Sydney",
+    "role": "LW",
+    "distance_m": 0.187
+   },
+   {
+    "player": "J. Hollman",
+    "team": "Macarthur FC",
+    "role": "AM",
+    "distance_m": 0.194
+   },
+   {
+    "player": "L. Thomas",
+    "team": "Western Sydney",
+    "role": "GK",
+    "distance_m": 0.214
+   }
+  ]
+ },
+ {
+  "player": "E. Cox",
+  "team": "Adelaide United",
+  "role": "GK",
+  "minutes": 73,
+  "most_similar": [
+   {
+    "player": "A. Paulsen",
+    "team": "Auckland FC",
+    "role": "GK",
+    "distance_m": 0.107
+   },
+   {
+    "player": "J. Delianov",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.127
+   },
+   {
+    "player": "H. Devenish-Meares",
+    "team": "Sydney FC",
+    "role": "GK",
+    "distance_m": 0.129
+   },
+   {
+    "player": "M. Freke",
+    "team": "Brisbane FC",
+    "role": "GK",
+    "distance_m": 0.147
+   },
+   {
+    "player": "M. Sutton",
+    "team": "Western United",
+    "role": "GK",
+    "distance_m": 0.154
+   }
+  ]
+ },
+ {
+  "player": "C. Hollman",
+  "team": "Sydney FC",
+  "role": "RDM",
+  "minutes": 73,
+  "most_similar": [
+   {
+    "player": "O. Sail",
+    "team": "Perth Glory",
+    "role": "GK",
+    "distance_m": 0.206
+   },
+   {
+    "player": "F. Kurto",
+    "team": "Macarthur FC",
+    "role": "GK",
+    "distance_m": 0.222
+   },
+   {
+    "player": "N. Pennington",
+    "team": "Perth Glory",
+    "role": "LM",
+    "distance_m": 0.27
+   },
+   {
+    "player": "M. Sutton",
+    "team": "Western United",
+    "role": "GK",
+    "distance_m": 0.273
+   },
+   {
+    "player": "A. Paulsen",
+    "team": "Auckland FC",
+    "role": "GK",
+    "distance_m": 0.287
+   }
+  ]
+ },
+ {
+  "player": "Léo Sena",
+  "team": "Sydney FC",
+  "role": "LDM",
+  "minutes": 73,
+  "most_similar": [
+   {
+    "player": "D. Scicluna",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.246
+   },
+   {
+    "player": "L. Brattan",
+    "team": "Macarthur FC",
+    "role": "DM",
+    "distance_m": 0.262
+   },
+   {
+    "player": "L. Amos",
+    "team": "Perth Glory",
+    "role": "LM",
+    "distance_m": 0.289
+   },
+   {
+    "player": "L. Rose",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.348
+   },
+   {
+    "player": "A. Rufer",
+    "team": "Wellington P FC",
+    "role": "DM",
+    "distance_m": 0.392
+   }
+  ]
+ },
+ {
+  "player": "F. Talladira",
+  "team": "Adelaide United",
+  "role": "LB",
+  "minutes": 73,
+  "most_similar": [
+   {
+    "player": "T. Russell",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.117
+   },
+   {
+    "player": "B. Garuccio",
+    "team": "Western United",
+    "role": "LB",
+    "distance_m": 0.126
+   },
+   {
+    "player": "Javi López",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.146
+   },
+   {
+    "player": "L. Zabala",
+    "team": "Brisbane FC",
+    "role": "LB",
+    "distance_m": 0.15
+   },
+   {
+    "player": "A. Pantazopoulos",
+    "team": "Western Sydney",
+    "role": "RB",
+    "distance_m": 0.151
+   }
+  ]
+ },
+ {
+  "player": "R. Scott",
+  "team": "Newcastle",
+  "role": "GK",
+  "minutes": 72,
+  "most_similar": [
+   {
+    "player": "J. Duncan",
+    "team": "Melbourne V FC",
+    "role": "GK",
+    "distance_m": 0.106
+   },
+   {
+    "player": "M. Langerak",
+    "team": "Melbourne V FC",
+    "role": "GK",
+    "distance_m": 0.19
+   },
+   {
+    "player": "E. Cox",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.2
+   },
+   {
+    "player": "F. Kurto",
+    "team": "Macarthur FC",
+    "role": "GK",
+    "distance_m": 0.204
+   },
+   {
+    "player": "A. Paulsen",
+    "team": "Auckland FC",
+    "role": "GK",
+    "distance_m": 0.218
+   }
+  ]
+ },
+ {
+  "player": "T. Aquilina",
+  "team": "Newcastle",
+  "role": "LW",
+  "minutes": 72,
+  "most_similar": [
+   {
+    "player": "J. Yull",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.201
+   },
+   {
+    "player": "N. Moreno",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.205
+   },
+   {
+    "player": "Z. Clough",
+    "team": "Adelaide United",
+    "role": "RW",
+    "distance_m": 0.209
+   },
+   {
+    "player": "J. Anasmo",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.212
+   },
+   {
+    "player": "E. Adams",
+    "team": "Newcastle",
+    "role": "RW",
+    "distance_m": 0.222
+   }
+  ]
+ },
+ {
+  "player": "A. Šušnjar",
+  "team": "Newcastle",
+  "role": "LCB",
+  "minutes": 72,
+  "most_similar": [
+   {
+    "player": "T. Smith",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.133
+   },
+   {
+    "player": "T. Mrčela",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.172
+   },
+   {
+    "player": "N. Pijnaker",
+    "team": "Auckland FC",
+    "role": "LCB",
+    "distance_m": 0.173
+   },
+   {
+    "player": "Roderick Miranda",
+    "team": "Melbourne V FC",
+    "role": "LCB",
+    "distance_m": 0.181
+   },
+   {
+    "player": "K. Boli",
+    "team": "Macarthur FC",
+    "role": "CB",
+    "distance_m": 0.196
+   }
+  ]
+ },
+ {
+  "player": "P. Cancar",
+  "team": "Newcastle",
+  "role": "RCB",
+  "minutes": 72,
+  "most_similar": [
+   {
+    "player": "L. Jackson",
+    "team": "Melbourne V FC",
+    "role": "LCB",
+    "distance_m": 0.076
+   },
+   {
+    "player": "D. Hall",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.146
+   },
+   {
+    "player": "N. Pijnaker",
+    "team": "Auckland FC",
+    "role": "LCB",
+    "distance_m": 0.151
+   },
+   {
+    "player": "T. Smith",
+    "team": "Auckland FC",
+    "role": "RCB",
+    "distance_m": 0.162
+   },
+   {
+    "player": "A. Bonetig",
+    "team": "Western Sydney",
+    "role": "LCB",
+    "distance_m": 0.163
+   }
+  ]
+ },
+ {
+  "player": "K. Grozos",
+  "team": "Newcastle",
+  "role": "RDM",
+  "minutes": 72,
+  "most_similar": [
+   {
+    "player": "W. Kamijo",
+    "team": "Sydney FC",
+    "role": "RM",
+    "distance_m": 0.129
+   },
+   {
+    "player": "J. Caletti",
+    "team": "Brisbane FC",
+    "role": "RDM",
+    "distance_m": 0.133
+   },
+   {
+    "player": "T. Gomulka",
+    "team": "Perth Glory",
+    "role": "RM",
+    "distance_m": 0.136
+   },
+   {
+    "player": "R. Teague",
+    "team": "Melbourne V FC",
+    "role": "RDM",
+    "distance_m": 0.163
+   },
+   {
+    "player": "F. Deli",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.164
+   }
+  ]
+ },
+ {
+  "player": "M. Natta",
+  "team": "Newcastle",
+  "role": "LB",
+  "minutes": 72,
+  "most_similar": [
+   {
+    "player": "J. Geria",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.13
+   },
+   {
+    "player": "N. Paull",
+    "team": "CC Mariners",
+    "role": "LCB",
+    "distance_m": 0.135
+   },
+   {
+    "player": "T. Imai",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.205
+   },
+   {
+    "player": "A. Pantazopoulos",
+    "team": "Western Sydney",
+    "role": "RB",
+    "distance_m": 0.215
+   },
+   {
+    "player": "Javi López",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.218
+   }
+  ]
+ },
+ {
+  "player": "D. Ingham",
+  "team": "Newcastle",
+  "role": "RB",
+  "minutes": 72,
+  "most_similar": [
+   {
+    "player": "I. Vujica",
+    "team": "Macarthur FC",
+    "role": "LWB",
+    "distance_m": 0.118
+   },
+   {
+    "player": "T. Okamoto",
+    "team": "Perth Glory",
+    "role": "RB",
+    "distance_m": 0.168
+   },
+   {
+    "player": "H. Van Der Saag",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.172
+   },
+   {
+    "player": "J. Risdon",
+    "team": "Perth Glory",
+    "role": "RB",
+    "distance_m": 0.176
+   },
+   {
+    "player": "J. Rawlins",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.183
+   }
+  ]
+ },
+ {
+  "player": "N. Duarte",
+  "team": "CC Mariners",
+  "role": "CF",
+  "minutes": 72,
+  "most_similar": [
+   {
+    "player": "H. Sawyer",
+    "team": "Macarthur FC",
+    "role": "CF",
+    "distance_m": 0.12
+   },
+   {
+    "player": "M. Mata",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.133
+   },
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.134
+   },
+   {
+    "player": "N. Vergos",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.166
+   },
+   {
+    "player": "Z. Sapsford",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.172
+   }
+  ]
+ },
+ {
+  "player": "Juan Mata",
+  "team": "Western Sydney",
+  "role": "LM",
+  "minutes": 72,
+  "most_similar": [
+   {
+    "player": "Isaias",
+    "team": "Adelaide United",
+    "role": "RDM",
+    "distance_m": 0.146
+   },
+   {
+    "player": "M. Al-Taay",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.155
+   },
+   {
+    "player": "J. Valadon",
+    "team": "Melbourne V FC",
+    "role": "LDM",
+    "distance_m": 0.156
+   },
+   {
+    "player": "E. Alagich",
+    "team": "Adelaide United",
+    "role": "LDM",
+    "distance_m": 0.162
+   },
+   {
+    "player": "L. Verstraete",
+    "team": "Auckland FC",
+    "role": "RM",
+    "distance_m": 0.199
+   }
+  ]
+ },
+ {
+  "player": "A. Pantazopoulos",
+  "team": "Western Sydney",
+  "role": "RB",
+  "minutes": 72,
+  "most_similar": [
+   {
+    "player": "F. Talladira",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.151
+   },
+   {
+    "player": "R. Warland",
+    "team": "Perth Glory",
+    "role": "LB",
+    "distance_m": 0.16
+   },
+   {
+    "player": "T. Russell",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.172
+   },
+   {
+    "player": "Javi López",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.175
+   },
+   {
+    "player": "J. Geria",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.178
+   }
+  ]
+ },
+ {
+  "player": "V. Germain",
+  "team": "Macarthur FC",
+  "role": "CF",
+  "minutes": 72,
+  "most_similar": [
+   {
+    "player": "K. Barbarouses",
+    "team": "Wellington P FC",
+    "role": "CF",
+    "distance_m": 0.204
+   },
+   {
+    "player": "B. Borrello",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.294
+   },
+   {
+    "player": "D. Williams",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.298
+   },
+   {
+    "player": "G. May",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.319
+   },
+   {
+    "player": "H. Ibusuki",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.35
+   }
+  ]
+ },
+ {
+  "player": "J. Geria",
+  "team": "Melbourne V FC",
+  "role": "RB",
+  "minutes": 71,
+  "most_similar": [
+   {
+    "player": "M. Natta",
+    "team": "Newcastle",
+    "role": "LB",
+    "distance_m": 0.13
+   },
+   {
+    "player": "Javi López",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.157
+   },
+   {
+    "player": "T. Imai",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.167
+   },
+   {
+    "player": "A. Pantazopoulos",
+    "team": "Western Sydney",
+    "role": "RB",
+    "distance_m": 0.178
+   },
+   {
+    "player": "A. Behich",
+    "team": "Melbourne City",
+    "role": "LB",
+    "distance_m": 0.189
+   }
+  ]
+ },
+ {
+  "player": "J. Hingert",
+  "team": "Brisbane FC",
+  "role": "RB",
+  "minutes": 70,
+  "most_similar": [
+   {
+    "player": "K. Bos",
+    "team": "Melbourne V FC",
+    "role": "LB",
+    "distance_m": 0.07
+   },
+   {
+    "player": "K. Adamson",
+    "team": "Macarthur FC",
+    "role": "RB",
+    "distance_m": 0.109
+   },
+   {
+    "player": "C. Elliott",
+    "team": "Auckland FC",
+    "role": "RB",
+    "distance_m": 0.111
+   },
+   {
+    "player": "Z. de Jesus",
+    "team": "Sydney FC",
+    "role": "RB",
+    "distance_m": 0.12
+   },
+   {
+    "player": "A. Burke-Gilroy",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.121
+   }
+  ]
+ },
+ {
+  "player": "J. Lauton",
+  "team": "Western United",
+  "role": "RM",
+  "minutes": 70,
+  "most_similar": [
+   {
+    "player": "J. Barnett",
+    "team": "Adelaide United",
+    "role": "RDM",
+    "distance_m": 0.194
+   },
+   {
+    "player": "M. Scarcella",
+    "team": "Newcastle",
+    "role": "AM",
+    "distance_m": 0.261
+   },
+   {
+    "player": "S. Klein",
+    "team": "Brisbane FC",
+    "role": "RM",
+    "distance_m": 0.264
+   },
+   {
+    "player": "F. Conchie",
+    "team": "Wellington P FC",
+    "role": "LM",
+    "distance_m": 0.321
+   },
+   {
+    "player": "F. Monge",
+    "team": "Melbourne V FC",
+    "role": "RDM",
+    "distance_m": 0.326
+   }
+  ]
+ },
+ {
+  "player": "J. Inserra",
+  "team": "Melbourne V FC",
+  "role": "RB",
+  "minutes": 67,
+  "most_similar": [
+   {
+    "player": "J. Courtney-Perkins",
+    "team": "Sydney FC",
+    "role": "LCB",
+    "distance_m": 0.124
+   },
+   {
+    "player": "L. Zabala",
+    "team": "Brisbane FC",
+    "role": "LB",
+    "distance_m": 0.154
+   },
+   {
+    "player": "C. Talbot",
+    "team": "Melbourne City",
+    "role": "RB",
+    "distance_m": 0.166
+   },
+   {
+    "player": "T. Russell",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.187
+   },
+   {
+    "player": "B. Garuccio",
+    "team": "Western United",
+    "role": "LB",
+    "distance_m": 0.187
+   }
+  ]
+ },
+ {
+  "player": "O. Priestman",
+  "team": "Western Sydney",
+  "role": "RM",
+  "minutes": 66,
+  "most_similar": [
+   {
+    "player": "F. Deli",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.113
+   },
+   {
+    "player": "M. Al-Taay",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.124
+   },
+   {
+    "player": "C. Timmins",
+    "team": "Newcastle",
+    "role": "LDM",
+    "distance_m": 0.16
+   },
+   {
+    "player": "L. Verstraete",
+    "team": "Auckland FC",
+    "role": "RM",
+    "distance_m": 0.161
+   },
+   {
+    "player": "Isaias",
+    "team": "Adelaide United",
+    "role": "RDM",
+    "distance_m": 0.175
+   }
+  ]
+ },
+ {
+  "player": "R. Warland",
+  "team": "Perth Glory",
+  "role": "LB",
+  "minutes": 66,
+  "most_similar": [
+   {
+    "player": "F. Talladira",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.153
+   },
+   {
+    "player": "A. Pantazopoulos",
+    "team": "Western Sydney",
+    "role": "RB",
+    "distance_m": 0.16
+   },
+   {
+    "player": "J. Clisby",
+    "team": "Western Sydney",
+    "role": "LB",
+    "distance_m": 0.18
+   },
+   {
+    "player": "Javi López",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.185
+   },
+   {
+    "player": "B. Garuccio",
+    "team": "Western United",
+    "role": "LB",
+    "distance_m": 0.186
+   }
+  ]
+ },
+ {
+  "player": "C. Timmins",
+  "team": "Newcastle",
+  "role": "LDM",
+  "minutes": 65,
+  "most_similar": [
+   {
+    "player": "S. Klein",
+    "team": "Brisbane FC",
+    "role": "RM",
+    "distance_m": 0.139
+   },
+   {
+    "player": "L. Verstraete",
+    "team": "Auckland FC",
+    "role": "RM",
+    "distance_m": 0.147
+   },
+   {
+    "player": "O. Priestman",
+    "team": "Western Sydney",
+    "role": "RM",
+    "distance_m": 0.16
+   },
+   {
+    "player": "F. Deli",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.172
+   },
+   {
+    "player": "Walid Shour",
+    "team": "Brisbane FC",
+    "role": "RDM",
+    "distance_m": 0.186
+   }
+  ]
+ },
+ {
+  "player": "E. Adams",
+  "team": "Newcastle",
+  "role": "RW",
+  "minutes": 65,
+  "most_similar": [
+   {
+    "player": "J. Yull",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.091
+   },
+   {
+    "player": "B. Halloran",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.111
+   },
+   {
+    "player": "N. Velupillay",
+    "team": "Melbourne V FC",
+    "role": "LW",
+    "distance_m": 0.131
+   },
+   {
+    "player": "C. Theoharous",
+    "team": "CC Mariners",
+    "role": "LW",
+    "distance_m": 0.134
+   },
+   {
+    "player": "H. Ishige",
+    "team": "Wellington P FC",
+    "role": "LF",
+    "distance_m": 0.144
+   }
+  ]
+ },
+ {
+  "player": "J. King",
+  "team": "Sydney FC",
+  "role": "CB",
+  "minutes": 65,
+  "most_similar": [
+   {
+    "player": "G. Ferreyra",
+    "team": "Melbourne City",
+    "role": "RCB",
+    "distance_m": 0.143
+   },
+   {
+    "player": "D. Leonard",
+    "team": "Western United",
+    "role": "LCB",
+    "distance_m": 0.185
+   },
+   {
+    "player": "B. Hamill",
+    "team": "Melbourne V FC",
+    "role": "RCB",
+    "distance_m": 0.233
+   },
+   {
+    "player": "T. Mourdoukoutas",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.235
+   },
+   {
+    "player": "T. Mrčela",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.238
+   }
+  ]
+ },
+ {
+  "player": "M. Leckie",
+  "team": "Melbourne City",
+  "role": "RM",
+  "minutes": 64,
+  "most_similar": [
+   {
+    "player": "J. O'Shea",
+    "team": "Brisbane FC",
+    "role": "LDM",
+    "distance_m": 0.233
+   },
+   {
+    "player": "J. Oluwayemi",
+    "team": "Wellington P FC",
+    "role": "GK",
+    "distance_m": 0.243
+   },
+   {
+    "player": "K. Nagasawa",
+    "team": "Wellington P FC",
+    "role": "RM",
+    "distance_m": 0.249
+   },
+   {
+    "player": "M. Acton",
+    "team": "Brisbane FC",
+    "role": "GK",
+    "distance_m": 0.264
+   },
+   {
+    "player": "M. Vartuli",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.277
+   }
+  ]
+ },
+ {
+  "player": "P. Klimala",
+  "team": "Sydney FC",
+  "role": "CF",
+  "minutes": 64,
+  "most_similar": [
+   {
+    "player": "B. Fornaroli",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.203
+   },
+   {
+    "player": "A. Kuol",
+    "team": "CC Mariners",
+    "role": "CF",
+    "distance_m": 0.223
+   },
+   {
+    "player": "K. Barbarouses",
+    "team": "Wellington P FC",
+    "role": "CF",
+    "distance_m": 0.245
+   },
+   {
+    "player": "M. Mata",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.266
+   },
+   {
+    "player": "D. Williams",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.289
+   }
+  ]
+ },
+ {
+  "player": "C. Brown",
+  "team": "Brisbane FC",
+  "role": "LB",
+  "minutes": 63,
+  "most_similar": [
+   {
+    "player": "I. Vujica",
+    "team": "Macarthur FC",
+    "role": "LWB",
+    "distance_m": 0.163
+   },
+   {
+    "player": "J. Clisby",
+    "team": "Western Sydney",
+    "role": "LB",
+    "distance_m": 0.176
+   },
+   {
+    "player": "Y. Misao",
+    "team": "Perth Glory",
+    "role": "LB",
+    "distance_m": 0.186
+   },
+   {
+    "player": "F. De Vries",
+    "team": "Auckland FC",
+    "role": "LB",
+    "distance_m": 0.194
+   },
+   {
+    "player": "D. Ingham",
+    "team": "Newcastle",
+    "role": "RB",
+    "distance_m": 0.194
+   }
+  ]
+ },
+ {
+  "player": "B. Borrello",
+  "team": "Western Sydney",
+  "role": "CF",
+  "minutes": 62,
+  "most_similar": [
+   {
+    "player": "D. Williams",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.138
+   },
+   {
+    "player": "K. Barbarouses",
+    "team": "Wellington P FC",
+    "role": "CF",
+    "distance_m": 0.2
+   },
+   {
+    "player": "G. May",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.207
+   },
+   {
+    "player": "Douglas Costa",
+    "team": "Sydney FC",
+    "role": "CF",
+    "distance_m": 0.218
+   },
+   {
+    "player": "H. Ibusuki",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.226
+   }
+  ]
+ },
+ {
+  "player": "J. Kucharski",
+  "team": "Sydney FC",
+  "role": "RW",
+  "minutes": 61,
+  "most_similar": [
+   {
+    "player": "H. Hore",
+    "team": "Brisbane FC",
+    "role": "LW",
+    "distance_m": 0.203
+   },
+   {
+    "player": "J. Randall",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.206
+   },
+   {
+    "player": "M. Memeti",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.239
+   },
+   {
+    "player": "M. Di Pizio",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.244
+   },
+   {
+    "player": "C. Ikonomidis",
+    "team": "Macarthur FC",
+    "role": "RW",
+    "distance_m": 0.26
+   }
+  ]
+ },
+ {
+  "player": "J. Damevski",
+  "team": "Macarthur FC",
+  "role": "LCB",
+  "minutes": 61,
+  "most_similar": [
+   {
+    "player": "T. Mrčela",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.139
+   },
+   {
+    "player": "A. Lebib",
+    "team": "Perth Glory",
+    "role": "RCB",
+    "distance_m": 0.149
+   },
+   {
+    "player": "J. Donachie",
+    "team": "Western United",
+    "role": "RCB",
+    "distance_m": 0.155
+   },
+   {
+    "player": "T. Mourdoukoutas",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.174
+   },
+   {
+    "player": "H. Bility",
+    "team": "Brisbane FC",
+    "role": "LCB",
+    "distance_m": 0.175
+   }
+  ]
+ },
+ {
+  "player": "T. Okamoto",
+  "team": "Perth Glory",
+  "role": "RB",
+  "minutes": 60,
+  "most_similar": [
+   {
+    "player": "I. Vujica",
+    "team": "Macarthur FC",
+    "role": "LWB",
+    "distance_m": 0.128
+   },
+   {
+    "player": "J. Rawlins",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.148
+   },
+   {
+    "player": "D. Ingham",
+    "team": "Newcastle",
+    "role": "RB",
+    "distance_m": 0.168
+   },
+   {
+    "player": "A. Traoré",
+    "team": "Melbourne V FC",
+    "role": "LB",
+    "distance_m": 0.182
+   },
+   {
+    "player": "Y. Misao",
+    "team": "Perth Glory",
+    "role": "LB",
+    "distance_m": 0.189
+   }
+  ]
+ },
+ {
+  "player": "L. Amos",
+  "team": "Perth Glory",
+  "role": "LM",
+  "minutes": 60,
+  "most_similar": [
+   {
+    "player": "D. Scicluna",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.17
+   },
+   {
+    "player": "R. Teague",
+    "team": "Melbourne V FC",
+    "role": "RDM",
+    "distance_m": 0.207
+   },
+   {
+    "player": "L. Brattan",
+    "team": "Macarthur FC",
+    "role": "DM",
+    "distance_m": 0.208
+   },
+   {
+    "player": "K. Grozos",
+    "team": "Newcastle",
+    "role": "RDM",
+    "distance_m": 0.212
+   },
+   {
+    "player": "L. Rose",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.223
+   }
+  ]
+ },
+ {
+  "player": "O. Lavale",
+  "team": "Western United",
+  "role": "CF",
+  "minutes": 59,
+  "most_similar": [
+   {
+    "player": "J. Bidois",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.217
+   },
+   {
+    "player": "J. Temelkovski",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.221
+   },
+   {
+    "player": "N. Botić",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.229
+   },
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.292
+   },
+   {
+    "player": "M. Caputo",
+    "team": "Melbourne City",
+    "role": "RF",
+    "distance_m": 0.293
+   }
+  ]
+ },
+ {
+  "player": "L. Vickery",
+  "team": "Western United",
+  "role": "RW",
+  "minutes": 59,
+  "most_similar": [
+   {
+    "player": "B. Halloran",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.132
+   },
+   {
+    "player": "Y. Cohen",
+    "team": "Melbourne City",
+    "role": "RF",
+    "distance_m": 0.138
+   },
+   {
+    "player": "R. Danzaki",
+    "team": "Western United",
+    "role": "LW",
+    "distance_m": 0.14
+   },
+   {
+    "player": "M. Tilio",
+    "team": "Melbourne City",
+    "role": "RM",
+    "distance_m": 0.168
+   },
+   {
+    "player": "B. Folami",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.184
+   }
+  ]
+ },
+ {
+  "player": "Z. Schreiber",
+  "team": "Melbourne City",
+  "role": "DM",
+  "minutes": 59,
+  "most_similar": [
+   {
+    "player": "J. Barnett",
+    "team": "Adelaide United",
+    "role": "RDM",
+    "distance_m": 0.202
+   },
+   {
+    "player": "M. Scarcella",
+    "team": "Newcastle",
+    "role": "AM",
+    "distance_m": 0.21
+   },
+   {
+    "player": "C. Timmins",
+    "team": "Newcastle",
+    "role": "LDM",
+    "distance_m": 0.239
+   },
+   {
+    "player": "S. Klein",
+    "team": "Brisbane FC",
+    "role": "RM",
+    "distance_m": 0.247
+   },
+   {
+    "player": "F. Deli",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.277
+   }
+  ]
+ },
+ {
+  "player": "A. Zimarino",
+  "team": "Brisbane FC",
+  "role": "RW",
+  "minutes": 58,
+  "most_similar": [
+   {
+    "player": "N. Velupillay",
+    "team": "Melbourne V FC",
+    "role": "LW",
+    "distance_m": 0.157
+   },
+   {
+    "player": "A. Faisal",
+    "team": "CC Mariners",
+    "role": "LW",
+    "distance_m": 0.169
+   },
+   {
+    "player": "L. Wales",
+    "team": "Perth Glory",
+    "role": "LW",
+    "distance_m": 0.184
+   },
+   {
+    "player": "K. Jelacic",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.187
+   },
+   {
+    "player": "H. Hore",
+    "team": "Brisbane FC",
+    "role": "LW",
+    "distance_m": 0.19
+   }
+  ]
+ },
+ {
+  "player": "Asumah Abubakar",
+  "team": "Brisbane FC",
+  "role": "CF",
+  "minutes": 57,
+  "most_similar": [
+   {
+    "player": "B. Borrello",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.231
+   },
+   {
+    "player": "D. Williams",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.244
+   },
+   {
+    "player": "M. Memeti",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.261
+   },
+   {
+    "player": "A. Zimarino",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.277
+   },
+   {
+    "player": "N. Duarte",
+    "team": "CC Mariners",
+    "role": "CF",
+    "distance_m": 0.282
+   }
+  ]
+ },
+ {
+  "player": "H. Hore",
+  "team": "Brisbane FC",
+  "role": "LW",
+  "minutes": 57,
+  "most_similar": [
+   {
+    "player": "A. Zimarino",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.19
+   },
+   {
+    "player": "N. Moreno",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.203
+   },
+   {
+    "player": "J. Kucharski",
+    "team": "Sydney FC",
+    "role": "RW",
+    "distance_m": 0.203
+   },
+   {
+    "player": "J. Anasmo",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.207
+   },
+   {
+    "player": "H. Politidis",
+    "team": "Melbourne City",
+    "role": "LF",
+    "distance_m": 0.21
+   }
+  ]
+ },
+ {
+  "player": "A. Traoré",
+  "team": "Melbourne V FC",
+  "role": "LB",
+  "minutes": 56,
+  "most_similar": [
+   {
+    "player": "T. Okamoto",
+    "team": "Perth Glory",
+    "role": "RB",
+    "distance_m": 0.182
+   },
+   {
+    "player": "I. Vujica",
+    "team": "Macarthur FC",
+    "role": "LWB",
+    "distance_m": 0.203
+   },
+   {
+    "player": "D. Ingham",
+    "team": "Newcastle",
+    "role": "RB",
+    "distance_m": 0.209
+   },
+   {
+    "player": "J. Rawlins",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.225
+   },
+   {
+    "player": "Y. Misao",
+    "team": "Perth Glory",
+    "role": "LB",
+    "distance_m": 0.261
+   }
+  ]
+ },
+ {
+  "player": "A. Badolato",
+  "team": "Melbourne V FC",
+  "role": "RW",
+  "minutes": 55,
+  "most_similar": [
+   {
+    "player": "M. Grimaldi",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.167
+   },
+   {
+    "player": "L. Toomey",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.224
+   },
+   {
+    "player": "J. Anasmo",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.23
+   },
+   {
+    "player": "A. Hammond",
+    "team": "Western Sydney",
+    "role": "RW",
+    "distance_m": 0.231
+   },
+   {
+    "player": "L. Brooke-Smith",
+    "team": "Wellington P FC",
+    "role": "AM",
+    "distance_m": 0.254
+   }
+  ]
+ },
+ {
+  "player": "A. Bugarija",
+  "team": "Perth Glory",
+  "role": "CF",
+  "minutes": 55,
+  "most_similar": [
+   {
+    "player": "M. Ghossaini",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.253
+   },
+   {
+    "player": "L. Bayliss",
+    "team": "Newcastle",
+    "role": "AM",
+    "distance_m": 0.264
+   },
+   {
+    "player": "N. Blair",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.275
+   },
+   {
+    "player": "W. Wilson",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.283
+   },
+   {
+    "player": "S. Mauk",
+    "team": "Adelaide United",
+    "role": "AM",
+    "distance_m": 0.324
+   }
+  ]
+ },
+ {
+  "player": "Javi López",
+  "team": "Adelaide United",
+  "role": "LB",
+  "minutes": 55,
+  "most_similar": [
+   {
+    "player": "J. Clisby",
+    "team": "Western Sydney",
+    "role": "LB",
+    "distance_m": 0.144
+   },
+   {
+    "player": "F. Talladira",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.146
+   },
+   {
+    "player": "A. Behich",
+    "team": "Melbourne City",
+    "role": "LB",
+    "distance_m": 0.148
+   },
+   {
+    "player": "T. Russell",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.149
+   },
+   {
+    "player": "J. Geria",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.157
+   }
+  ]
+ },
+ {
+  "player": "B. Gibson",
+  "team": "Newcastle",
+  "role": "CF",
+  "minutes": 54,
+  "most_similar": [
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.139
+   },
+   {
+    "player": "H. Sawyer",
+    "team": "Macarthur FC",
+    "role": "CF",
+    "distance_m": 0.154
+   },
+   {
+    "player": "N. Vergos",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.184
+   },
+   {
+    "player": "N. Duarte",
+    "team": "CC Mariners",
+    "role": "CF",
+    "distance_m": 0.187
+   },
+   {
+    "player": "M. Mata",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.195
+   }
+  ]
+ },
+ {
+  "player": "A. Lopane",
+  "team": "Melbourne City",
+  "role": "LM",
+  "minutes": 54,
+  "most_similar": [
+   {
+    "player": "S. Ugarković",
+    "team": "Melbourne City",
+    "role": "LM",
+    "distance_m": 0.306
+   },
+   {
+    "player": "P. Retre",
+    "team": "Wellington P FC",
+    "role": "RM",
+    "distance_m": 0.311
+   },
+   {
+    "player": "E. Alagich",
+    "team": "Adelaide United",
+    "role": "LDM",
+    "distance_m": 0.346
+   },
+   {
+    "player": "J. Valadon",
+    "team": "Melbourne V FC",
+    "role": "LDM",
+    "distance_m": 0.347
+   },
+   {
+    "player": "Juan Mata",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.35
+   }
+  ]
+ },
+ {
+  "player": "Z. de Jesus",
+  "team": "Sydney FC",
+  "role": "RB",
+  "minutes": 53,
+  "most_similar": [
+   {
+    "player": "K. Bos",
+    "team": "Melbourne V FC",
+    "role": "LB",
+    "distance_m": 0.096
+   },
+   {
+    "player": "J. Hingert",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.12
+   },
+   {
+    "player": "C. Elliott",
+    "team": "Auckland FC",
+    "role": "RB",
+    "distance_m": 0.124
+   },
+   {
+    "player": "K. Adamson",
+    "team": "Macarthur FC",
+    "role": "RB",
+    "distance_m": 0.127
+   },
+   {
+    "player": "A. Burke-Gilroy",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.183
+   }
+  ]
+ },
+ {
+  "player": "F. Deli",
+  "team": "Macarthur FC",
+  "role": "RM",
+  "minutes": 53,
+  "most_similar": [
+   {
+    "player": "M. Al-Taay",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.113
+   },
+   {
+    "player": "O. Priestman",
+    "team": "Western Sydney",
+    "role": "RM",
+    "distance_m": 0.113
+   },
+   {
+    "player": "T. Gomulka",
+    "team": "Perth Glory",
+    "role": "RM",
+    "distance_m": 0.126
+   },
+   {
+    "player": "W. Kamijo",
+    "team": "Sydney FC",
+    "role": "RM",
+    "distance_m": 0.155
+   },
+   {
+    "player": "Isaias",
+    "team": "Adelaide United",
+    "role": "RDM",
+    "distance_m": 0.161
+   }
+  ]
+ },
+ {
+  "player": "Y. Cohen",
+  "team": "Melbourne City",
+  "role": "RF",
+  "minutes": 51,
+  "most_similar": [
+   {
+    "player": "L. Vickery",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.138
+   },
+   {
+    "player": "Y. Dukuly",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.189
+   },
+   {
+    "player": "M. Tilio",
+    "team": "Melbourne City",
+    "role": "RM",
+    "distance_m": 0.193
+   },
+   {
+    "player": "H. Crawford",
+    "team": "Adelaide United",
+    "role": "RW",
+    "distance_m": 0.194
+   },
+   {
+    "player": "R. Danzaki",
+    "team": "Western United",
+    "role": "LW",
+    "distance_m": 0.194
+   }
+  ]
+ },
+ {
+  "player": "L. Bayliss",
+  "team": "Newcastle",
+  "role": "AM",
+  "minutes": 51,
+  "most_similar": [
+   {
+    "player": "J. Pearman",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.199
+   },
+   {
+    "player": "P. Makrillos",
+    "team": "Macarthur FC",
+    "role": "CF",
+    "distance_m": 0.213
+   },
+   {
+    "player": "Z. Machach",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.231
+   },
+   {
+    "player": "W. Wilson",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.234
+   },
+   {
+    "player": "L. Wong",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.235
+   }
+  ]
+ },
+ {
+  "player": "M. Jurman",
+  "team": "Macarthur FC",
+  "role": "LCB",
+  "minutes": 50,
+  "most_similar": [
+   {
+    "player": "N. Paull",
+    "team": "CC Mariners",
+    "role": "LCB",
+    "distance_m": 0.215
+   },
+   {
+    "player": "J. Geria",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.222
+   },
+   {
+    "player": "M. Natta",
+    "team": "Newcastle",
+    "role": "LB",
+    "distance_m": 0.233
+   },
+   {
+    "player": "T. Imai",
+    "team": "Western United",
+    "role": "RB",
+    "distance_m": 0.253
+   },
+   {
+    "player": "R. Grant",
+    "team": "Sydney FC",
+    "role": "RWB",
+    "distance_m": 0.257
+   }
+  ]
+ },
+ {
+  "player": "Clarismario Rodrigues",
+  "team": "Melbourne V FC",
+  "role": "RW",
+  "minutes": 49,
+  "most_similar": [
+   {
+    "player": "A. Ayoubi",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.128
+   },
+   {
+    "player": "N. Moreno",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.14
+   },
+   {
+    "player": "H. Politidis",
+    "team": "Melbourne City",
+    "role": "LF",
+    "distance_m": 0.142
+   },
+   {
+    "player": "N. Mileusnić",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.143
+   },
+   {
+    "player": "K. Rahmani",
+    "team": "Melbourne City",
+    "role": "LW",
+    "distance_m": 0.179
+   }
+  ]
+ },
+ {
+  "player": "N. Walker",
+  "team": "Wellington P FC",
+  "role": "LW",
+  "minutes": 48,
+  "most_similar": [
+   {
+    "player": "N. Moreno",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.186
+   },
+   {
+    "player": "T. Ostler",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.2
+   },
+   {
+    "player": "A. Ayoubi",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.216
+   },
+   {
+    "player": "D. Bosnjak",
+    "team": "Macarthur FC",
+    "role": "RW",
+    "distance_m": 0.219
+   },
+   {
+    "player": "P. Beach",
+    "team": "Melbourne City",
+    "role": "GK",
+    "distance_m": 0.245
+   }
+  ]
+ },
+ {
+  "player": "N. Smith",
+  "team": "CC Mariners",
+  "role": "LWB",
+  "minutes": 46,
+  "most_similar": [
+   {
+    "player": "Y. Misao",
+    "team": "Perth Glory",
+    "role": "LB",
+    "distance_m": 0.197
+   },
+   {
+    "player": "I. Vujica",
+    "team": "Macarthur FC",
+    "role": "LWB",
+    "distance_m": 0.213
+   },
+   {
+    "player": "K. Adamson",
+    "team": "Macarthur FC",
+    "role": "RB",
+    "distance_m": 0.225
+   },
+   {
+    "player": "T. Okamoto",
+    "team": "Perth Glory",
+    "role": "RB",
+    "distance_m": 0.225
+   },
+   {
+    "player": "C. Brown",
+    "team": "Brisbane FC",
+    "role": "LB",
+    "distance_m": 0.233
+   }
+  ]
+ },
+ {
+  "player": "A. Ayoubi",
+  "team": "Adelaide United",
+  "role": "LW",
+  "minutes": 44,
+  "most_similar": [
+   {
+    "player": "N. Moreno",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.116
+   },
+   {
+    "player": "Clarismario Rodrigues",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.128
+   },
+   {
+    "player": "N. Mileusnić",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.142
+   },
+   {
+    "player": "R. Danzaki",
+    "team": "Western United",
+    "role": "LW",
+    "distance_m": 0.182
+   },
+   {
+    "player": "K. Rahmani",
+    "team": "Melbourne City",
+    "role": "LW",
+    "distance_m": 0.201
+   }
+  ]
+ },
+ {
+  "player": "J. Caletti",
+  "team": "Brisbane FC",
+  "role": "RDM",
+  "minutes": 44,
+  "most_similar": [
+   {
+    "player": "T. Gomulka",
+    "team": "Perth Glory",
+    "role": "RM",
+    "distance_m": 0.132
+   },
+   {
+    "player": "K. Grozos",
+    "team": "Newcastle",
+    "role": "RDM",
+    "distance_m": 0.133
+   },
+   {
+    "player": "F. Deli",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.162
+   },
+   {
+    "player": "W. Kamijo",
+    "team": "Sydney FC",
+    "role": "RM",
+    "distance_m": 0.183
+   },
+   {
+    "player": "A. McCalmont",
+    "team": "CC Mariners",
+    "role": "LM",
+    "distance_m": 0.186
+   }
+  ]
+ },
+ {
+  "player": "D. Bosnjak",
+  "team": "Macarthur FC",
+  "role": "RW",
+  "minutes": 42,
+  "most_similar": [
+   {
+    "player": "M. Francois",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.126
+   },
+   {
+    "player": "K. Rahmani",
+    "team": "Melbourne City",
+    "role": "LW",
+    "distance_m": 0.127
+   },
+   {
+    "player": "N. Moreno",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.186
+   },
+   {
+    "player": "H. Politidis",
+    "team": "Melbourne City",
+    "role": "LF",
+    "distance_m": 0.194
+   },
+   {
+    "player": "N. Walker",
+    "team": "Wellington P FC",
+    "role": "LW",
+    "distance_m": 0.219
+   }
+  ]
+ },
+ {
+  "player": "H. Sawyer",
+  "team": "Macarthur FC",
+  "role": "CF",
+  "minutes": 42,
+  "most_similar": [
+   {
+    "player": "N. Duarte",
+    "team": "CC Mariners",
+    "role": "CF",
+    "distance_m": 0.12
+   },
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.124
+   },
+   {
+    "player": "N. Vergos",
+    "team": "Melbourne V FC",
+    "role": "CF",
+    "distance_m": 0.147
+   },
+   {
+    "player": "M. Mata",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.153
+   },
+   {
+    "player": "B. Gibson",
+    "team": "Newcastle",
+    "role": "CF",
+    "distance_m": 0.154
+   }
+  ]
+ },
+ {
+  "player": "B. Mazzeo",
+  "team": "Melbourne City",
+  "role": "RF",
+  "minutes": 42,
+  "most_similar": [
+   {
+    "player": "H. Politidis",
+    "team": "Melbourne City",
+    "role": "LF",
+    "distance_m": 0.191
+   },
+   {
+    "player": "K. Rahmani",
+    "team": "Melbourne City",
+    "role": "LW",
+    "distance_m": 0.217
+   },
+   {
+    "player": "D. Bosnjak",
+    "team": "Macarthur FC",
+    "role": "RW",
+    "distance_m": 0.234
+   },
+   {
+    "player": "M. Francois",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.242
+   },
+   {
+    "player": "Y. Dukuly",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.268
+   }
+  ]
+ },
+ {
+  "player": "A. Hammond",
+  "team": "Western Sydney",
+  "role": "RW",
+  "minutes": 41,
+  "most_similar": [
+   {
+    "player": "A. Badolato",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.231
+   },
+   {
+    "player": "L. Toomey",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.232
+   },
+   {
+    "player": "L. Gillion",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.249
+   },
+   {
+    "player": "R. Najjarine",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.249
+   },
+   {
+    "player": "B. Brandtman",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.304
+   }
+  ]
+ },
+ {
+  "player": "L. Brooke-Smith",
+  "team": "Wellington P FC",
+  "role": "AM",
+  "minutes": 40,
+  "most_similar": [
+   {
+    "player": "A. Badolato",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.254
+   },
+   {
+    "player": "W. Wilson",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.255
+   },
+   {
+    "player": "Q. MacNicol",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.265
+   },
+   {
+    "player": "L. Wong",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.3
+   },
+   {
+    "player": "J. Bidois",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.31
+   }
+  ]
+ },
+ {
+  "player": "L. Kelly-Heald",
+  "team": "Wellington P FC",
+  "role": "LM",
+  "minutes": 40,
+  "most_similar": [
+   {
+    "player": "F. Kurto",
+    "team": "Macarthur FC",
+    "role": "GK",
+    "distance_m": 0.272
+   },
+   {
+    "player": "R. Scott",
+    "team": "Newcastle",
+    "role": "GK",
+    "distance_m": 0.297
+   },
+   {
+    "player": "C. Piper",
+    "team": "Wellington P FC",
+    "role": "RCB",
+    "distance_m": 0.301
+   },
+   {
+    "player": "H. Devenish-Meares",
+    "team": "Sydney FC",
+    "role": "GK",
+    "distance_m": 0.303
+   },
+   {
+    "player": "J. Duncan",
+    "team": "Melbourne V FC",
+    "role": "GK",
+    "distance_m": 0.303
+   }
+  ]
+ },
+ {
+  "player": "B. Brandtman",
+  "team": "CC Mariners",
+  "role": "RW",
+  "minutes": 39,
+  "most_similar": [
+   {
+    "player": "R. Najjarine",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.235
+   },
+   {
+    "player": "M. Grimaldi",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.245
+   },
+   {
+    "player": "T. Aquilina",
+    "team": "Newcastle",
+    "role": "LW",
+    "distance_m": 0.256
+   },
+   {
+    "player": "M. Di Pizio",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.256
+   },
+   {
+    "player": "A. Badolato",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.259
+   }
+  ]
+ },
+ {
+  "player": "B. Folami",
+  "team": "Adelaide United",
+  "role": "LW",
+  "minutes": 37,
+  "most_similar": [
+   {
+    "player": "L. Vickery",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.184
+   },
+   {
+    "player": "M. Tilio",
+    "team": "Melbourne City",
+    "role": "RM",
+    "distance_m": 0.2
+   },
+   {
+    "player": "M. Jakoliš",
+    "team": "Macarthur FC",
+    "role": "CF",
+    "distance_m": 0.204
+   },
+   {
+    "player": "Y. Cohen",
+    "team": "Melbourne City",
+    "role": "RF",
+    "distance_m": 0.206
+   },
+   {
+    "player": "D. Arzani",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.226
+   }
+  ]
+ },
+ {
+  "player": "S. Kuzevski",
+  "team": "CC Mariners",
+  "role": "RB",
+  "minutes": 37,
+  "most_similar": [
+   {
+    "player": "Z. de Jesus",
+    "team": "Sydney FC",
+    "role": "RB",
+    "distance_m": 0.255
+   },
+   {
+    "player": "K. Bos",
+    "team": "Melbourne V FC",
+    "role": "LB",
+    "distance_m": 0.274
+   },
+   {
+    "player": "J. Hingert",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.301
+   },
+   {
+    "player": "S. Sutton",
+    "team": "Wellington P FC",
+    "role": "LWB",
+    "distance_m": 0.307
+   },
+   {
+    "player": "W. Scott",
+    "team": "Macarthur FC",
+    "role": "LB",
+    "distance_m": 0.307
+   }
+  ]
+ },
+ {
+  "player": "L. Rose",
+  "team": "Macarthur FC",
+  "role": "RM",
+  "minutes": 37,
+  "most_similar": [
+   {
+    "player": "D. Scicluna",
+    "team": "Western Sydney",
+    "role": "LM",
+    "distance_m": 0.208
+   },
+   {
+    "player": "O. Sail",
+    "team": "Perth Glory",
+    "role": "GK",
+    "distance_m": 0.221
+   },
+   {
+    "player": "L. Amos",
+    "team": "Perth Glory",
+    "role": "LM",
+    "distance_m": 0.223
+   },
+   {
+    "player": "A. Cáceres",
+    "team": "Sydney FC",
+    "role": "LM",
+    "distance_m": 0.225
+   },
+   {
+    "player": "L. Brattan",
+    "team": "Macarthur FC",
+    "role": "DM",
+    "distance_m": 0.234
+   }
+  ]
+ },
+ {
+  "player": "S. Khaoui",
+  "team": "Macarthur FC",
+  "role": "RM",
+  "minutes": 37,
+  "most_similar": [
+   {
+    "player": "R. Danzaki",
+    "team": "Western United",
+    "role": "LW",
+    "distance_m": 0.173
+   },
+   {
+    "player": "M. Di Pizio",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.184
+   },
+   {
+    "player": "A. Walatee",
+    "team": "Western United",
+    "role": "LW",
+    "distance_m": 0.195
+   },
+   {
+    "player": "N. Mileusnić",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.205
+   },
+   {
+    "player": "A. Faisal",
+    "team": "CC Mariners",
+    "role": "LW",
+    "distance_m": 0.206
+   }
+  ]
+ },
+ {
+  "player": "N. Mileusnić",
+  "team": "Perth Glory",
+  "role": "RW",
+  "minutes": 36,
+  "most_similar": [
+   {
+    "player": "R. Danzaki",
+    "team": "Western United",
+    "role": "LW",
+    "distance_m": 0.13
+   },
+   {
+    "player": "A. Ayoubi",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.142
+   },
+   {
+    "player": "Clarismario Rodrigues",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.143
+   },
+   {
+    "player": "N. Moreno",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.143
+   },
+   {
+    "player": "A. Faisal",
+    "team": "CC Mariners",
+    "role": "LW",
+    "distance_m": 0.156
+   }
+  ]
+ },
+ {
+  "player": "Y. Dukuly",
+  "team": "Adelaide United",
+  "role": "LW",
+  "minutes": 36,
+  "most_similar": [
+   {
+    "player": "Y. Cohen",
+    "team": "Melbourne City",
+    "role": "RF",
+    "distance_m": 0.189
+   },
+   {
+    "player": "H. Politidis",
+    "team": "Melbourne City",
+    "role": "LF",
+    "distance_m": 0.204
+   },
+   {
+    "player": "J. Brazete",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.219
+   },
+   {
+    "player": "Clarismario Rodrigues",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.219
+   },
+   {
+    "player": "H. Crawford",
+    "team": "Adelaide United",
+    "role": "RW",
+    "distance_m": 0.221
+   }
+  ]
+ },
+ {
+  "player": "J. Brazete",
+  "team": "Brisbane FC",
+  "role": "RW",
+  "minutes": 33,
+  "most_similar": [
+   {
+    "player": "N. Mileusnić",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.167
+   },
+   {
+    "player": "Clarismario Rodrigues",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.184
+   },
+   {
+    "player": "R. Danzaki",
+    "team": "Western United",
+    "role": "LW",
+    "distance_m": 0.191
+   },
+   {
+    "player": "H. Politidis",
+    "team": "Melbourne City",
+    "role": "LF",
+    "distance_m": 0.193
+   },
+   {
+    "player": "A. Ayoubi",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.202
+   }
+  ]
+ },
+ {
+  "player": "J. Temelkovski",
+  "team": "Western Sydney",
+  "role": "CF",
+  "minutes": 32,
+  "most_similar": [
+   {
+    "player": "Z. Sapsford",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.182
+   },
+   {
+    "player": "L. Jovanovic",
+    "team": "Adelaide United",
+    "role": "CF",
+    "distance_m": 0.203
+   },
+   {
+    "player": "O. Lavale",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.221
+   },
+   {
+    "player": "N. Botić",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.225
+   },
+   {
+    "player": "J. Bidois",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.23
+   }
+  ]
+ },
+ {
+  "player": "D. Herrington",
+  "team": "CC Mariners",
+  "role": "RCB",
+  "minutes": 31,
+  "most_similar": [
+   {
+    "player": "I. Hughes",
+    "team": "Wellington P FC",
+    "role": "CB",
+    "distance_m": 0.208
+   },
+   {
+    "player": "B. Kaltak",
+    "team": "CC Mariners",
+    "role": "RCB",
+    "distance_m": 0.217
+   },
+   {
+    "player": "T. Mourdoukoutas",
+    "team": "Perth Glory",
+    "role": "LCB",
+    "distance_m": 0.219
+   },
+   {
+    "player": "J. Donachie",
+    "team": "Western United",
+    "role": "RCB",
+    "distance_m": 0.238
+   },
+   {
+    "player": "B. Warland",
+    "team": "Brisbane FC",
+    "role": "LCB",
+    "distance_m": 0.248
+   }
+  ]
+ },
+ {
+  "player": "L. Wong",
+  "team": "Melbourne City",
+  "role": "CF",
+  "minutes": 31,
+  "most_similar": [
+   {
+    "player": "L. Bayliss",
+    "team": "Newcastle",
+    "role": "AM",
+    "distance_m": 0.235
+   },
+   {
+    "player": "P. Makrillos",
+    "team": "Macarthur FC",
+    "role": "CF",
+    "distance_m": 0.246
+   },
+   {
+    "player": "W. Wilson",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.269
+   },
+   {
+    "player": "Q. MacNicol",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.282
+   },
+   {
+    "player": "L. Brooke-Smith",
+    "team": "Wellington P FC",
+    "role": "AM",
+    "distance_m": 0.3
+   }
+  ]
+ },
+ {
+  "player": "L. Toomey",
+  "team": "Auckland FC",
+  "role": "LW",
+  "minutes": 28,
+  "most_similar": [
+   {
+    "player": "A. Badolato",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.224
+   },
+   {
+    "player": "R. Najjarine",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.227
+   },
+   {
+    "player": "A. Hammond",
+    "team": "Western Sydney",
+    "role": "RW",
+    "distance_m": 0.232
+   },
+   {
+    "player": "B. Brandtman",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.284
+   },
+   {
+    "player": "M. Grimaldi",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.292
+   }
+  ]
+ },
+ {
+  "player": "W. Wilson",
+  "team": "CC Mariners",
+  "role": "RW",
+  "minutes": 28,
+  "most_similar": [
+   {
+    "player": "Q. MacNicol",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.153
+   },
+   {
+    "player": "N. Blair",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.199
+   },
+   {
+    "player": "L. Bayliss",
+    "team": "Newcastle",
+    "role": "AM",
+    "distance_m": 0.234
+   },
+   {
+    "player": "J. Bidois",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.244
+   },
+   {
+    "player": "Z. Sapsford",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.254
+   }
+  ]
+ },
+ {
+  "player": "J. Anasmo",
+  "team": "Perth Glory",
+  "role": "RW",
+  "minutes": 27,
+  "most_similar": [
+   {
+    "player": "H. Hore",
+    "team": "Brisbane FC",
+    "role": "LW",
+    "distance_m": 0.207
+   },
+   {
+    "player": "T. Aquilina",
+    "team": "Newcastle",
+    "role": "LW",
+    "distance_m": 0.212
+   },
+   {
+    "player": "M. Grimaldi",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.217
+   },
+   {
+    "player": "K. Jelacic",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.226
+   },
+   {
+    "player": "L. Rogerson",
+    "team": "Auckland FC",
+    "role": "RW",
+    "distance_m": 0.228
+   }
+  ]
+ },
+ {
+  "player": "R. Najjarine",
+  "team": "Western United",
+  "role": "RW",
+  "minutes": 27,
+  "most_similar": [
+   {
+    "player": "L. Gillion",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.178
+   },
+   {
+    "player": "L. Toomey",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.227
+   },
+   {
+    "player": "B. Brandtman",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.235
+   },
+   {
+    "player": "A. Hammond",
+    "team": "Western Sydney",
+    "role": "RW",
+    "distance_m": 0.249
+   },
+   {
+    "player": "M. Di Pizio",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.261
+   }
+  ]
+ },
+ {
+  "player": "M. Al-Taay",
+  "team": "Western Sydney",
+  "role": "LM",
+  "minutes": 27,
+  "most_similar": [
+   {
+    "player": "Isaias",
+    "team": "Adelaide United",
+    "role": "RDM",
+    "distance_m": 0.092
+   },
+   {
+    "player": "F. Deli",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.113
+   },
+   {
+    "player": "O. Priestman",
+    "team": "Western Sydney",
+    "role": "RM",
+    "distance_m": 0.124
+   },
+   {
+    "player": "C. Howieson",
+    "team": "Auckland FC",
+    "role": "RM",
+    "distance_m": 0.131
+   },
+   {
+    "player": "J. Valadon",
+    "team": "Melbourne V FC",
+    "role": "LDM",
+    "distance_m": 0.144
+   }
+  ]
+ },
+ {
+  "player": "J. Carluccio",
+  "team": "Perth Glory",
+  "role": "RW",
+  "minutes": 25,
+  "most_similar": [
+   {
+    "player": "J. Delianov",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.199
+   },
+   {
+    "player": "L. Thomas",
+    "team": "Western Sydney",
+    "role": "GK",
+    "distance_m": 0.227
+   },
+   {
+    "player": "E. Cox",
+    "team": "Adelaide United",
+    "role": "GK",
+    "distance_m": 0.236
+   },
+   {
+    "player": "R. Kitto",
+    "team": "Adelaide United",
+    "role": "LB",
+    "distance_m": 0.259
+   },
+   {
+    "player": "M. Langerak",
+    "team": "Melbourne V FC",
+    "role": "GK",
+    "distance_m": 0.261
+   }
+  ]
+ },
+ {
+  "player": "K. Ngo",
+  "team": "Perth Glory",
+  "role": "LW",
+  "minutes": 25,
+  "most_similar": [
+   {
+    "player": "B. Kraev",
+    "team": "Western Sydney",
+    "role": "LW",
+    "distance_m": 0.219
+   },
+   {
+    "player": "T. Aquilina",
+    "team": "Newcastle",
+    "role": "LW",
+    "distance_m": 0.243
+   },
+   {
+    "player": "B. Brandtman",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.259
+   },
+   {
+    "player": "N. Walker",
+    "team": "Wellington P FC",
+    "role": "LW",
+    "distance_m": 0.265
+   },
+   {
+    "player": "T. Ostler",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.271
+   }
+  ]
+ },
+ {
+  "player": "N. Blair",
+  "team": "Perth Glory",
+  "role": "CF",
+  "minutes": 25,
+  "most_similar": [
+   {
+    "player": "W. Wilson",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.199
+   },
+   {
+    "player": "Z. Sapsford",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.221
+   },
+   {
+    "player": "T. Waddingham",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.228
+   },
+   {
+    "player": "L. Bayliss",
+    "team": "Newcastle",
+    "role": "AM",
+    "distance_m": 0.243
+   },
+   {
+    "player": "Rafael Struick",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.256
+   }
+  ]
+ },
+ {
+  "player": "C. Shamoon",
+  "team": "Western United",
+  "role": "RB",
+  "minutes": 25,
+  "most_similar": [
+   {
+    "player": "D. Herrington",
+    "team": "CC Mariners",
+    "role": "RCB",
+    "distance_m": 0.41
+   },
+   {
+    "player": "C. Talbot",
+    "team": "Melbourne City",
+    "role": "RB",
+    "distance_m": 0.418
+   },
+   {
+    "player": "L. Zabala",
+    "team": "Brisbane FC",
+    "role": "LB",
+    "distance_m": 0.433
+   },
+   {
+    "player": "I. Hughes",
+    "team": "Wellington P FC",
+    "role": "CB",
+    "distance_m": 0.44
+   },
+   {
+    "player": "J. Inserra",
+    "team": "Melbourne V FC",
+    "role": "RB",
+    "distance_m": 0.466
+   }
+  ]
+ },
+ {
+  "player": "S. Colakovski",
+  "team": "Wellington P FC",
+  "role": "LF",
+  "minutes": 24,
+  "most_similar": [
+   {
+    "player": "A. Zimarino",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.227
+   },
+   {
+    "player": "A. Faisal",
+    "team": "CC Mariners",
+    "role": "LW",
+    "distance_m": 0.236
+   },
+   {
+    "player": "Y. Dukuly",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.237
+   },
+   {
+    "player": "N. Mileusnić",
+    "team": "Perth Glory",
+    "role": "RW",
+    "distance_m": 0.253
+   },
+   {
+    "player": "Clarismario Rodrigues",
+    "team": "Melbourne V FC",
+    "role": "RW",
+    "distance_m": 0.258
+   }
+  ]
+ },
+ {
+  "player": "M. Rojas",
+  "team": "Wellington P FC",
+  "role": "CF",
+  "minutes": 24,
+  "most_similar": [
+   {
+    "player": "F. Bérenguer",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.153
+   },
+   {
+    "player": "A. Kuen",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.184
+   },
+   {
+    "player": "Z. Machach",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.202
+   },
+   {
+    "player": "A. Ouahim",
+    "team": "Sydney FC",
+    "role": "LW",
+    "distance_m": 0.204
+   },
+   {
+    "player": "S. Mauk",
+    "team": "Adelaide United",
+    "role": "AM",
+    "distance_m": 0.269
+   }
+  ]
+ },
+ {
+  "player": "P. Makrillos",
+  "team": "Macarthur FC",
+  "role": "CF",
+  "minutes": 23,
+  "most_similar": [
+   {
+    "player": "L. Bayliss",
+    "team": "Newcastle",
+    "role": "AM",
+    "distance_m": 0.213
+   },
+   {
+    "player": "L. Wong",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.246
+   },
+   {
+    "player": "J. Pearman",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.278
+   },
+   {
+    "player": "Z. Machach",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.337
+   },
+   {
+    "player": "Q. MacNicol",
+    "team": "Brisbane FC",
+    "role": "AM",
+    "distance_m": 0.351
+   }
+  ]
+ },
+ {
+  "player": "Q. MacNicol",
+  "team": "Brisbane FC",
+  "role": "AM",
+  "minutes": 22,
+  "most_similar": [
+   {
+    "player": "W. Wilson",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.153
+   },
+   {
+    "player": "R. Piscopo",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.185
+   },
+   {
+    "player": "Z. Machach",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.232
+   },
+   {
+    "player": "L. Bayliss",
+    "team": "Newcastle",
+    "role": "AM",
+    "distance_m": 0.247
+   },
+   {
+    "player": "A. Ouahim",
+    "team": "Sydney FC",
+    "role": "LW",
+    "distance_m": 0.248
+   }
+  ]
+ },
+ {
+  "player": "D. Wilmering",
+  "team": "Newcastle",
+  "role": "AM",
+  "minutes": 22,
+  "most_similar": [
+   {
+    "player": "K. Rahmani",
+    "team": "Melbourne City",
+    "role": "LW",
+    "distance_m": 0.258
+   },
+   {
+    "player": "N. Walker",
+    "team": "Wellington P FC",
+    "role": "LW",
+    "distance_m": 0.284
+   },
+   {
+    "player": "D. Bosnjak",
+    "team": "Macarthur FC",
+    "role": "RW",
+    "distance_m": 0.301
+   },
+   {
+    "player": "M. Francois",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.329
+   },
+   {
+    "player": "B. Mazzeo",
+    "team": "Melbourne City",
+    "role": "RF",
+    "distance_m": 0.332
+   }
+  ]
+ },
+ {
+  "player": "Rafael Struick",
+  "team": "Brisbane FC",
+  "role": "CF",
+  "minutes": 21,
+  "most_similar": [
+   {
+    "player": "T. Waddingham",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.185
+   },
+   {
+    "player": "H. Sawyer",
+    "team": "Macarthur FC",
+    "role": "CF",
+    "distance_m": 0.214
+   },
+   {
+    "player": "Z. Sapsford",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.223
+   },
+   {
+    "player": "N. Duarte",
+    "team": "CC Mariners",
+    "role": "CF",
+    "distance_m": 0.231
+   },
+   {
+    "player": "M. Antonsson",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.234
+   }
+  ]
+ },
+ {
+  "player": "C. Taylor",
+  "team": "Newcastle",
+  "role": "CF",
+  "minutes": 18,
+  "most_similar": [
+   {
+    "player": "P. Wood",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.225
+   },
+   {
+    "player": "Z. Sapsford",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.274
+   },
+   {
+    "player": "Asumah Abubakar",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.294
+   },
+   {
+    "player": "A. Zimarino",
+    "team": "Brisbane FC",
+    "role": "RW",
+    "distance_m": 0.311
+   },
+   {
+    "player": "M. Memeti",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.319
+   }
+  ]
+ },
+ {
+  "player": "N. Amanatidis",
+  "team": "Brisbane FC",
+  "role": "CF",
+  "minutes": 17,
+  "most_similar": [
+   {
+    "player": "Rafael Struick",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.377
+   },
+   {
+    "player": "M. Ghossaini",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.378
+   },
+   {
+    "player": "N. Blair",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.411
+   },
+   {
+    "player": "P. Wood",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.44
+   },
+   {
+    "player": "L. Brooke-Smith",
+    "team": "Wellington P FC",
+    "role": "AM",
+    "distance_m": 0.441
+   }
+  ]
+ },
+ {
+  "player": "P. Wood",
+  "team": "Perth Glory",
+  "role": "CF",
+  "minutes": 14,
+  "most_similar": [
+   {
+    "player": "M. Antonsson",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.224
+   },
+   {
+    "player": "C. Taylor",
+    "team": "Newcastle",
+    "role": "CF",
+    "distance_m": 0.225
+   },
+   {
+    "player": "Z. Sapsford",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.232
+   },
+   {
+    "player": "Rafael Struick",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.245
+   },
+   {
+    "player": "T. Waddingham",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.262
+   }
+  ]
+ },
+ {
+  "player": "F. Monge",
+  "team": "Melbourne V FC",
+  "role": "RDM",
+  "minutes": 11,
+  "most_similar": [
+   {
+    "player": "F. Conchie",
+    "team": "Wellington P FC",
+    "role": "LM",
+    "distance_m": 0.206
+   },
+   {
+    "player": "C. Howieson",
+    "team": "Auckland FC",
+    "role": "RM",
+    "distance_m": 0.27
+   },
+   {
+    "player": "S. Klein",
+    "team": "Brisbane FC",
+    "role": "RM",
+    "distance_m": 0.284
+   },
+   {
+    "player": "C. Timmins",
+    "team": "Newcastle",
+    "role": "LDM",
+    "distance_m": 0.32
+   },
+   {
+    "player": "J. Lauton",
+    "team": "Western United",
+    "role": "RM",
+    "distance_m": 0.326
+   }
+  ]
+ },
+ {
+  "player": "O. Van Hattum",
+  "team": "Wellington P FC",
+  "role": "RM",
+  "minutes": 11,
+  "most_similar": [
+   {
+    "player": "Y. Dukuly",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.35
+   },
+   {
+    "player": "A. Walatee",
+    "team": "Western United",
+    "role": "LW",
+    "distance_m": 0.375
+   },
+   {
+    "player": "B. Mazzeo",
+    "team": "Melbourne City",
+    "role": "RF",
+    "distance_m": 0.39
+   },
+   {
+    "player": "M. Francois",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.394
+   },
+   {
+    "player": "H. Crawford",
+    "team": "Adelaide United",
+    "role": "RW",
+    "distance_m": 0.402
+   }
+  ]
+ },
+ {
+  "player": "J. Bidois",
+  "team": "Auckland FC",
+  "role": "CF",
+  "minutes": 11,
+  "most_similar": [
+   {
+    "player": "O. Lavale",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.217
+   },
+   {
+    "player": "J. Temelkovski",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.23
+   },
+   {
+    "player": "W. Wilson",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.244
+   },
+   {
+    "player": "Z. Sapsford",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.261
+   },
+   {
+    "player": "J. Vidic",
+    "team": "Newcastle",
+    "role": "LDM",
+    "distance_m": 0.287
+   }
+  ]
+ },
+ {
+  "player": "H. Crawford",
+  "team": "Adelaide United",
+  "role": "RW",
+  "minutes": 11,
+  "most_similar": [
+   {
+    "player": "Y. Cohen",
+    "team": "Melbourne City",
+    "role": "RF",
+    "distance_m": 0.194
+   },
+   {
+    "player": "M. Francois",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.204
+   },
+   {
+    "player": "L. Vickery",
+    "team": "Western United",
+    "role": "RW",
+    "distance_m": 0.215
+   },
+   {
+    "player": "Y. Dukuly",
+    "team": "Adelaide United",
+    "role": "LW",
+    "distance_m": 0.221
+   },
+   {
+    "player": "H. Politidis",
+    "team": "Melbourne City",
+    "role": "LF",
+    "distance_m": 0.238
+   }
+  ]
+ },
+ {
+  "player": "W. Scott",
+  "team": "Macarthur FC",
+  "role": "LB",
+  "minutes": 10,
+  "most_similar": [
+   {
+    "player": "S. Kuzevski",
+    "team": "CC Mariners",
+    "role": "RB",
+    "distance_m": 0.307
+   },
+   {
+    "player": "Z. de Jesus",
+    "team": "Sydney FC",
+    "role": "RB",
+    "distance_m": 0.345
+   },
+   {
+    "player": "K. Adamson",
+    "team": "Macarthur FC",
+    "role": "RB",
+    "distance_m": 0.355
+   },
+   {
+    "player": "K. Bos",
+    "team": "Melbourne V FC",
+    "role": "LB",
+    "distance_m": 0.364
+   },
+   {
+    "player": "Y. Nicolaou",
+    "team": "Macarthur FC",
+    "role": "RB",
+    "distance_m": 0.367
+   }
+  ]
+ },
+ {
+  "player": "Y. Nicolaou",
+  "team": "Macarthur FC",
+  "role": "RB",
+  "minutes": 10,
+  "most_similar": [
+   {
+    "player": "J. Courtney-Perkins",
+    "team": "Sydney FC",
+    "role": "LCB",
+    "distance_m": 0.318
+   },
+   {
+    "player": "K. Adamson",
+    "team": "Macarthur FC",
+    "role": "RB",
+    "distance_m": 0.322
+   },
+   {
+    "player": "J. Hingert",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.339
+   },
+   {
+    "player": "A. Burke-Gilroy",
+    "team": "Brisbane FC",
+    "role": "RB",
+    "distance_m": 0.341
+   },
+   {
+    "player": "K. Bos",
+    "team": "Melbourne V FC",
+    "role": "LB",
+    "distance_m": 0.344
+   }
+  ]
+ },
+ {
+  "player": "N. Acosta",
+  "team": "Brisbane FC",
+  "role": "RW",
+  "minutes": 10,
+  "most_similar": [
+   {
+    "player": "Douglas Costa",
+    "team": "Sydney FC",
+    "role": "CF",
+    "distance_m": 0.22
+   },
+   {
+    "player": "H. Ishige",
+    "team": "Wellington P FC",
+    "role": "LF",
+    "distance_m": 0.289
+   },
+   {
+    "player": "A. Kuen",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.298
+   },
+   {
+    "player": "D. Williams",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.316
+   },
+   {
+    "player": "A. Ouahim",
+    "team": "Sydney FC",
+    "role": "LW",
+    "distance_m": 0.316
+   }
+  ]
+ },
+ {
+  "player": "T. Quintal",
+  "team": "Sydney FC",
+  "role": "AM",
+  "minutes": 10,
+  "most_similar": [
+   {
+    "player": "A. Ouahim",
+    "team": "Sydney FC",
+    "role": "LW",
+    "distance_m": 0.2
+   },
+   {
+    "player": "K. Jelacic",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.203
+   },
+   {
+    "player": "Z. Clough",
+    "team": "Adelaide United",
+    "role": "RW",
+    "distance_m": 0.206
+   },
+   {
+    "player": "R. Piscopo",
+    "team": "Melbourne V FC",
+    "role": "AM",
+    "distance_m": 0.22
+   },
+   {
+    "player": "Nicolas Milanovic",
+    "team": "Western Sydney",
+    "role": "LW",
+    "distance_m": 0.273
+   }
+  ]
+ },
+ {
+  "player": "M. Ghossaini",
+  "team": "Melbourne City",
+  "role": "CF",
+  "minutes": 9,
+  "most_similar": [
+   {
+    "player": "A. Bugarija",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.253
+   },
+   {
+    "player": "Rafael Struick",
+    "team": "Brisbane FC",
+    "role": "CF",
+    "distance_m": 0.279
+   },
+   {
+    "player": "N. Blair",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.288
+   },
+   {
+    "player": "W. Wilson",
+    "team": "CC Mariners",
+    "role": "RW",
+    "distance_m": 0.299
+   },
+   {
+    "player": "Z. Sapsford",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.323
+   }
+  ]
+ },
+ {
+  "player": "L. Scicluna",
+  "team": "CC Mariners",
+  "role": "RDM",
+  "minutes": 9,
+  "most_similar": [
+   {
+    "player": "O. Randazzo",
+    "team": "Macarthur FC",
+    "role": "RM",
+    "distance_m": 0.373
+   },
+   {
+    "player": "A. Lopane",
+    "team": "Melbourne City",
+    "role": "LM",
+    "distance_m": 0.384
+   },
+   {
+    "player": "L. Wong",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.432
+   },
+   {
+    "player": "S. Ugarković",
+    "team": "Melbourne City",
+    "role": "LM",
+    "distance_m": 0.445
+   },
+   {
+    "player": "A. Segecic",
+    "team": "Sydney FC",
+    "role": "LW",
+    "distance_m": 0.447
+   }
+  ]
+ },
+ {
+  "player": "R. White",
+  "team": "Adelaide United",
+  "role": "AM",
+  "minutes": 8,
+  "most_similar": [
+   {
+    "player": "L. Wong",
+    "team": "Melbourne City",
+    "role": "CF",
+    "distance_m": 0.362
+   },
+   {
+    "player": "P. Makrillos",
+    "team": "Macarthur FC",
+    "role": "CF",
+    "distance_m": 0.389
+   },
+   {
+    "player": "L. Brooke-Smith",
+    "team": "Wellington P FC",
+    "role": "AM",
+    "distance_m": 0.398
+   },
+   {
+    "player": "L. Bayliss",
+    "team": "Newcastle",
+    "role": "AM",
+    "distance_m": 0.494
+   },
+   {
+    "player": "L. Scicluna",
+    "team": "CC Mariners",
+    "role": "RDM",
+    "distance_m": 0.494
+   }
+  ]
+ },
+ {
+  "player": "M. Scarcella",
+  "team": "Newcastle",
+  "role": "AM",
+  "minutes": 7,
+  "most_similar": [
+   {
+    "player": "J. Barnett",
+    "team": "Adelaide United",
+    "role": "RDM",
+    "distance_m": 0.198
+   },
+   {
+    "player": "Z. Schreiber",
+    "team": "Melbourne City",
+    "role": "DM",
+    "distance_m": 0.21
+   },
+   {
+    "player": "S. Klein",
+    "team": "Brisbane FC",
+    "role": "RM",
+    "distance_m": 0.239
+   },
+   {
+    "player": "J. Lauton",
+    "team": "Western United",
+    "role": "RM",
+    "distance_m": 0.261
+   },
+   {
+    "player": "C. Timmins",
+    "team": "Newcastle",
+    "role": "LDM",
+    "distance_m": 0.284
+   }
+  ]
+ },
+ {
+  "player": "J. Vidic",
+  "team": "Newcastle",
+  "role": "LDM",
+  "minutes": 7,
+  "most_similar": [
+   {
+    "player": "H. Sawyer",
+    "team": "Macarthur FC",
+    "role": "CF",
+    "distance_m": 0.26
+   },
+   {
+    "player": "Z. Sapsford",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.272
+   },
+   {
+    "player": "P. Wood",
+    "team": "Perth Glory",
+    "role": "CF",
+    "distance_m": 0.283
+   },
+   {
+    "player": "J. Bidois",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.287
+   },
+   {
+    "player": "J. Temelkovski",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.291
+   }
+  ]
+ },
+ {
+  "player": "M. Ghossaini",
+  "team": "Melbourne City",
+  "role": "CF",
+  "minutes": 7,
+  "most_similar": [
+   {
+    "player": "O. Lavale",
+    "team": "Western United",
+    "role": "CF",
+    "distance_m": 0.315
+   },
+   {
+    "player": "J. Bidois",
+    "team": "Auckland FC",
+    "role": "CF",
+    "distance_m": 0.368
+   },
+   {
+    "player": "J. Vidic",
+    "team": "Newcastle",
+    "role": "LDM",
+    "distance_m": 0.375
+   },
+   {
+    "player": "M. Caputo",
+    "team": "Melbourne City",
+    "role": "RF",
+    "distance_m": 0.419
+   },
+   {
+    "player": "J. Temelkovski",
+    "team": "Western Sydney",
+    "role": "CF",
+    "distance_m": 0.454
+   }
+  ]
+ },
+ {
+  "player": "F. Conchie",
+  "team": "Wellington P FC",
+  "role": "LM",
+  "minutes": 6,
+  "most_similar": [
+   {
+    "player": "S. Klein",
+    "team": "Brisbane FC",
+    "role": "RM",
+    "distance_m": 0.203
+   },
+   {
+    "player": "F. Monge",
+    "team": "Melbourne V FC",
+    "role": "RDM",
+    "distance_m": 0.206
+   },
+   {
+    "player": "C. Howieson",
+    "team": "Auckland FC",
+    "role": "RM",
+    "distance_m": 0.24
+   },
+   {
+    "player": "J. Barnett",
+    "team": "Adelaide United",
+    "role": "RDM",
+    "distance_m": 0.29
+   },
+   {
+    "player": "L. Verstraete",
+    "team": "Auckland FC",
+    "role": "RM",
+    "distance_m": 0.29
+   }
+  ]
+ },
+ {
+  "player": "O. Randazzo",
+  "team": "Macarthur FC",
+  "role": "RM",
+  "minutes": 5,
+  "most_similar": [
+   {
+    "player": "A. Hammond",
+    "team": "Western Sydney",
+    "role": "RW",
+    "distance_m": 0.314
+   },
+   {
+    "player": "S. Ugarković",
+    "team": "Melbourne City",
+    "role": "LM",
+    "distance_m": 0.343
+   },
+   {
+    "player": "L. Scicluna",
+    "team": "CC Mariners",
+    "role": "RDM",
+    "distance_m": 0.373
+   },
+   {
+    "player": "L. Gillion",
+    "team": "Auckland FC",
+    "role": "LW",
+    "distance_m": 0.391
+   },
+   {
+    "player": "K. Ngo",
+    "team": "Perth Glory",
+    "role": "LW",
+    "distance_m": 0.424
+   }
+  ]
+ }
+]

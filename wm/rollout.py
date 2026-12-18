@@ -54,8 +54,9 @@ def main():
     ap.add_argument("--adv", type=int, default=10)
     ap.add_argument("--samples", type=int, default=6)
     ap.add_argument("--every", type=int, default=50)
+    ap.add_argument("--threads", type=int, default=4)
     args = ap.parse_args()
-    torch.set_num_threads(4)
+    torch.set_num_threads(args.threads)
     model, meta, tvocab = load_model(args.ckpt)
     cfg0 = Cfg(**meta["cfg"])
     T = args.seconds * 5

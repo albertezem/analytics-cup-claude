@@ -153,3 +153,60 @@ Retrieval = rank of a player's even-match token among all 168 even-match tokens,
   no-role model, 40 probes): split-half top-1 11%, top-5 36% (chance 0.6% / 3%). A player can be
   re-identified from his *influence on others* alone.
 - Started `final_trainval`: main config on train+val (16 matches), 60k steps; test matches untouched.
+
+### Main model results (`main_d256_e8`, best checkpoint by val top-mode ADE = step 28k; stopped at 30k)
+
+Val curve: NLL bottomed ~26k (0.334) then rose (0.356 @30k) while top ADE plateaued (~1.40):
+mild overfitting on 14 matches (train best-mode NLL 0.19 vs val 0.35).
+
+**Test (4 held-out matches, 16,654 scenes, every 1 s)** - all models evaluated with `wm.evaluate`:
+
+| model | pl ADE (mean) | pl ADE (top) | pl FDE@4s (mean) | pl_det ADE (mean) | pl joint minADE6 | pl marg minADE6 | ball ADE (mean) | ball joint minADE6 | mixNLL players | mixNLL ball |
+|---|---|---|---|---|---|---|---|---|---|---|
+| static | 4.12 | | 7.46 | 4.64 | | | 9.87 | | | |
+| damped CV 0.95 | 2.25 | | 5.12 | 2.67 | | | 8.68 | | | |
+| damped CV 0.90 | 2.52 | | 5.56 | 2.93 | | | 7.92 | | | |
+| A (10k) | 1.477 | 1.601 | 3.60 | 1.78 | 1.206 | 0.909 | 6.53 | 4.92 | 1.612 | 4.714 |
+| B (10k) | 1.462 | 1.578 | 3.57 | 1.76 | 1.194 | 0.900 | 6.39 | 4.77 | 1.602 | 4.676 |
+| C (10k) | 1.468 | 1.563 | 3.58 | 1.77 | 1.222 | 0.973 | 6.39 | 4.54 | 1.648 | 4.577 |
+| E (10k, 4 s history) | 1.471 | 1.568 | 3.58 | 1.78 | 1.200 | 0.908 | 6.46 | 4.81 | 1.615 | 4.720 |
+| **main (28k)** | **1.367** | **1.440** | **3.36** | **1.65** | **1.145** | 0.958 | **5.83** | **3.96** | **1.507** | **4.286** |
+
+(mean = probability-weighted mixture mean; top = most likely joint mode; mixNLL = joint mixture
+negative log-likelihood per agent-step, nats, Laplace.)
+
+- vs best physics baseline: players -39% ADE, -34% FDE@4s; detected-only -38%; ball -26%.
+- Identity ablation on main (all players + teams anonymous): pl ADE 1.369 vs 1.367, mixNLL 1.513 vs 1.507.
+  Identity is a small but consistent refinement for prediction when role is given.
+- Mode probabilities are now informative (top mode often 0.3-0.6 instead of ~uniform).
+
+**Closed-loop rollouts** (test, receding horizon 2 s, 12 s total, every 10 s; players mean error at horizon):
+
+| | @4s | @8s | @12s | ADE 0-12s | ball ADE |
+|---|---|---|---|---|---|
+| static | 7.56 | 12.86 | 16.43 | 9.84 | 20.95 |
+| damped CV | 5.23 | 11.39 | 15.83 | 8.24 | 22.72 |
+| model, most-likely mode | 3.81 | 10.15 | 15.24 | 7.22 | 18.89 |
+| model, best of 6 sampled rollouts | 3.35 | 7.37 | 11.00 | 5.39 | 13.92 |
+
+Beyond the 4 s training horizon the deterministic rollout's advantage shrinks (football is
+genuinely unpredictable at 10 s), but samples keep covering the truth much better.
+
+### Player comparison: stronger model (`sim2_norole`: no role, id_drop 0.05, identity dim 48, 24k steps)
+
+| method | top-1 | top-5 | mean rank (of 168) |
+|---|---|---|---|
+| chance | 0.6% | 3.0% | 84.5 |
+| descriptor baseline | 10.1% | 28.0% | 35.7 |
+| raw embedding cosine | 22.0% | 44.6% | 15.8 |
+| **swap signature (own future)** | **23.2%** | **57.7%** | **12.5** |
+| swap signature + effect on rest of scene | 22.6% | 58.3% | 12.0 |
+| effect on rest of scene only | 19.6% | 52.4% | 13.2 |
+| observed residuals | 5.4% | 25.6% | 31.6 |
+
+- Within position group: top-1 29.2% (chance 3.6%), mean rank 6.7 (chance 18.1).
+- Mantel swap vs observed: r = 0.55, p = 0.005. Identity moves expected 4 s trajectory 0.78 m RMS.
+- Neighbour composition (129 players >= 90 tracked min, top-5): same position group 75% (chance 18%);
+  same team 10.1% (chance 8.7%); within position group same team 12.2% (chance 7.8%) -> slight
+  residual team-system leakage, mostly behaviour.
+- Lookup table: `figures/player_similarity.json`.

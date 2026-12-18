@@ -85,8 +85,9 @@ def main():
     ap.add_argument("--split", default="test")
     ap.add_argument("--every", type=int, default=10)
     ap.add_argument("--ablate", type=int, default=1)
+    ap.add_argument("--threads", type=int, default=4)
     args = ap.parse_args()
-    torch.set_num_threads(4)
+    torch.set_num_threads(args.threads)
     model, meta, tvocab = load_model(args.ckpt)
     cfg = Cfg(**meta["cfg"])
     vocab = meta["vocab"]
