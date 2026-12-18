@@ -41,16 +41,18 @@ class Block(nn.Module):
         self.n2 = nn.LayerNorm(d)
         self.ff = MLP(d, 4 * d, d, 2, drop)
 
-    def forward(self, x, kv=None):
+    def forward(self, x, kv=None, bias=None):
         h = self.n1(x)
         kv = h if kv is None else kv
-        x = x + self.att(h, kv, kv, need_weights=False)[0]
+        if bias is not None:
+            bias = bias.to(h.dtype)
+        x = x + self.att(h, kv, kv, need_weights=False, attn_mask=bias)[0]
         return x + self.ff(self.n2(x))
 
 
 class WorldModel(nn.Module):
     def __init__(self, H=10, F=20, d=192, heads=6, enc_layers=4, dec_layers=2, K=6,
-                 n_players=1, pdim=32, id_drop=0.3, drop=0.05, time_layers=0):
+                 n_players=1, pdim=32, id_drop=0.3, drop=0.05, time_layers=0, n_teams=0, rel_bias=0):
         super().__init__()
         self.H, self.F, self.K, self.d = H, F, K, d
         self.id_drop = id_drop
@@ -70,7 +72,16 @@ class WorldModel(nn.Module):
         nn.init.normal_(self.pid_emb.weight, std=0.1)
         self.pid_proj = nn.Linear(pdim, d)
         self.scene_in = nn.Linear(2, d)
+        self.n_teams = n_teams
+        if n_teams:
+            self.tid_emb = nn.Embedding(n_teams + 1, d)
+            nn.init.normal_(self.tid_emb.weight, std=0.02)
         self.enc = nn.ModuleList([Block(d, heads, drop) for _ in range(enc_layers)])
+        self.heads = heads
+        self.rel_bias = rel_bias
+        if rel_bias:
+            # pairwise geometry -> additive attention bias per layer and head
+            self.rel_mlp = MLP(7, 64, heads * enc_layers, 2)
         self.mode_emb = nn.Parameter(torch.randn(K, d) * 0.02)
         self.dec = nn.ModuleList([Block(d, heads, drop) for _ in range(dec_layers)])
         self.out = MLP(d, 2 * d, F * 4, 2)
@@ -100,11 +111,29 @@ class WorldModel(nn.Module):
             keep = torch.rand(pid.shape, device=pid.device) > self.id_drop
             pid = pid * keep
         pe = self.pid_proj(self.pid_emb(pid)) * (pid > 0)[..., None]
+        if self.n_teams:
+            tid = b["tvoc"]
+            if self.training and self.id_drop > 0:
+                tid = tid * (torch.rand(tid.shape, device=tid.device) > self.id_drop / 2)
+            pe = pe + self.tid_emb(tid) * (tid > 0)[..., None]
         scene = self.scene_in(torch.stack([b["ref_has_poss"], b["poss_known"]], -1))[:, None]
         tok = tok + self.team_emb(b["team"]) + self.role_emb(b["role"]) + \
             self.poss_emb(b["poss"]) + pe + scene
-        for blk in self.enc:
-            tok = blk(tok)
+        bias = None
+        if self.rel_bias:
+            p = b["hist"][:, :, -1] / 10.0                        # [B,A,2] (10 m units)
+            v = (b["hist"][:, :, -1] - b["hist"][:, :, -2]) / 2.0
+            dp = p[:, :, None] - p[:, None]                       # [B,A,A,2]
+            dv = v[:, :, None] - v[:, None]
+            dist = dp.norm(dim=-1, keepdim=True)
+            same = (b["team"][:, :, None] == b["team"][:, None]).float()[..., None]
+            f = torch.cat([dp, dist, (-dist).exp(), dv, same], -1)  # [B,A,A,7]
+            bias = self.rel_mlp(f).float()                        # [B,A,A,heads*L]
+            B_, A_ = bias.shape[:2]
+            bias = bias.reshape(B_, A_, A_, len(self.enc), self.heads).permute(3, 0, 4, 1, 2)
+            bias = bias.reshape(len(self.enc), B_ * self.heads, A_, A_)
+        for li, blk in enumerate(self.enc):
+            tok = blk(tok, bias=None if bias is None else bias[li])
         return tok                                                # [B,A,d]
 
     def decode(self, tok):
@@ -129,7 +158,7 @@ class WorldModel(nn.Module):
         return mu + last, log_s, logits
 
 
-def loss_fn(pred, log_s, logits, b, w_ext=0.5, w_ball=1.0):
+def loss_fn(pred, log_s, logits, b, w_ext=0.5, w_ball=1.0, w_ball_sel=1.0):
     """Joint winner-takes-all Laplace NLL + mode classification."""
     fut = b["fut"][:, None]                                        # [B,1,A,F,2]
     w = b["fdet"] + w_ext * (1 - b["fdet"])                        # [B,A,F]
@@ -139,7 +168,12 @@ def loss_fn(pred, log_s, logits, b, w_ext=0.5, w_ball=1.0):
     nll = (err / log_s.exp() + log_s).sum(-1)                      # [B,K,A,F]
     l2 = torch.linalg.norm(pred - fut, dim=-1)                     # [B,K,A,F]
     scene_err = (l2 * w[:, None]).sum((2, 3))                      # [B,K]
-    k = scene_err.argmin(1)
+    if w_ball_sel != 1.0:   # emphasise the ball when choosing the winning mode
+        wsel = w.clone()
+        wsel[:, -1] *= w_ball_sel
+        k = (l2 * wsel[:, None]).sum((2, 3)).argmin(1)
+    else:
+        k = scene_err.argmin(1)
     bi = torch.arange(len(k))
     nll_k = (nll[bi, k] * w).sum((1, 2)) / w.sum((1, 2))
     ce = Fn.cross_entropy(logits, k)

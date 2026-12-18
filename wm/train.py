@@ -10,7 +10,8 @@ from pathlib import Path
 import numpy as np
 import torch
 
-from .data import Cfg, Sampler, build_player_vocab, load_matches, split_ids
+from .data import (Cfg, Sampler, build_player_vocab, build_split_vocab, build_team_vocab,
+                   load_matches, set_team_vocab, split_ids)
 from .metrics import Meter, fmt
 from .model import WorldModel, loss_fn, to_torch
 
@@ -63,6 +64,11 @@ def main():
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--resume", default="")
     ap.add_argument("--amp", type=int, default=1)
+    ap.add_argument("--team_id", type=int, default=0)
+    ap.add_argument("--rel_bias", type=int, default=0)
+    ap.add_argument("--w_ball_sel", type=float, default=1.0)
+    ap.add_argument("--split_half", type=int, default=0, help="identity tokens per (player, odd/even match); trains on ALL matches")
+    ap.add_argument("--all_matches", type=int, default=0)
     args = ap.parse_args()
     torch.set_num_threads(args.threads)
     AMP[0] = bool(args.amp)
@@ -72,12 +78,23 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     cfg = Cfg()
     tr, va, te = split_ids()
+    if args.split_half or args.all_matches:
+        tr = tr + va + te
     train_m = load_matches(ids=tr)
-    vocab = build_player_vocab(train_m)
-    for m in train_m:
-        m.pvocab = np.array([vocab.get(int(p), 0) for p in m.pid])
-    val_m = load_matches(ids=va, player_vocab=vocab)
-    test_m = load_matches(ids=te, player_vocab=vocab)
+    if args.split_half:
+        keys = build_split_vocab(train_m)
+        vocab = {f"{p}_{h}": i for (p, h), i in keys.items()}
+        bym = {m.mid: m for m in train_m}
+        val_m = [bym[i] for i in va]
+        test_m = [bym[i] for i in te]
+    else:
+        vocab = build_player_vocab(train_m)
+        for m in train_m:
+            m.pvocab = np.array([vocab.get(int(p), 0) for p in m.pid])
+        val_m = load_matches(ids=va, player_vocab=vocab)
+        test_m = load_matches(ids=te, player_vocab=vocab)
+    tvocab = build_team_vocab(train_m)
+    set_team_vocab(train_m + val_m + test_m, tvocab)
     s_tr = Sampler(train_m, cfg, seed=args.seed)
     s_va = Sampler(val_m, cfg)
     s_te = Sampler(test_m, cfg)
@@ -85,7 +102,8 @@ def main():
 
     model = WorldModel(H=cfg.H, F=cfg.F, d=args.d, heads=args.heads, enc_layers=args.enc,
                        dec_layers=args.dec, K=args.K, n_players=len(vocab),
-                       id_drop=args.id_drop, time_layers=args.time_layers)
+                       id_drop=args.id_drop, time_layers=args.time_layers,
+                       n_teams=len(tvocab) if args.team_id else 0, rel_bias=args.rel_bias)
     print("params", sum(p.numel() for p in model.parameters()) / 1e6, "M", flush=True)
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.wd)
     start = 0
@@ -102,7 +120,8 @@ def main():
         p = (s - warm) / max(1, args.steps - warm)
         return args.lr * (0.02 + 0.98 * 0.5 * (1 + math.cos(math.pi * min(p, 1.0))))
 
-    meta = {"args": vars(args), "cfg": cfg.__dict__, "vocab": {str(k): v for k, v in vocab.items()}}
+    meta = {"args": vars(args), "cfg": cfg.__dict__, "vocab": {str(k): v for k, v in vocab.items()},
+            "tvocab": {str(k): v for k, v in tvocab.items()}}
     (out / "meta.json").write_text(json.dumps(meta))
     log = open(out / "log.jsonl", "a")
     best = float("inf")
@@ -114,7 +133,8 @@ def main():
         b = to_torch(s_tr.sample(args.bs))
         with torch.autocast("cpu", dtype=torch.bfloat16, enabled=bool(args.amp)):
             pred, log_s, logits = model(b)
-        loss, st = loss_fn(pred.float(), log_s.float(), logits.float(), b, w_ext=args.w_ext)
+        loss, st = loss_fn(pred.float(), log_s.float(), logits.float(), b, w_ext=args.w_ext,
+                           w_ball_sel=args.w_ball_sel)
         opt.zero_grad(set_to_none=True)
         loss.backward()
         torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)

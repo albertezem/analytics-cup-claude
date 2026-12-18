@@ -58,6 +58,7 @@ class Match:
         self.pid = np.array(r["id"])
         self.pvocab = (np.array([player_vocab.get(p, 0) for p in r["id"]])
                        if player_vocab is not None else np.zeros(len(r["id"]), int))
+        self.tvocab = np.zeros(len(r["id"]), int)
         # home attacking direction per period: +1 if left_to_right
         sides = self.info["home_team_side"]
         self.home_dir = {1: 1 if sides[0] == "left_to_right" else -1,
@@ -100,6 +101,42 @@ def build_player_vocab(matches) -> dict:
     """Map player id -> index (0 reserved for 'unknown')."""
     ids = sorted({int(p) for m in matches for p in m.pid})
     return {p: i + 1 for i, p in enumerate(ids)}
+
+
+def played_frames(m) -> dict:
+    on = ~np.isnan(m.pos[..., 0])
+    return {int(p): int(n) for p, n in zip(m.pid, on.sum(0))}
+
+
+def build_split_vocab(matches, min_frames=3000):
+    """Split-half identities: token (player, half) where half alternates over the
+    player's matches (sorted by match id).  Returns per-match arrays and the key list."""
+    pm = {}
+    for m in sorted(matches, key=lambda m: m.mid):
+        for p, n in played_frames(m).items():
+            if n >= min_frames:
+                pm.setdefault(p, []).append(m.mid)
+    keys = {}
+    assign = {}
+    for p, mids in sorted(pm.items()):
+        for r, mid in enumerate(mids):
+            k = (p, r % 2)
+            if k not in keys:
+                keys[k] = len(keys) + 1
+            assign[(mid, p)] = keys[k]
+    for m in matches:
+        m.pvocab = np.array([assign.get((m.mid, int(p)), 0) for p in m.pid])
+    return keys
+
+
+def build_team_vocab(matches) -> dict:
+    ids = sorted({m.info[k] for m in matches for k in ("home_team_id", "away_team_id")})
+    return {t: i + 1 for i, t in enumerate(ids)}
+
+
+def set_team_vocab(matches, tvocab):
+    for m in matches:
+        m.tvocab = np.array([tvocab.get(t, 0) for t in m.info["roster"]["team_id"]])
 
 
 def make_batch(m: Match, ts: np.ndarray, cfg: Cfg, rng=None, mirror_p=0.0):
@@ -165,6 +202,7 @@ def make_batch(m: Match, ts: np.ndarray, cfg: Cfg, rng=None, mirror_p=0.0):
                            np.full((B, 1), 2)], 1)
     role = np.concatenate([m.role[pl], np.full((B, 1), ROLE2IDX["UNK"])], 1)
     pvoc = np.concatenate([m.pvocab[pl], np.zeros((B, 1), int)], 1)
+    tvoc = np.concatenate([m.tvocab[pl], np.zeros((B, 1), int)], 1)
     gk = np.concatenate([(m.role[pl] == ROLE2IDX["GK"]).astype(int), np.zeros((B, 1), int)], 1)
     pp = m.poss_pl[ts]
     poss = np.concatenate([(pl == pp[:, None]).astype(int), np.zeros((B, 1), int)], 1)
@@ -181,7 +219,7 @@ def make_batch(m: Match, ts: np.ndarray, cfg: Cfg, rng=None, mirror_p=0.0):
         "hist": hist.astype(np.float32), "fut": fut.astype(np.float32),
         "hdet": hdet.astype(np.float32), "fdet": fdet.astype(np.float32),
         "ball_z": np.nan_to_num(ball_z).astype(np.float32),
-        "team": team, "role": role, "pvoc": pvoc, "gk": gk, "poss": poss,
+        "team": team, "role": role, "pvoc": pvoc, "tvoc": tvoc, "gk": gk, "poss": poss,
         "ref_has_poss": ref_has_poss, "poss_known": poss_known,
         "match": np.full(B, int(m.mid)), "t": ts, "pidx": pl,
     }
