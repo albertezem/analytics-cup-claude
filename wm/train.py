@@ -70,6 +70,8 @@ def main():
     ap.add_argument("--no_role", type=int, default=0)
     ap.add_argument("--H", type=int, default=10, help="history steps at 5 Hz")
     ap.add_argument("--pdim", type=int, default=32)
+    ap.add_argument("--drop", type=float, default=0.05)
+    ap.add_argument("--ema", type=float, default=0.0, help="EMA decay of weights (0 = off)")
     ap.add_argument("--split_half", type=int, default=0, help="identity tokens per (player, odd/even match); trains on ALL matches")
     ap.add_argument("--all_matches", type=int, default=0)
     ap.add_argument("--trainval", type=int, default=0, help="train on train+val (val then in-sample)")
@@ -110,15 +112,23 @@ def main():
                        dec_layers=args.dec, K=args.K, n_players=len(vocab),
                        id_drop=args.id_drop, time_layers=args.time_layers,
                        n_teams=len(tvocab) if args.team_id else 0, rel_bias=args.rel_bias, no_role=args.no_role,
-                       pdim=args.pdim)
+                       pdim=args.pdim, drop=args.drop)
     print("params", sum(p.numel() for p in model.parameters()) / 1e6, "M", flush=True)
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.wd)
     start = 0
     if args.resume:
         ck = torch.load(args.resume, weights_only=False)
-        model.load_state_dict(ck["model"])
+        model.load_state_dict(ck.get("raw", ck["model"]))
         opt.load_state_dict(ck["opt"])
         start = ck["step"]
+    ema = None
+    if args.ema > 0:
+        import copy
+        ema = copy.deepcopy(model)
+        if args.resume and "raw" in ck:
+            ema.load_state_dict(ck["model"])
+        for p_ in ema.parameters():
+            p_.requires_grad_(False)
 
     def lr_at(s):
         warm = 500
@@ -146,6 +156,11 @@ def main():
         loss.backward()
         torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
         opt.step()
+        if ema is not None:
+            with torch.no_grad():
+                dcy = min(args.ema, (1 + step) / (10 + step))
+                for pe, p_ in zip(ema.parameters(), model.parameters()):
+                    pe.lerp_(p_, 1 - dcy)
         for k, v in st.items():
             run[k] = 0.98 * run.get(k, v) + 0.02 * v
         if step % 100 == 0:
@@ -153,12 +168,14 @@ def main():
             print(f"step {step} {el/60:.1f}min lr {lr_at(step):.2e} " +
                   " ".join(f"{k}={v:.3f}" for k, v in run.items()), flush=True)
         if step % args.eval_every == 0 or step == args.steps:
-            r = evaluate(model, s_va, max_per_match=600, F=cfg.F)
+            r = evaluate(ema if ema is not None else model, s_va, max_per_match=600, F=cfg.F)
             print(f"VAL step {step}: " + fmt(r, KEYS), flush=True)
             log.write(json.dumps({"step": step, "time": time.time() - t0, "train": run, "val": r}) + "\n")
             log.flush()
-            ck = {"model": model.state_dict(), "opt": opt.state_dict(), "step": step,
-                  "meta": meta}
+            ck = {"model": (ema if ema is not None else model).state_dict(), "opt": opt.state_dict(),
+                  "step": step, "meta": meta}
+            if ema is not None:
+                ck["raw"] = model.state_dict()
             torch.save(ck, out / "last.pt")
             if r["pl/top/ADE"] < best:
                 best = r["pl/top/ADE"]
