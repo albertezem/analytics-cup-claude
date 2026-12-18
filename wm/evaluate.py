@@ -34,6 +34,7 @@ def mixture_nll(pred, log_s, logits, fut, sel):
 @torch.no_grad()
 def run(model, sampler, F, ablate_id=False, every=10):
     meter = Meter(F)
+    meter_ev = Meter(F)
     hz = np.zeros((3, F))
     hz_n = np.zeros((3, F))
     nll_pl, nll_ball, n = 0.0, 0.0, 0
@@ -49,6 +50,8 @@ def run(model, sampler, F, ablate_id=False, every=10):
         pred, log_s, logits = pred.float(), log_s.float(), logits.float()
         probs = logits.softmax(-1)
         meter.update(pred.numpy(), b["fut"], b["fdet"], probs.numpy())
+        ev = (probs[:, :, None, None, None] * pred).sum(1)
+        meter_ev.update(ev.numpy(), b["fut"], b["fdet"])
         nll_pl += mixture_nll(pred, log_s, logits, bt["fut"], sel_pl).sum().item()
         nll_ball += mixture_nll(pred, log_s, logits, bt["fut"], ~sel_pl).sum().item()
         n += len(b["t"])
@@ -62,6 +65,7 @@ def run(model, sampler, F, ablate_id=False, every=10):
         hz[2] += e[:, 22].sum(0)
         hz_n[2] += len(e)
     r = meter.result()
+    r.update({k.replace("/top/", "/mean/"): v for k, v in meter_ev.result().items()})
     r["mixNLL_players"] = nll_pl / n
     r["mixNLL_ball"] = nll_ball / n
     r["n"] = n
@@ -70,7 +74,8 @@ def run(model, sampler, F, ablate_id=False, every=10):
     return r
 
 
-KEYS = ["pl/top/ADE", "pl/top/FDE@4s", "pl_det/top/ADE", "pl/joint/ADE", "pl/marg/ADE",
+KEYS = ["pl/top/ADE", "pl/mean/ADE", "pl/top/FDE@4s", "pl/mean/FDE@4s", "pl_det/top/ADE", "pl_det/mean/ADE",
+        "ball/mean/ADE", "pl/joint/ADE", "pl/marg/ADE",
         "pl/joint/FDE@4s", "ball/top/ADE", "ball/joint/ADE", "mixNLL_players", "mixNLL_ball"]
 
 

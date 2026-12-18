@@ -52,7 +52,7 @@ class Block(nn.Module):
 
 class WorldModel(nn.Module):
     def __init__(self, H=10, F=20, d=192, heads=6, enc_layers=4, dec_layers=2, K=6,
-                 n_players=1, pdim=32, id_drop=0.3, drop=0.05, time_layers=0, n_teams=0, rel_bias=0):
+                 n_players=1, pdim=32, id_drop=0.3, drop=0.05, time_layers=0, n_teams=0, rel_bias=0, no_role=0):
         super().__init__()
         self.H, self.F, self.K, self.d = H, F, K, d
         self.id_drop = id_drop
@@ -72,6 +72,7 @@ class WorldModel(nn.Module):
         nn.init.normal_(self.pid_emb.weight, std=0.1)
         self.pid_proj = nn.Linear(pdim, d)
         self.scene_in = nn.Linear(2, d)
+        self.no_role = no_role
         self.n_teams = n_teams
         if n_teams:
             self.tid_emb = nn.Embedding(n_teams + 1, d)
@@ -117,7 +118,10 @@ class WorldModel(nn.Module):
                 tid = tid * (torch.rand(tid.shape, device=tid.device) > self.id_drop / 2)
             pe = pe + self.tid_emb(tid) * (tid > 0)[..., None]
         scene = self.scene_in(torch.stack([b["ref_has_poss"], b["poss_known"]], -1))[:, None]
-        tok = tok + self.team_emb(b["team"]) + self.role_emb(b["role"]) + \
+        role = b["role"]
+        if self.no_role:  # keep only goalkeeper vs outfield
+            role = torch.where(role == 0, role, torch.full_like(role, len(ROLES) - 1))
+        tok = tok + self.team_emb(b["team"]) + self.role_emb(role) + \
             self.poss_emb(b["poss"]) + pe + scene
         bias = None
         if self.rel_bias:

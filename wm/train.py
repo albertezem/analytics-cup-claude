@@ -67,6 +67,7 @@ def main():
     ap.add_argument("--team_id", type=int, default=0)
     ap.add_argument("--rel_bias", type=int, default=0)
     ap.add_argument("--w_ball_sel", type=float, default=1.0)
+    ap.add_argument("--no_role", type=int, default=0)
     ap.add_argument("--split_half", type=int, default=0, help="identity tokens per (player, odd/even match); trains on ALL matches")
     ap.add_argument("--all_matches", type=int, default=0)
     args = ap.parse_args()
@@ -103,7 +104,7 @@ def main():
     model = WorldModel(H=cfg.H, F=cfg.F, d=args.d, heads=args.heads, enc_layers=args.enc,
                        dec_layers=args.dec, K=args.K, n_players=len(vocab),
                        id_drop=args.id_drop, time_layers=args.time_layers,
-                       n_teams=len(tvocab) if args.team_id else 0, rel_bias=args.rel_bias)
+                       n_teams=len(tvocab) if args.team_id else 0, rel_bias=args.rel_bias, no_role=args.no_role)
     print("params", sum(p.numel() for p in model.parameters()) / 1e6, "M", flush=True)
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.wd)
     start = 0

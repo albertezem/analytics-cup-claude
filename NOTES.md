@@ -95,3 +95,24 @@ Added proper probabilistic metric: joint mixture NLL per agent-step
 - B: + pairwise-geometry attention bias (rel. position, distance, rel. velocity, same team; per layer/head) + team-identity embedding
 - C: B + ball-weighted mode selection
 - D: B + 2 temporal self-attention layers over each agent's history
+
+Results after 10k steps (bs 128), **test** matches (full, 16.6k scenes):
+
+| run | pl top ADE | pl top FDE@4s | pl_det top ADE | pl joint minADE6 | pl marg minADE6 | ball top ADE | ball joint minADE6 | best-mode NLL |
+|---|---|---|---|---|---|---|---|---|
+| damped CV baseline | 2.25 | 5.12 | 2.67 | – | – | 8.68 | – | – |
+| A v1 config | 1.60 | 3.96 | 1.92 | 1.21 | 0.91 | 7.10 | 4.92 | 0.507 |
+| **B + rel-geometry bias + team id** | 1.58 | 3.91 | 1.89 | **1.19** | **0.90** | **6.98** | 4.77 | **0.492** |
+| C B + ball-weighted mode selection (10x) | **1.56** | **3.86** | **1.88** | 1.22 | 0.97 | 7.26 | **4.54** | 0.535 |
+
+- B beats A everywhere (small but consistent): keep relative-geometry bias + team id.
+- C trades per-agent marginal accuracy for better ball multimodality; use a milder 3x.
+- D (B at d=256, 8 heads) at 6k steps already beats B at 6k on val (joint 1.198 vs 1.224, ball top 6.72 vs 7.04, NLL 0.53 vs 0.57): scale helps. Stopped at 6k to free compute.
+- Temporal self-attention over history (2 layers) was ~8x slower per step on CPU; dropped.
+- Identity ablation on B @2k (val): anonymising all players changes nothing (ADE 1.717 vs 1.720). Identity embeddings carry ~no predictive signal yet -> for the similarity work use lower identity dropout and test the signal directly with split-half retrieval.
+
+### Round 2
+
+- `main_d256_e8`: d=256, 8 heads, 8 layers, rel bias, team id, w_ball_sel=3, 40k steps (2 threads, ~9 h).
+- `sim_split_role`: split-half identities (odd/even appearances), all 20 matches, B config, id_drop 0.1, 12k steps.
+- `sim_split_norole`: same without role labels (only GK flag), so identity must carry position too.

@@ -37,7 +37,7 @@ def load_model(ckpt_path):
                        n_players=len(meta["vocab"]), id_drop=a["id_drop"],
                        time_layers=a.get("time_layers", 0),
                        n_teams=len(tvocab) if a.get("team_id") else 0,
-                       rel_bias=a.get("rel_bias", 0))
+                       rel_bias=a.get("rel_bias", 0), no_role=a.get("no_role", 0))
     model.load_state_dict(ck["model"])
     model.eval()
     return model, meta, tvocab
@@ -134,6 +134,58 @@ def descriptor_signatures(matches, keys_by_match, cfg):
     return out
 
 
+@torch.no_grad()
+def observed_signatures(model, matches, cfg, every=20, min_scenes=100):
+    """Per identity token: mean of (actual future - model's prediction for an
+    anonymous player in the same slot), split by in/out of possession.
+    This measures how the player *actually* deviates from a generic player in
+    the contexts he really faced (no counterfactual)."""
+    F = cfg.F
+    acc = collections.defaultdict(lambda: np.zeros((2, F, 2)))
+    cnt = collections.defaultdict(lambda: np.zeros(2))
+    for m in matches:
+        a = m.anchors(cfg)
+        a = a[(m.frame[a] % every) == 0]
+        for i in range(0, len(a), 256):
+            b = make_batch(m, a[i:i + 256], cfg, np.random.default_rng(0), 0.0)
+            bt = to_torch(b)
+            with torch.autocast("cpu", dtype=torch.bfloat16):
+                pred, _, logits = model(bt, pid_override=torch.zeros_like(bt["pvoc"]))
+            p = logits.float().softmax(-1)
+            ev = (p[:, :, None, None, None] * pred.float()).sum(1).numpy()  # [B,A,F,2]
+            res = b["fut"][:, :22] - ev[:, :22]
+            inposs = (b["team"][:, :22] == 0)
+            for slot in range(22):
+                tok = b["pvoc"][:, slot]
+                for tkn in np.unique(tok):
+                    if tkn == 0:
+                        continue
+                    sel = tok == tkn
+                    for h in (0, 1):
+                        ss = sel & (inposs[:, slot] == (h == 0))
+                        acc[int(tkn)][h] += res[ss, slot].sum(0)
+                        cnt[int(tkn)][h] += ss.sum()
+    out = {}
+    for k in acc:
+        if cnt[k].min() >= min_scenes / 2:
+            out[k] = (acc[k] / cnt[k][:, None, None]).reshape(-1)
+    return out
+
+
+def mantel(D1, D2, n_perm=999, seed=0):
+    """Spearman correlation between two distance matrices + permutation p-value."""
+    from scipy.stats import spearmanr
+    iu = np.triu_indices(len(D1), 1)
+    r = spearmanr(D1[iu], D2[iu]).statistic
+    rng = np.random.default_rng(seed)
+    cnt = 0
+    for _ in range(n_perm):
+        pi = rng.permutation(len(D1))
+        if spearmanr(D1[iu], D2[np.ix_(pi, pi)][iu]).statistic >= r:
+            cnt += 1
+    return {"spearman_r": float(r), "p_value": (cnt + 1) / (n_perm + 1), "n_tokens": len(D1)}
+
+
 def retrieval(D, a_idx, b_idx):
     """For each A token find the rank of its own B token among all B tokens."""
     sub = D[np.ix_(a_idx, b_idx)]
@@ -165,6 +217,13 @@ def main():
     set_team_vocab(allm, tvocab)
     split = "_" in next(iter(meta["vocab"]))
     vocab = meta["vocab"]
+    if split:
+        from .data import build_split_vocab
+        keys_split = build_split_vocab(allm)
+        assert all(vocab[f"{p}_{h}"] == v for (p, h), v in keys_split.items())
+    else:
+        for m in allm:
+            m.pvocab = np.array([vocab.get(str(int(p)), 0) for p in m.pid])
     ptab = player_table(allm)
 
     probe_m = [m for m in allm if m.mid in (va + te if args.probe_matches == "valtest" else tr + va + te)]
@@ -207,15 +266,12 @@ def main():
         En = E[tok_idx] / np.linalg.norm(E[tok_idx], axis=1, keepdims=True)
         res["split_half_embedding_cos"] = retrieval(1 - En @ En.T, a_idx, b_idx)
         # descriptor baseline
-        from .data import build_split_vocab
-        keys_split = build_split_vocab(allm)
         kbm = {}
         for m in allm:
             for i, p in enumerate(m.pid):
                 if m.pvocab[i] > 0:
                     inv = m.pvocab[i]
                     kbm[(m.mid, int(p))] = inv
-        inv_keys = {v: f"{p}_{h}" for (p, h), v in keys_split.items()}
         desc = descriptor_signatures(allm, kbm, cfg)
         X = np.stack([desc[vocab[f"{p}_{h}"]] if vocab[f"{p}_{h}"] in desc else np.zeros(14)
                       for p in pids for h in (0, 1)])
@@ -238,6 +294,18 @@ def main():
             "chance_top1": float(np.mean([1 / same[i].sum() for i in range(n)])),
             "mean_rank": float(np.mean(ranks)),
             "chance_mean_rank": float(np.mean([(same[i].sum() + 1) / 2 for i in range(n)]))}
+    # observed residual signatures (what players actually did vs anonymous prediction)
+    obs = observed_signatures(model, allm, cfg)
+    keys = [r["key"] for r in meta_rows]
+    have = [i for i, k in enumerate(keys) if vocab[k] in obs]
+    O = np.stack([obs[vocab[keys[i]]] for i in have])
+    Do = np.linalg.norm(O[:, None] - O[None], axis=-1)
+    res["mantel_swap_vs_observed"] = mantel(D[np.ix_(have, have)], Do, n_perm=199)
+    if split:
+        h2 = {keys[i]: j for j, i in enumerate(have)}
+        pp = [p for p in pids if f"{p}_0" in h2 and f"{p}_1" in h2]
+        res["split_half_observed_residual"] = retrieval(Do, [h2[f"{p}_0"] for p in pp],
+                                                        [h2[f"{p}_1"] for p in pp])
     (out / "results.json").write_text(json.dumps(res, indent=1))
     print(json.dumps(res, indent=1))
 
