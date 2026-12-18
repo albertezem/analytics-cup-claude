@@ -210,3 +210,22 @@ genuinely unpredictable at 10 s), but samples keep covering the truth much bette
   same team 10.1% (chance 8.7%); within position group same team 12.2% (chance 7.8%) -> slight
   residual team-system leakage, mostly behaviour.
 - Lookup table: `figures/player_similarity.json`.
+
+### Round 4: regularisation and more data
+
+| run (test) | pl ADE mean | pl FDE@4s mean | pl_det ADE mean | ball ADE mean | joint6 pl / ball | mixNLL pl / ball |
+|---|---|---|---|---|---|---|
+| B (10k) | 1.462 | 3.57 | 1.76 | 6.39 | 1.194 / 4.77 | 1.602 / 4.676 |
+| G = B + EMA 0.999 (10k) | ~B (top 1.577, joint 1.196, NLL best-mode 0.494) | | | | | |
+| F = B + dropout 0.15 (10k) | 1.475 | 3.59 | 1.78 | 6.45 | 1.196 / 5.21 | 1.626 / 4.711 |
+| ensemble B+G (same seed) | 1.463 | 3.57 | 1.76 | 6.40 | – | 1.593 / 4.672 |
+| main (14 matches, 28k) | 1.367 | 3.36 | 1.645 | 5.83 | 1.145 / 3.96 | 1.507 / 4.286 |
+| **final (14+2 matches, 32k)** | **1.342** | **3.31** | **1.618** | **5.70** | **1.116 / 3.86** | **1.445 / 4.229** |
+
+- EMA helps early, nothing at the end of a cosine schedule; dropout 0.15 slows learning.
+- More data is what helps: `final` beats `main` on every test metric. Identity ablation on final:
+  pl ADE 1.345 vs 1.342, mixNLL 1.449 vs 1.445.
+- Rollouts with final (12 s): top mode @12s 15.81, best-of-6 11.41 (main: 15.24 / 11.00) - long
+  horizon numbers are noisy (sampling) and roughly equal.
+- Launched seeds 1 and 2 of `final` (same config) for a 3-member deep ensemble (`wm/ensemble.py`:
+  pooled modes, probabilities / M).

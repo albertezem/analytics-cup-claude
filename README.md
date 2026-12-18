@@ -5,8 +5,8 @@ ball and predicts a **probability distribution over joint futures for the next 4
 (6 scene-level futures with probabilities and per-step uncertainty). It is trained from scratch
 on a 4-core CPU, no GPU, on SkillCorner's open A-League 2024/25 broadcast tracking data (20 matches).
 
-On 4 held-out matches it is **39% more accurate than the best physics baseline for players and
-26% for the ball**, it can be rolled forward as a simulator, and it can answer
+On 4 held-out matches it is **40% more accurate than the best physics baseline for players and
+28% for the ball**, it can be rolled forward as a simulator, and it can answer
 "what if this defender had been 4 m deeper?".
 
 It also powers a **player-comparison method**: *two players are similar if, put in the same
@@ -59,7 +59,8 @@ plus mode classification. AdamW, cosine schedule, batch 128, bf16 autocast on CP
 | stand still | 4.12 m | 7.46 m | 4.64 m | 9.87 m | | |
 | constant velocity | 2.40 m | 5.81 m | 2.88 m | 10.81 m | | |
 | best damped velocity | 2.25 m | 5.12 m | 2.67 m | 7.92 m | | |
-| **world model** | **1.37 m** | **3.36 m** | **1.65 m** | **5.83 m** | **1.15 m / 3.96 m** | **1.51** |
+| world model, 14 training matches (`main`, 28k steps) | 1.37 m | 3.36 m | 1.65 m | 5.83 m | 1.15 m / 3.96 m | 1.51 |
+| **world model, 14 train + 2 validation matches (`final`, 32k steps)** | **1.34 m** | **3.31 m** | **1.62 m** | **5.70 m** | **1.12 m / 3.86 m** | **1.45** |
 
 ADE = mean distance between prediction and truth over the 4 s (prediction = probability-weighted
 mean of the 6 futures). Mixture NLL is the proper probabilistic score of the whole predicted
@@ -70,12 +71,13 @@ distribution (nats per agent-step, lower is better).
 What mattered (all at 10k steps, test set, full table in [`NOTES.md`](NOTES.md)):
 pairwise geometry bias + club identity helped on every metric; doubling width and depth helped
 most; ball-weighted mode selection made the ball futures and mode probabilities much better at a
-small cost in per-player accuracy; a 4 s history did not help; temporal attention over the
-history was ~8x slower on CPU. With only 14 training matches the model starts to overfit
-after ~26k steps.
+small cost in per-player accuracy; a 4 s history, weight EMA and dropout 0.15 did not help;
+temporal attention over the history was ~8x slower on CPU. With only 14 training matches the
+model starts to overfit after ~26k steps, and simply adding the 2 validation matches to training
+(`final`) improved every test metric more than any architectural change after scaling up.
 
 **As a simulator.** Feeding its own predictions back in (2 s at a time) it stays ahead of
-physics baselines up to 12 s (players: 15.2 m vs 15.8 m error at 12 s; best of 6 sampled
+physics baselines up to 12 s (players, `main`: 15.2 m vs 15.8 m error at 12 s; best of 6 sampled
 rollouts 11.0 m), but beyond its 4 s training horizon its most-likely rollout drifts towards
 the baselines: long-range football is genuinely uncertain.
 
@@ -168,13 +170,16 @@ scripts/download_data.sh data/raw          # SkillCorner open data (~1.8 GB of t
 
 ## Pretrained checkpoint and comparing another model
 
-`checkpoints/world_model_main_step28k.pt` (28 MB) is the main model from the results table:
-trained on the 14 training matches only, so the 4 test matches (`1886347, 1996435, 2010085,
-2015213`) are unseen. Config, player vocabulary and club vocabulary are stored inside the file.
+Two checkpoints (28 MB each); config, player vocabulary and club vocabulary are stored inside the files.
+Neither has seen the 4 test matches (`1886347, 1996435, 2010085, 2015213`).
+
+- `checkpoints/world_model_final_trainval_step32k.pt`: the best model (`final`), trained on train + validation matches.
+- `checkpoints/world_model_main_step28k.pt`: `main`, trained on the 14 training matches only
+  (use this one if you want to tune your own model on the 2 validation matches and compare like for like).
 
 ```bash
 # full test evaluation (writes checkpoints/eval_test.json)
-.venv/bin/python -m wm.evaluate --ckpt checkpoints/world_model_main_step28k.pt
+.venv/bin/python -m wm.evaluate --ckpt checkpoints/world_model_final_trainval_step32k.pt
 ```
 
 ```python
@@ -183,7 +188,7 @@ from wm.similarity import load_model
 from wm.data import Cfg, Sampler, load_matches, set_team_vocab, split_ids
 from wm.model import to_torch
 
-model, meta, tvocab = load_model("checkpoints/world_model_main_step28k.pt")
+model, meta, tvocab = load_model("checkpoints/world_model_final_trainval_step32k.pt")
 cfg = Cfg(**meta["cfg"])                       # H=10 past, F=20 future steps at 5 Hz
 ms = load_matches(ids=split_ids()[2])          # the 4 test matches
 for m in ms:

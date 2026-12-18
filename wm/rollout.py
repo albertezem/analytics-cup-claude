@@ -18,7 +18,7 @@ import torch
 from .baselines import predict_cv
 from .data import Cfg, Sampler, load_matches, set_team_vocab, split_ids
 from .model import to_torch
-from .similarity import load_model
+from .ensemble import load_any
 
 
 @torch.no_grad()
@@ -57,7 +57,7 @@ def main():
     ap.add_argument("--threads", type=int, default=4)
     args = ap.parse_args()
     torch.set_num_threads(args.threads)
-    model, meta, tvocab = load_model(args.ckpt)
+    model, meta, tvocab = load_any(args.ckpt)
     cfg0 = Cfg(**meta["cfg"])
     T = args.seconds * 5
     cfg = Cfg(H=cfg0.H, F=T, S=cfg0.S)
@@ -97,7 +97,7 @@ def main():
         pl = np.array(v["players"])
         print(f"{k:12s} players ADE {pl.mean():.2f}  @4s {pl[19]:.2f} @8s {pl[39]:.2f} @{args.seconds}s {pl[-1]:.2f}"
               f" | ball ADE {np.mean(v['ball']):.2f}")
-    (Path(args.ckpt).parent / "rollout_test.json").write_text(json.dumps(res))
+    (Path(args.ckpt.split(",")[0]).parent / ("rollout_test_ens.json" if "," in args.ckpt else "rollout_test.json")).write_text(json.dumps(res))
 
 
 if __name__ == "__main__":

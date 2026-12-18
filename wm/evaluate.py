@@ -17,7 +17,7 @@ import torch
 from .data import Cfg, Sampler, load_matches, set_team_vocab, split_ids
 from .metrics import Meter, fmt
 from .model import to_torch
-from .similarity import load_model
+from .ensemble import load_any
 
 
 def mixture_nll(pred, log_s, logits, fut, sel):
@@ -38,6 +38,7 @@ def run(model, sampler, F, ablate_id=False, every=10):
     hz = np.zeros((3, F))
     hz_n = np.zeros((3, F))
     nll_pl, nll_ball, n = 0.0, 0.0, 0
+    j6 = [0.0, 0.0]
     sel_pl = torch.zeros(23, dtype=torch.bool)
     sel_pl[:22] = True
     for b in sampler.fixed_eval(every=every):
@@ -52,6 +53,14 @@ def run(model, sampler, F, ablate_id=False, every=10):
         meter.update(pred.numpy(), b["fut"], b["fdet"], probs.numpy())
         ev = (probs[:, :, None, None, None] * pred).sum(1)
         meter_ev.update(ev.numpy(), b["fut"], b["fdet"])
+        # best of the 6 most probable joint modes (comparable across ensembles with more modes)
+        k6 = probs.topk(min(6, probs.shape[1]), -1).indices                         # [B,6]
+        p6 = pred[torch.arange(len(k6))[:, None], k6]                               # [B,6,A,F,2]
+        e6 = torch.linalg.norm(p6 - bt["fut"][:, None], dim=-1)                     # [B,6,A,F]
+        j = e6[:, :, :22].mean((2, 3)).argmin(1)
+        eb = e6[torch.arange(len(j)), j]
+        j6[0] += eb[:, :22].mean().item() * len(j)
+        j6[1] += eb[:, 22].mean().item() * len(j)
         nll_pl += mixture_nll(pred, log_s, logits, bt["fut"], sel_pl).sum().item()
         nll_ball += mixture_nll(pred, log_s, logits, bt["fut"], ~sel_pl).sum().item()
         n += len(b["t"])
@@ -66,6 +75,8 @@ def run(model, sampler, F, ablate_id=False, every=10):
         hz_n[2] += len(e)
     r = meter.result()
     r.update({k.replace("/top/", "/mean/"): v for k, v in meter_ev.result().items()})
+    r["pl/joint6/ADE"] = j6[0] / n
+    r["ball/joint6/ADE"] = j6[1] / n
     r["mixNLL_players"] = nll_pl / n
     r["mixNLL_ball"] = nll_ball / n
     r["n"] = n
@@ -76,7 +87,8 @@ def run(model, sampler, F, ablate_id=False, every=10):
 
 KEYS = ["pl/top/ADE", "pl/mean/ADE", "pl/top/FDE@4s", "pl/mean/FDE@4s", "pl_det/top/ADE", "pl_det/mean/ADE",
         "ball/mean/ADE", "pl/joint/ADE", "pl/marg/ADE",
-        "pl/joint/FDE@4s", "ball/top/ADE", "ball/joint/ADE", "mixNLL_players", "mixNLL_ball"]
+        "pl/joint/FDE@4s", "ball/top/ADE", "ball/joint/ADE", "pl/joint6/ADE", "ball/joint6/ADE",
+        "mixNLL_players", "mixNLL_ball"]
 
 
 def main():
@@ -86,9 +98,10 @@ def main():
     ap.add_argument("--every", type=int, default=10)
     ap.add_argument("--ablate", type=int, default=1)
     ap.add_argument("--threads", type=int, default=4)
+    ap.add_argument("--out", default="")
     args = ap.parse_args()
     torch.set_num_threads(args.threads)
-    model, meta, tvocab = load_model(args.ckpt)
+    model, meta, tvocab = load_any(args.ckpt)
     cfg = Cfg(**meta["cfg"])
     vocab = meta["vocab"]
     tr, va, te = split_ids()
@@ -103,7 +116,8 @@ def main():
     if args.ablate:
         res["anon"] = run(model, s, cfg.F, ablate_id=True, every=args.every)
         print("anon   ", fmt(res["anon"], KEYS))
-    out = Path(args.ckpt).parent / f"eval_{args.split}.json"
+    ap_out = getattr(args, "out", "")
+    out = Path(ap_out) if ap_out else Path(args.ckpt.split(",")[0]).parent / f"eval_{args.split}.json"
     out.write_text(json.dumps(res, indent=1))
     print("saved", out)
 
