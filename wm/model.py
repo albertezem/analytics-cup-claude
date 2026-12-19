@@ -162,8 +162,9 @@ class WorldModel(nn.Module):
         return mu + last, log_s, logits
 
 
-def loss_fn(pred, log_s, logits, b, w_ext=0.5, w_ball=1.0, w_ball_sel=1.0):
-    """Joint winner-takes-all Laplace NLL + mode classification."""
+def loss_fn(pred, log_s, logits, b, w_ext=0.5, w_ball=1.0, w_ball_sel=1.0, w_mix=0.0):
+    """Joint winner-takes-all Laplace NLL + mode classification (+ optional full joint
+    mixture NLL, which trains all modes and the mode probabilities as one distribution)."""
     fut = b["fut"][:, None]                                        # [B,1,A,F,2]
     w = b["fdet"] + w_ext * (1 - b["fdet"])                        # [B,A,F]
     w = w.clone()
@@ -181,8 +182,15 @@ def loss_fn(pred, log_s, logits, b, w_ext=0.5, w_ball=1.0, w_ball_sel=1.0):
     bi = torch.arange(len(k))
     nll_k = (nll[bi, k] * w).sum((1, 2)) / w.sum((1, 2))
     ce = Fn.cross_entropy(logits, k)
-    return nll_k.mean() + 0.5 * ce, {"nll": nll_k.mean().item(), "ce": ce.item(),
-                                     "minade": (scene_err.min(1).values / w.sum((1, 2))).mean().item()}
+    loss = nll_k.mean() + 0.5 * ce
+    st = {"nll": nll_k.mean().item(), "ce": ce.item(),
+          "minade": (scene_err.min(1).values / w.sum((1, 2))).mean().item()}
+    if w_mix > 0:
+        ll = -(nll * w[:, None]).sum((2, 3))                           # [B,K] weighted joint log-lik
+        mix = -torch.logsumexp(torch.log_softmax(logits, -1) + ll, -1) / w.sum((1, 2))
+        loss = loss + w_mix * mix.mean()
+        st["mix"] = mix.mean().item()
+    return loss, st
 
 
 def to_torch(b, device="cpu"):

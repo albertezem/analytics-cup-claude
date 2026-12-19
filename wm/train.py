@@ -67,6 +67,7 @@ def main():
     ap.add_argument("--team_id", type=int, default=0)
     ap.add_argument("--rel_bias", type=int, default=0)
     ap.add_argument("--w_ball_sel", type=float, default=1.0)
+    ap.add_argument("--w_mix", type=float, default=0.0)
     ap.add_argument("--no_role", type=int, default=0)
     ap.add_argument("--H", type=int, default=10, help="history steps at 5 Hz")
     ap.add_argument("--pdim", type=int, default=32)
@@ -151,7 +152,7 @@ def main():
         with torch.autocast("cpu", dtype=torch.bfloat16, enabled=bool(args.amp)):
             pred, log_s, logits = model(b)
         loss, st = loss_fn(pred.float(), log_s.float(), logits.float(), b, w_ext=args.w_ext,
-                           w_ball_sel=args.w_ball_sel)
+                           w_ball_sel=args.w_ball_sel, w_mix=args.w_mix)
         opt.zero_grad(set_to_none=True)
         loss.backward()
         torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
