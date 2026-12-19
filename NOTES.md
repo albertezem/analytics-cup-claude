@@ -251,3 +251,16 @@ Seeds 1 and 2 retrained from scratch with the `final` config (train+val, 32k ste
 - Rollouts (12 s, closed loop, ensemble 18-mode): top @4/8/12 s 3.85 / 10.29 / 15.68 (single 3.77 /
   10.21 / 15.81); **best-of-6 samples 3.19 / 6.71 / 10.21, ball 13.09** (single 3.32 / 7.52 / 11.41,
   ball 14.21): the ensemble's samples cover long-range futures clearly better.
+
+### Round 6: loss and mode count (10k steps, B config, test)
+
+| run | pl top | pl mean | joint6 pl / ball | joint (all modes) pl | mixNLL pl / ball |
+|---|---|---|---|---|---|
+| B | 1.578 | 1.462 | 1.187 / 5.15 | 1.194 | 1.602 / 4.676 |
+| H = B + joint mixture NLL term (w 0.5) | **1.555** | 1.461 | 1.183 / 5.14 | 1.191 | 1.595 / 4.694 |
+| I = B with K = 12 modes | 1.574 | 1.461 | 1.213 / 5.22 | 1.147 | **1.537 / 4.453** |
+
+- Mixture NLL term: small gain on the most-likely mode, neutral otherwise.
+- 12 modes: same mean, clearly better likelihood (-0.065 players, -0.22 ball), worse top-6 coverage.
+- Launched two more full-size ensemble members (train+val, 32k): `final_trainval_s3_k12mix`
+  (K 12 + mixture term, seed 3) and `final_trainval_s4` (plain, seed 4).
