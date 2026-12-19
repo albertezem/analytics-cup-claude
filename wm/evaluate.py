@@ -99,9 +99,10 @@ def main():
     ap.add_argument("--ablate", type=int, default=1)
     ap.add_argument("--threads", type=int, default=4)
     ap.add_argument("--out", default="")
+    ap.add_argument("--reduce", type=int, default=0, help="ensembles: merge pooled modes into this many")
     args = ap.parse_args()
     torch.set_num_threads(args.threads)
-    model, meta, tvocab = load_any(args.ckpt)
+    model, meta, tvocab = load_any(args.ckpt, reduce=args.reduce)
     cfg = Cfg(**meta["cfg"])
     vocab = meta["vocab"]
     tr, va, te = split_ids()

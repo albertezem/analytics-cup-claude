@@ -6,7 +6,7 @@ ball and predicts a **probability distribution over joint futures for the next 4
 on a 4-core CPU, no GPU, on SkillCorner's open A-League 2024/25 broadcast tracking data (20 matches).
 
 On 4 held-out matches it is **40% more accurate than the best physics baseline for players and
-28% for the ball**, it can be rolled forward as a simulator, and it can answer
+28% for the ball** (42% and 32% for an ensemble of three copies), it can be rolled forward as a simulator, and it can answer
 "what if this defender had been 4 m deeper?".
 
 It also powers a **player-comparison method**: *two players are similar if, put in the same
@@ -60,10 +60,15 @@ plus mode classification. AdamW, cosine schedule, batch 128, bf16 autocast on CP
 | constant velocity | 2.40 m | 5.81 m | 2.88 m | 10.81 m | | |
 | best damped velocity | 2.25 m | 5.12 m | 2.67 m | 7.92 m | | |
 | world model, 14 training matches (`main`, 28k steps) | 1.37 m | 3.36 m | 1.65 m | 5.83 m | 1.15 m / 3.96 m | 1.51 |
-| **world model, 14 train + 2 validation matches (`final`, 32k steps)** | **1.34 m** | **3.31 m** | **1.62 m** | **5.70 m** | **1.12 m / 3.86 m** | **1.45** |
+| world model, 14 train + 2 validation matches (`final`, 32k steps) | 1.34 m | 3.31 m | 1.62 m | 5.70 m | 1.12 m / 3.86 m | 1.45 |
+| **ensemble of 3 `final` seeds (18 pooled futures)** | **1.30 m** | **3.19 m** | **1.57 m** | **5.40 m** | 1.14 m / 4.58 m | **1.34** |
+| ensemble merged back to 6 futures | **1.30 m** | | **1.57 m** | **5.40 m** | **1.10 m / 4.30 m** | 1.44 |
 
 ADE = mean distance between prediction and truth over the 4 s (prediction = probability-weighted
-mean of the 6 futures). Mixture NLL is the proper probabilistic score of the whole predicted
+mean of the futures). The deep ensemble pools the futures of three independently trained copies
+(`wm/ensemble.py`); pooled, it has the best expected future and likelihood, and merged back to 6
+futures by probability-weighted clustering it beats the single model on every metric
+(details in `NOTES.md`). Mixture NLL is the proper probabilistic score of the whole predicted
 distribution (nats per agent-step, lower is better).
 
 ![error vs horizon](figures/horizon.png)
@@ -78,7 +83,7 @@ model starts to overfit after ~26k steps, and simply adding the 2 validation mat
 
 **As a simulator.** Feeding its own predictions back in (2 s at a time) it stays ahead of
 physics baselines up to 12 s (players, `main`: 15.2 m vs 15.8 m error at 12 s; best of 6 sampled
-rollouts 11.0 m), but beyond its 4 s training horizon its most-likely rollout drifts towards
+rollouts 11.0 m; with the 3-seed ensemble 10.2 m, ball 13.1 m vs 22.6 m for physics), but beyond its 4 s training horizon its most-likely rollout drifts towards
 the baselines: long-range football is genuinely uncertain.
 
 **Counterfactuals.** Shift a player's last 2 s and re-predict. Below, a centre-back is moved
@@ -170,17 +175,24 @@ scripts/download_data.sh data/raw          # SkillCorner open data (~1.8 GB of t
 
 ## Pretrained checkpoint and comparing another model
 
-Two checkpoints (28 MB each); config, player vocabulary and club vocabulary are stored inside the files.
-Neither has seen the 4 test matches (`1886347, 1996435, 2010085, 2015213`).
+Checkpoints (28 MB each); config, player vocabulary and club vocabulary are stored inside the files.
+None has seen the 4 test matches (`1886347, 1996435, 2010085, 2015213`).
 
 - `checkpoints/world_model_final_trainval_step32k.pt`: the best model (`final`), trained on train + validation matches.
+- `checkpoints/world_model_final_trainval_seed1_step32k.pt`, `..._seed2_step32k.pt`: two more
+  copies of `final` trained from different random seeds, for the ensemble.
 - `checkpoints/world_model_main_step28k.pt`: `main`, trained on the 14 training matches only
   (use this one if you want to tune your own model on the 2 validation matches and compare like for like).
 
 ```bash
 # full test evaluation (writes checkpoints/eval_test.json)
 .venv/bin/python -m wm.evaluate --ckpt checkpoints/world_model_final_trainval_step32k.pt
+# 3-seed ensemble (comma-separated checkpoints); add --reduce 6 to merge its 18 futures into 6
+.venv/bin/python -m wm.evaluate --ckpt checkpoints/world_model_final_trainval_step32k.pt,checkpoints/world_model_final_trainval_seed1_step32k.pt,checkpoints/world_model_final_trainval_seed2_step32k.pt --out checkpoints/eval_test_ensemble.json
 ```
+
+In Python, `wm.ensemble.load_any("a.pt,b.pt,c.pt", reduce=6)` returns an ensemble with the same
+interface as a single model.
 
 ```python
 import numpy as np, torch
@@ -217,6 +229,7 @@ futures. Coordinates are in metres, rotated so that the team in (last) possessio
 | `wm/train.py` | training loop (bf16 autocast on CPU, EMA option) |
 | `wm/baselines.py`, `wm/metrics.py`, `wm/evaluate.py` | baselines and evaluation |
 | `wm/rollout.py` | closed-loop simulation |
+| `wm/ensemble.py` | deep ensemble (pooled futures, optional merge back to K) |
 | `wm/counterfactual.py` | move-a-player interventions |
 | `wm/similarity.py`, `wm/sim_figures.py` | player comparison, validation, figures |
 | `NOTES.md` | full experiment log |

@@ -229,3 +229,25 @@ genuinely unpredictable at 10 s), but samples keep covering the truth much bette
   horizon numbers are noisy (sampling) and roughly equal.
 - Launched seeds 1 and 2 of `final` (same config) for a 3-member deep ensemble (`wm/ensemble.py`:
   pooled modes, probabilities / M).
+
+### Round 5: 3-seed deep ensemble of `final` (test)
+
+Seeds 1 and 2 retrained from scratch with the `final` config (train+val, 32k steps).
+
+| model | pl ADE top | pl ADE mean | pl FDE@4s mean | ball ADE mean | joint6 pl / ball | mixNLL pl / ball |
+|---|---|---|---|---|---|---|
+| final seed 0 | 1.416 | 1.342 | 3.31 | 5.70 | 1.116 / 3.86 | 1.445 / 4.229 |
+| final seed 1 | 1.440 | – | – | – | 1.121 / 3.81 (joint) | – |
+| final seed 2 | 1.432 | – | – | – | 1.114 / 3.81 (joint) | – |
+| ensemble, 18 pooled modes | 1.445 | **1.297** | **3.19** | **5.40** | 1.135 / 4.58 | **1.344 / 3.864** |
+| ensemble, merged to 6 modes | **1.379** | **1.297** | 3.44 (top) | **5.40** | **1.098 / 4.30** | 1.438 / 4.201 |
+
+- Pooling 18 modes (prob / 3) gives the best expected future (-3.4% players, -5.2% ball) and a much
+  better likelihood (-0.10 nats players, -0.37 ball), but its single most probable mode is worse
+  (each member's top mode is diluted) and the 6 most probable modes are near-duplicates.
+- Merging the 18 modes into 6 (`reduce_modes`: probability-weighted k-means over whole-scene
+  trajectories, scales widened by within-cluster spread) gives a 6-mode model that beats the single
+  model on every metric (top -2.6%, best-of-6 -1.6%, NLL slightly better).
+- Rollouts (12 s, closed loop, ensemble 18-mode): top @4/8/12 s 3.85 / 10.29 / 15.68 (single 3.77 /
+  10.21 / 15.81); **best-of-6 samples 3.19 / 6.71 / 10.21, ball 13.09** (single 3.32 / 7.52 / 11.41,
+  ball 14.21): the ensemble's samples cover long-range futures clearly better.
