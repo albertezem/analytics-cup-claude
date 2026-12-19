@@ -6,7 +6,7 @@ ball and predicts a **probability distribution over joint futures for the next 4
 on a 4-core CPU, no GPU, on SkillCorner's open A-League 2024/25 broadcast tracking data (20 matches).
 
 On 4 held-out matches it is **40% more accurate than the best physics baseline for players and
-28% for the ball** (43% and 33% for an ensemble of five), it can be rolled forward as a simulator, and it can answer
+28% for the ball** (43% and 33% for an ensemble of seven), it can be rolled forward as a simulator, and it can answer
 "what if this defender had been 4 m deeper?".
 
 It also powers a **player-comparison method**: *two players are similar if, put in the same
@@ -62,8 +62,8 @@ plus mode classification. AdamW, cosine schedule, batch 128, bf16 autocast on CP
 | world model, 14 training matches (`main`, 28k steps) | 1.37 m | 3.36 m | 1.65 m | 5.83 m | 1.13 m / 4.52 m | 1.51 / 4.29 |
 | world model, 14 train + 2 validation matches (`final`, 32k steps) | 1.34 m | 3.31 m | 1.62 m | 5.70 m | 1.11 m / 4.40 m | 1.45 / 4.23 |
 | `final` with 12 futures + mixture-likelihood loss (`k12mix`) | 1.33 m | 3.28 m | 1.60 m | 5.56 m | 1.13 m / 4.46 m | 1.36 / 3.92 |
-| **ensemble of 5 (4 `final` seeds + 1 `k12mix`), 36 pooled futures** | **1.28 m** | **3.15 m** | **1.55 m** | **5.33 m** | 1.14 m / 4.64 m | **1.29 / 3.70** |
-| **same ensemble merged back to 6 futures** | **1.28 m** | **3.15 m** | **1.55 m** | **5.33 m** | **1.08 m / 4.22 m** | 1.43 / 4.19 |
+| **ensemble of 7 (4 `final` seeds + 3 `k12mix` seeds), 60 pooled futures** | **1.28 m** | **3.13 m** | **1.54 m** | **5.29 m** | 1.15 m / 4.68 m | **1.25 / 3.60** |
+| **same ensemble merged back to 6 futures** | **1.28 m** | **3.13 m** | **1.54 m** | **5.29 m** | **1.07 m / 4.13 m** | 1.42 / 4.18 |
 
 ADE = mean distance between prediction and truth over the 4 s (prediction = probability-weighted
 mean of the futures). Mixture NLL is the proper probabilistic score of the whole predicted
@@ -71,7 +71,7 @@ distribution (nats per agent-step, lower is better). The deep ensemble (`wm/ense
 the futures of independently trained models with equal weight; pooled, it has the best expected
 future and by far the best likelihood. Merged back to 6 futures by probability-weighted
 clustering of whole-scene trajectories it is the best 6-future model on every accuracy metric,
-including the single most likely future (1.35 m vs 1.42 m for `final`). Smaller ensembles and
+including the single most likely future (1.34 m vs 1.42 m for `final`). Smaller ensembles and
 per-seed numbers are in [`NOTES.md`](NOTES.md).
 
 ![error vs horizon](figures/horizon.png)
@@ -183,16 +183,17 @@ None has seen the 4 test matches (`1886347, 1996435, 2010085, 2015213`).
 
 - `checkpoints/world_model_final_trainval_step32k.pt`: the best model (`final`), trained on train + validation matches.
 - `checkpoints/world_model_final_trainval_seed{1,2,4}_step32k.pt`: more copies of `final`
-  trained from different random seeds, and `checkpoints/world_model_final_k12mix_seed3_step32k.pt`
-  (12 futures, mixture-likelihood loss term); with `final` these make the 5-model ensemble.
+  trained from different random seeds, and `checkpoints/world_model_final_k12mix_seed{3,5,6}_step32k.pt`
+  (12 futures, mixture-likelihood loss term; seed 5 is the best single model for the mean and the
+  likelihood); with `final` these make the 7-model ensemble.
 - `checkpoints/world_model_main_step28k.pt`: `main`, trained on the 14 training matches only
   (use this one if you want to tune your own model on the 2 validation matches and compare like for like).
 
 ```bash
 # full test evaluation (writes checkpoints/eval_test.json)
 .venv/bin/python -m wm.evaluate --ckpt checkpoints/world_model_final_trainval_step32k.pt
-# 5-model ensemble (comma-separated checkpoints); add --reduce 6 to merge its 36 futures into 6
-C=checkpoints; .venv/bin/python -m wm.evaluate --ckpt $C/world_model_final_trainval_step32k.pt,$C/world_model_final_trainval_seed1_step32k.pt,$C/world_model_final_trainval_seed2_step32k.pt,$C/world_model_final_trainval_seed4_step32k.pt,$C/world_model_final_k12mix_seed3_step32k.pt --out $C/eval_test_ensemble.json
+# 7-model ensemble (comma-separated checkpoints); add --reduce 6 to merge its 60 futures into 6
+E=$(ls checkpoints/world_model_final_*.pt | paste -sd,); .venv/bin/python -m wm.evaluate --ckpt $E --out checkpoints/eval_test_ensemble.json
 ```
 
 In Python, `wm.ensemble.load_any("a.pt,b.pt,c.pt", reduce=6)` returns an ensemble with the same

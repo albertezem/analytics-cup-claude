@@ -289,3 +289,21 @@ Seeds 1 and 2 retrained from scratch with the `final` config (train+val, 32k ste
   same rule as the ensembles (best of the 6 most probable modes, picked by player error):
   `final` 1.106 / 4.40, `main` 1.134 / 4.52. The merged ensembles still beat `final`:
   3 members 1.098 / 4.30, 5 members 1.080 / 4.22. The README table uses the consistent numbers.
+
+### Round 7: two more K12 + mixture members (seeds 5, 6), 7-model ensemble (test)
+
+| model | pl top | pl mean | pl FDE@4s mean | ball mean | joint6 pl / ball | mixNLL pl / ball |
+|---|---|---|---|---|---|---|
+| `final` seed 0 (K 6) | 1.416 | 1.342 | 3.31 | 5.70 | 1.106 / 4.40 | 1.445 / 4.229 |
+| k12mix seed 3 | 1.448 | 1.332 | 3.28 | 5.56 | 1.130 / 4.46 | 1.364 / 3.924 |
+| **k12mix seed 5** | 1.433 | **1.324** | **3.26** | **5.52** | 1.134 / 4.46 | **1.361 / 3.930** |
+| k12mix seed 6 | 1.446 | 1.332 | 3.28 | 5.58 | 1.135 / 4.46 | 1.370 / 3.942 |
+| ensemble k12mix x3 (36 modes) | 1.465 | 1.283 | 3.15 | 5.32 | 1.146 / 4.65 | 1.274 / 3.661 |
+| ensemble 5 (pooled) | 1.448 | 1.283 | 3.15 | 5.33 | 1.141 / 4.64 | 1.288 / 3.698 |
+| **ensemble 7: 4 K6 + 3 K12 (60 modes, pooled)** | 1.449 | **1.276** | **3.13** | **5.29** | 1.145 / 4.68 | **1.251 / 3.600** |
+| **ensemble 7, merged to 6** | **1.340** | **1.276** | 3.33 (top) | **5.29** | **1.068 / 4.13** | 1.420 / 4.177 |
+
+- The three K12 members alone (36 modes) already have a better likelihood than the 5-member mixed
+  ensemble; the K6 members add a little on top.
+- vs best damped-velocity physics: players 1.276 vs 2.25 m (-43%), ball 5.29 vs 7.92 m (-33%).
+- Launched k12mix seeds 7 and 8 to use the remaining hours (9-model ensemble).
