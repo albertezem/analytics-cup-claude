@@ -86,7 +86,7 @@ model starts to overfit after ~26k steps, and simply adding the 2 validation mat
 
 **As a simulator.** Feeding its own predictions back in (2 s at a time) it stays ahead of
 physics baselines up to 12 s (players, `main`: 15.2 m vs 15.8 m error at 12 s; best of 6 sampled
-rollouts 11.0 m; with the 3-seed ensemble 10.2 m, ball 13.1 m vs 22.6 m for physics), but beyond its 4 s training horizon its most-likely rollout drifts towards
+rollouts 11.0 m; with the 7-model ensemble 9.9 m, ball 12.7 m vs 22.6 m for physics), but beyond its 4 s training horizon its most-likely rollout drifts towards
 the baselines: long-range football is genuinely uncertain.
 
 **Counterfactuals.** Shift a player's last 2 s and re-predict. Below, a centre-back is moved

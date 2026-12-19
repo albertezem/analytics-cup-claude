@@ -307,3 +307,7 @@ Seeds 1 and 2 retrained from scratch with the `final` config (train+val, 32k ste
   ensemble; the K6 members add a little on top.
 - vs best damped-velocity physics: players 1.276 vs 2.25 m (-43%), ball 5.29 vs 7.92 m (-33%).
 - Launched k12mix seeds 7 and 8 to use the remaining hours (9-model ensemble).
+- Rollouts (12 s closed loop), 7-model ensemble: top @4/8/12 s 3.86 / 10.37 / 15.73;
+  **best-of-6 samples 3.12 / 6.45 / 9.88, ball 12.73** (3-model 3.19 / 6.71 / 10.21, ball 13.09;
+  single `final` 3.32 / 7.52 / 11.41, ball 14.21; damped CV 5.25 / 11.38 / 15.77, ball 22.57).
+- Seeds 7, 8 restarted with a 24k-step schedule so they finish (and anneal) before the time budget ends.
