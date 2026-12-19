@@ -264,3 +264,28 @@ Seeds 1 and 2 retrained from scratch with the `final` config (train+val, 32k ste
 - 12 modes: same mean, clearly better likelihood (-0.065 players, -0.22 ball), worse top-6 coverage.
 - Launched two more full-size ensemble members (train+val, 32k): `final_trainval_s3_k12mix`
   (K 12 + mixture term, seed 3) and `final_trainval_s4` (plain, seed 4).
+
+### Round 6 results: full-size members (train+val, 32k steps, test)
+
+| model | pl top | pl mean | pl FDE@4s mean | ball mean | joint6 pl / ball | mixNLL pl / ball |
+|---|---|---|---|---|---|---|
+| final seed 0 (K 6) | 1.416 | 1.342 | 3.31 | 5.70 | 1.116 / 3.86 | 1.445 / 4.229 |
+| final seed 4 (K 6) | 1.434 | – | – | – | 1.116 (joint) | – |
+| **final seed 3, K 12 + mixture NLL term** | 1.448 | **1.332** | **3.28** | **5.56** | 1.130 / 4.46 | **1.364 / 3.924** |
+| ensemble 3 (seeds 0-2), pooled | 1.445 | 1.297 | 3.19 | 5.40 | 1.135 / 4.58 | 1.344 / 3.864 |
+| ensemble 4 (seeds 0-2, 4), pooled | 1.446 | 1.290 | 3.17 | 5.37 | 1.138 / 4.62 | 1.323 / 3.796 |
+| **ensemble 5 (+ seed 3 K12), pooled** | 1.448 | **1.283** | **3.15** | **5.33** | 1.141 / 4.64 | **1.288 / 3.698** |
+| ensemble 3, merged to 6 | 1.379 | 1.297 | – | 5.40 | 1.098 / 4.30 | 1.438 / 4.201 |
+| ensemble 4, merged to 6 | 1.355 | 1.290 | – | 5.37 | 1.091 / 4.27 | 1.436 / 4.202 |
+| **ensemble 5, merged to 6** | **1.348** | **1.283** | – | **5.33** | **1.080 / 4.22** | 1.429 / 4.191 |
+
+- At full scale, 12 modes + the mixture term gives the best single model for the mean and the
+  likelihood (-0.08 nats players, -0.31 ball: almost what a 3-member ensemble gains), at a small
+  cost in its single most likely mode (probability is spread over 12).
+- Each ensemble member still helps, with diminishing returns. Training two more K12 members
+  (seeds 5, 6) for a 7-member ensemble.
+- Correction: the single models' "joint6" values above (1.116 / 3.86 for `final`, 1.145 / 3.96 for
+  `main`) were actually the Meter's joint minADE, which picks the mode by players *and* ball. With the
+  same rule as the ensembles (best of the 6 most probable modes, picked by player error):
+  `final` 1.106 / 4.40, `main` 1.134 / 4.52. The merged ensembles still beat `final`:
+  3 members 1.098 / 4.30, 5 members 1.080 / 4.22. The README table uses the consistent numbers.

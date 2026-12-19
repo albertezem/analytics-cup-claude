@@ -2,7 +2,7 @@
 # Resume the round-6 runs after a machine restart (skips runs that are still alive).
 cd "$(dirname "$0")/.."
 F="--trainval 1 --steps 32000 --eval_every 2000 --threads 2 --d 256 --heads 8 --enc 8 --dec 0 --rel_bias 1 --team_id 1 --w_ball_sel 3"
-for spec in "final_trainval_s3_k12mix|--seed 3 --K 12 --w_mix 0.5" "final_trainval_s4|--seed 4"; do
+for spec in "final_trainval_s5_k12mix|--seed 5 --K 12 --w_mix 0.5" "final_trainval_s6_k12mix|--seed 6 --K 12 --w_mix 0.5"; do
   name=${spec%%|*}; extra=${spec#*|}
   pgrep -f "name $name " >/dev/null && continue
   res=""; [ -f runs/$name/last.pt ] && res="--resume runs/$name/last.pt"
