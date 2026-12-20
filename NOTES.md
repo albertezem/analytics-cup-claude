@@ -311,3 +311,24 @@ Seeds 1 and 2 retrained from scratch with the `final` config (train+val, 32k ste
   **best-of-6 samples 3.12 / 6.45 / 9.88, ball 12.73** (3-model 3.19 / 6.71 / 10.21, ball 13.09;
   single `final` 3.32 / 7.52 / 11.41, ball 14.21; damped CV 5.25 / 11.38 / 15.77, ball 22.57).
 - Seeds 7, 8 restarted with a 24k-step schedule so they finish (and anneal) before the time budget ends.
+
+### Round 8: k12mix seeds 7, 8 (24k-step schedule), 9-model ensemble (test)
+
+| model | pl top | pl mean | pl FDE@4s mean | ball mean | joint6 pl / ball | mixNLL pl / ball |
+|---|---|---|---|---|---|---|
+| k12mix seed 7 (24k) | 1.445 | 1.319 | 3.24 | 5.51 | 1.120 / 4.42 | 1.359 / 3.938 |
+| **k12mix seed 8 (24k)** | 1.440 | **1.317** | **3.23** | **5.51** | 1.118 / 4.41 | **1.356 / 3.941** |
+| ensemble 7, pooled | 1.449 | 1.276 | 3.13 | 5.29 | 1.145 / 4.68 | 1.251 / 3.600 |
+| **ensemble 9 (4 K6 + 5 K12, 84 modes), pooled** | 1.449 | **1.273** | **3.12** | **5.27** | 1.146 / 4.69 | **1.234 / 3.563** |
+| ensemble 9, identity ablated | 1.449 | 1.279 | 3.14 | 5.28 | 1.150 / 4.70 | 1.240 / 3.562 |
+| **ensemble 9, merged to 6** | **1.339** | **1.273** | 3.33 (top) | **5.27** | **1.060 / 4.08** | 1.417 / 4.175 |
+
+- The shorter 24k schedule is as good as 32k for the K12 config (seeds 7, 8 are the best single models).
+- 7 -> 9 members: mean -0.003 m, NLL -0.017: the ensemble has saturated.
+
+## Final state (end of 48 h budget)
+
+Best world model: 9-model deep ensemble (`checkpoints/world_model_final_*.pt`), test set:
+players ADE 1.27 m (damped-CV physics 2.25 m, -43%), FDE@4s 3.12 m, ball ADE 5.27 m (7.92 m, -33%),
+mixture NLL 1.23 nats/agent-step; merged to 6 futures: most likely future 1.34 m, best of 6 1.06 m.
+Best single model: k12mix seed 8 (players 1.32 m, ball 5.51 m, NLL 1.36).
